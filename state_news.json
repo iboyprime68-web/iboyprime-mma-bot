@@ -1,5 +1,6 @@
 {
   "seen": {
+    "324c5f8eb9772dff": 1795904880.8490758,
     "fc871257c6d863dc": 1795904804.3912718,
     "bd3dada91c2c2da4": 1795904679.3175523,
     "d0a0479773b3e01a": 1795904679.3173926,
@@ -2498,8 +2499,7 @@
     "1492b9d8a12828e3": 1794903193.8291566,
     "567af6d541b698e6": 1794903128.865539,
     "c8b8b950afef33d8": 1794903128.8441145,
-    "aac2d0091b395697": 1794903083.1071947,
-    "d0df82bfb368af39": 1794903058.4404862
+    "aac2d0091b395697": 1794903083.1071947
   },
   "initialized": true,
   "v": 4,
@@ -3325,6 +3325,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-11-28T21:35:30+00:00",
       "cluster": "cde81a2f661"
+    },
+    {
+      "t": "UFC Star Mackenzie Dern Heartbroken Over Coach Eddie Cha's Unexpected Death",
+      "source": "Yahoo Sports",
+      "ts": "2026-11-28T22:23:44+00:00",
+      "cluster": "c08dfde3b94"
     }
   ],
   "digest_items": [],
