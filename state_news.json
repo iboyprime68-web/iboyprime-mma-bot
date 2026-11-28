@@ -3382,7 +3382,6 @@
     0
   ],
   "yt_eval": [
-    "CBMirAFBVV95cUxNZV9YSnBNSEtEd1RZUllmSU5IYlRvWTFxaHVxMUI0eE1VRnhfdXlZdGlCeXZudmdOdnhJUHI3NWwzTWZhdGtza3hwZF9kU1VkejZpdEtPWlh1cW5tYXB3VENScjdIeWRTQ3BjVFdXR2ExUTN5S2wzTFZ2V1Z1QzB1aEtvQnQ5RGxOcnlsUWFJY21oZE03ZVUtRWF6SUJjeUV3RkxGOW1YZXdjRDhC",
     "CBMimwFBVV95cUxOQ0hPdlV2REdUTGw5QmpqWHNnYS0yd1FCZ3UyVGxuU1Uzdk15eUVJYTNRbDlxaDV3RjdyaENXclZOYWJMRFdRald4ZzQ5SXFTbGg5dzJhTjJBYkpkak9Fd0V6TVFacFd3SFpXLVdzVlV6Ynp1anZkWnFkNENWaEJIZ2R1bkxRb1JITE9idUJYR1huRkdqbk9ndWw1UQ",
     "CBMid0FVX3lxTE15YXBjcHVEclNDR0J2SWhCVFpMOEhIYUllblREd0hlblpPMlVHRDFhQmxWZk5MLXFHTDk1MzJ4NHc4dlczWjRDUU90cHRtcF91d3ZLRjVPUkd4c0drdUo1RVlxUl82R1g3d0Q2aVI3by0tZ0dicWdz",
     "CBMimgFBVV95cUxOS0hqMXM4RzlXTFFMMDc1MnZ6T3dWNml4bXZwVkxFSXFWUmdhY3RPN0Mwd0pvY202dEREbXNSWGM5Tjdkbktjc1g0TmF6ZHctcnB2ZERfSGVaMWYtWmx5QTFieWxrNHhRMnpMaEJtRFRianNGYnNXRGlIZnhLeFJjaHg0NHlpRjFrbHFnS2lGLXE3M29IV2QzZ053",
@@ -4881,24 +4880,17 @@
     "https://www.mmafighting.com/?p=523674",
     "https://www.mmamania.com/?p=488816",
     "0606725a-7ebd-38c3-90fb-c7ebf58b9b2d",
-    "0d021807-5599-3a9c-b4d5-5c8f215dc8e6"
+    "0d021807-5599-3a9c-b4d5-5c8f215dc8e6",
+    "https://www.mmafighting.com/?p=523670"
   ],
   "daily": {
     "d": "2026-11-28",
-    "ai": 13,
+    "ai": 15,
     "staged": 0,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-10T21:33:33.977226+00:00",
-      "t": "Sean Strickland issues ultimatum to UFC amid escalating pay dispute: 'I will not fight'",
-      "names": [
-        "strickland"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-11T04:53:50.619800+00:00",
       "t": "Brendan Allen wants to face Dricus Du Plessis but won't wait around",
@@ -6239,6 +6231,15 @@
         "stirling"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-11-28T14:00:51.428568+00:00",
+      "t": "Arman Tsarukyan rejects Alexander Volkanovski skipping over him for lightweight title: ‘This is only bullsh*t’",
+      "names": [
+        "tsarukyan",
+        "volkanovski"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6380,16 +6381,16 @@
     "67129a83c9e5636b": 1794751240.2752066,
     "f67117ae02aaaeed": 1794752979.0512264,
     "fae7d6123ce719b7": 1794773892.7058773,
-    "af77459792fda184": 1795165269.1791365
+    "af77459792fda184": 1795165269.1791365,
+    "c948d75bf279847f": 1795874471.5468252
   },
   "pinged_titles": [
     [
-      "Kayla Harrison Beats Amanda Nunes, Calls Out Ronda Rousey",
-      1795165269.1791365,
+      "Arman Tsarukyan rejects Alexander Volkanovski skipping over him for lightweight title: ‘This is only bullsh*t’",
+      1795874471.5468252,
       [
-        "harrison",
-        "nunes",
-        "rousey"
+        "tsarukyan",
+        "volkanovski"
       ]
     ]
   ]
