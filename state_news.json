@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0084ebff84b65eb1": 1795902051.163382,
     "37e059c121e08e81": 1795902026.6834788,
     "3afecf79a823ac91": 1795902000.9065251,
     "cfbe6f1785e23d72": 1795902000.899004,
@@ -2498,8 +2499,7 @@
     "c6ec746b2c6015c8": 1794875998.5948727,
     "fe99d77db5e14a9b": 1794875998.5767817,
     "2890e365f0955e8f": 1794875998.57438,
-    "3d277c5f914a29ef": 1794875998.5570767,
-    "4187dd80b5c1ec4a": 1794875927.8510103
+    "3d277c5f914a29ef": 1794875998.5570767
   },
   "initialized": true,
   "v": 4,
@@ -3283,6 +3283,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-11-28T15:30:40+00:00",
       "cluster": "ce6e31ce88d"
+    },
+    {
+      "t": "Sean Strickland reacts angrily after being accused of holding up the UFC middleweight division",
+      "source": "Bloody Elbow",
+      "ts": "2026-11-28T16:00:00+00:00",
+      "cluster": "c4bc6bc4a97"
     }
   ],
   "digest_items": [],
