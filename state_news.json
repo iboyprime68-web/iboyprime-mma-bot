@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e371d56ca7a44b82": 1795983792.8204145,
     "4b61a50ba6de5e5d": 1795983725.5482562,
     "aa75c367e7084b87": 1795983658.50429,
     "05507cd382c8112b": 1795983632.5494561,
@@ -2498,8 +2499,7 @@
     "692d84703e9bfb70": 1794963846.6382575,
     "dc27104ef1840772": 1794963779.9815075,
     "ffc5922c4e601a70": 1794963779.972813,
-    "84c46e2cfb8c0420": 1794963713.2123702,
-    "4c8673ca042c0e9d": 1794963666.8661957
+    "84c46e2cfb8c0420": 1794963713.2123702
   },
   "initialized": true,
   "v": 4,
@@ -3229,6 +3229,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-11-29T17:45:16+00:00",
       "cluster": "c0fcdbfc427"
+    },
+    {
+      "t": "Real American Freestyle has become Purgatory for inactive UFC fighters",
+      "source": "Yahoo Sports",
+      "ts": "2026-11-29T18:23:04+00:00",
+      "cluster": "c8dccfda8f2"
     }
   ],
   "digest_items": [],
