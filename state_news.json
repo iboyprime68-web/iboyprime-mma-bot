@@ -3178,7 +3178,6 @@
     0
   ],
   "yt_eval": [
-    "CBMiogFBVV95cUxQLXVBUEVZZHF5RzRpQksxc21XN3Q2cG9WS2p4SkhIQ2lPUW5xNHBNeC00NEZLMG5MdGNCOGlHY3dyblV4WFhBVzVSVFNqSTlwQXRGNXNjY21STmlpeGpENklDeTVqSldoVnI0SmFfVkZXMzJJb0lRVEQ0Y0lLeFVxdEt1NEJ3WTh6S29FSEJxOFhjdGtOS3FwM1ppNkxNbzNaMFE",
     "CBMixAFBVV95cUxNTmNFWnRZODdhbTZWVXhjR1Y2M2hSWUtBUGgzVE5oZHdIZEJ3cjJ1azg2SlpSVXg5NERQMkZGMWhWVnBPOFFvTi14T1paWWNQdFdsNmttMmlOa0pqSjQxMWs3cmFwYng5RlQwLUhFMG9LU29kME81NDdzeHR5cmFOWFFxRnQxTmEtR1RYejdoeVJrMm55WVE4TFAtUF9ESDBlTUJXd1lueTJvYTBOWm5TeFVXQjBEUlBXNVdRclRMQk5kbHdK",
     "CBMixgFBVV95cUxNVTZkT0N4ajh0SHVZS0JfWW04Mzc4VFowWjhEcW5sVFFJem1xbDQyT3A0aWNaY0E1WmpDMllqSjlIOE85TjJzSlE5MTlaSF9ZRG5qeUtkQmdNOGgwTURNU3VkZkdnMDc0OTVkUDV6Y25qTWl5ZFlhZVJzZi1LYl9OUHJyVFZmZUdCNWVOUlRtS25wV1BxaG8tMGN3NXhzUTNEdFNQYXJWSDNaRlB3QXEzVlpnQVJhWEFpcE5ucTJaeEZncjE5aGc",
     "CBMiqAFBVV95cUxQWV9ZdC1Sd2tjWEltTndCbnA0d1dBM0YzZUM0REdMMHV5dVI4ODR0N3dxc3REZHN3QXdpX0VHcjRuVkUzYXdPWWl3UWJpcUhoV1h1VmJwZUMtY3F4SkY3dkdfVUdYU1kwVXRlR2ZLMXZPdWZhaVVRdVRjYmMzTmVzSV9oa1lFQkN2R2Q4TDZlVWx6a1lHbV9EWERscHhSdEFpSU5mNGU2dng",
@@ -4677,25 +4676,17 @@
     "https://bloodyelbow.com/?p=344058",
     "https://bloodyelbow.com/?p=344069",
     "3368f41e-1cb6-3f92-b382-f1d0f9aa333c",
-    "https://bloodyelbow.com/?p=344080"
+    "https://bloodyelbow.com/?p=344080",
+    "https://www.mmafighting.com/?p=523921"
   ],
   "daily": {
     "d": "2026-11-29",
-    "ai": 51,
+    "ai": 53,
     "staged": 0,
-    "prio": 1,
+    "prio": 2,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-12T13:19:29.601868+00:00",
-      "t": "UFC Champ Sean Strickland Torched By Dana White Over Potential Career Pivot",
-      "names": [
-        "strickland",
-        "white"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-12T18:41:29.114954+00:00",
       "t": "Infamous Special Forces Veteran, UFC Star Wounded By African Rebels While Working For Erik Prince",
@@ -6035,6 +6026,15 @@
         "conor"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-11-29T20:13:27.563301+00:00",
+      "t": "Justin Gaethje: Ilia Topuria ‘has no chance’ of getting UFC championship rematch next",
+      "names": [
+        "gaethje",
+        "topuria"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6178,15 +6178,16 @@
     "fae7d6123ce719b7": 1794773892.7058773,
     "af77459792fda184": 1795165269.1791365,
     "c948d75bf279847f": 1795874471.5468252,
-    "199ab5884175c4e9": 1795953374.4754653
+    "199ab5884175c4e9": 1795953374.4754653,
+    "98738413e93ecaaf": 1795983220.5253482
   },
   "pinged_titles": [
     [
-      "Artem Lobov Says Conor McGregor Tried to Burn His Parents' Car",
-      1795953374.4754653,
+      "Justin Gaethje: Ilia Topuria ‘has no chance’ of getting UFC championship rematch next",
+      1795983220.5253482,
       [
-        "conor",
-        "lobov"
+        "gaethje",
+        "topuria"
       ]
     ]
   ]
