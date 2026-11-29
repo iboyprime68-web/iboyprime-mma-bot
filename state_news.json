@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5f137525b98f9aaa": 1795920861.748876,
     "7a192cdb34b0dccf": 1795920836.059948,
     "625bffcc5da75982": 1795920836.0409706,
     "f814e70cb044cfa3": 1795904946.1737006,
@@ -2498,8 +2499,7 @@
     "eba02ef85c894277": 1794903706.190507,
     "e414b5266c483b1b": 1794903640.060107,
     "8e84954e9ac4a694": 1794903390.903737,
-    "58dd19b7baa572a5": 1794903258.2750099,
-    "1492b9d8a12828e3": 1794903193.8291566
+    "58dd19b7baa572a5": 1794903258.2750099
   },
   "initialized": true,
   "v": 4,
@@ -3265,6 +3265,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-11-28T22:28:55+00:00",
       "cluster": "c12eaaf7074"
+    },
+    {
+      "t": "Josh Hokit pitches light heavyweight title fight against Alex Pereira if one thing happens",
+      "source": "Bloody Elbow",
+      "ts": "2026-11-28T23:00:00+00:00",
+      "cluster": "c497dd237ed"
     }
   ],
   "digest_items": [],
