@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7ba3e25b6b15ae1e": 1795952546.6837273,
     "0fbfeabd8e8cc487": 1795952521.2875059,
     "1f1556fc41078807": 1795952521.2700918,
     "6f1c76edb740e462": 1795952494.7970698,
@@ -2498,8 +2499,7 @@
     "601275ddda7c82e6": 1794937731.7343926,
     "c200f9c08c0d6b15": 1794937664.0312579,
     "0485e5ad9d03a413": 1794937595.443496,
-    "76081b44efe773cc": 1794937595.4181812,
-    "77927fb217ca6d37": 1794937526.3389542
+    "76081b44efe773cc": 1794937595.4181812
   },
   "initialized": true,
   "v": 4,
@@ -3289,6 +3289,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-11-29T03:55:19+00:00",
       "cluster": "c8b928c2354"
+    },
+    {
+      "t": "RAF 15 results: Arman Tsarukyan pins Anthony Pettis just 45 seconds into opening round",
+      "source": "MMA Fighting",
+      "ts": "2026-11-29T04:19:06+00:00",
+      "cluster": "cd8d022e0d1"
     }
   ],
   "digest_items": [],
