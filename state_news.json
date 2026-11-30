@@ -1,5 +1,6 @@
 {
   "seen": {
+    "19ddab9da2fc6943": 1796007530.3927088,
     "00f6b9edf8667d6e": 1796007507.4455986,
     "87b26d3956b75d4d": 1796007507.4439964,
     "6011caa3d698dcf2": 1796007380.873119,
@@ -2498,8 +2499,7 @@
     "9421fe9810ab1292": 1795024475.0363433,
     "10a34fcd48243d91": 1795024448.4110556,
     "24a8dad160616e64": 1795024422.0240593,
-    "35126c7b42a31832": 1795024422.007016,
-    "f8f75e11a283cb32": 1795024395.7102432
+    "35126c7b42a31832": 1795024422.007016
   },
   "initialized": true,
   "v": 4,
@@ -3427,6 +3427,12 @@
       "source": "Sherdog",
       "ts": "2026-11-30T02:48:11+00:00",
       "cluster": "c5d226a2a6b"
+    },
+    {
+      "t": "Eddie Hearn accuses Dana White of trying to sabotage Fury vs. Joshua: ‘They don't want it to succeed’",
+      "source": "MMA Mania",
+      "ts": "2026-11-29T21:43:45+00:00",
+      "cluster": "cffd2489bed"
     }
   ],
   "digest_items": [],
