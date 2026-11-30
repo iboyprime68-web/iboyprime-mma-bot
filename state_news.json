@@ -3496,7 +3496,6 @@
     0
   ],
   "yt_eval": [
-    "https://www.mmamania.com/?p=486927",
     "CBMibkFVX3lxTE5aOUJQcmQwNW01MGlxUGMwSEhPSkNYenBjam1qNGZJNWVqcHlyZFlObUtXRWpTNzN1M2RZUU1iaE8yU2dFcXdIZ2txcHlJQzFZdEdkSTM5X3ptSEVkdXJSX1Vwemdab2RLMllvQTRn",
     "CBMihAFBVV95cUxOSGg2TWY2a1IwUlJwQzYyM25hY2I0RUl1SV95ZWdTb0gwVmctWDA4S3prVXRSdE5xSzBRLTNBeTRaSmtXV1FydlhYckY0U3VZR2Q2M1hYQVpSUXdoSmpGSVVxNFd0bzJWQXpDZnRaci01OHRic2RKd2pYWXluUGRlZmc4b2o",
     "CBMivwFBVV95cUxOTV9Cd2d5TUZ6bGU3S2FyS0cwYjhlTHA1RXlkYlZHd3BYSlg1XzBjUWJ5a2RVc19TOWNZMHU1RGU1NnFMSGM1ZW5lVVhsQVZhQWFrTjNyWDB6REpmZmhPdlJjeHIwdXdVaGxPSVRNWnN4UXRqbWEzNXZHWkZVajlScHk1ZlY4YURab2RFR2ZESUtOOFZ3WnQ3SFlfRGluWGJ4ZHlvVlVWOEJoUDdCeXRWbHRkQWw3RUNRX3YyMDJhMA",
@@ -4995,25 +4994,17 @@
     "https://bloodyelbow.com/?p=344196",
     "CBMilAFBVV95cUxPUmEzanlmck9GalYxalNfYkVIRDVydElTQzdiQVFIM0pyeW1LNGNHNjAwLWlLYnFvcE4yLTN3djhNZHVfQWpkbVp4NlctTjMwWDhoY2JZQ21CMnhyOVA5QUtIMGhGTVl6S0U1M2o5bkF5Y2RLSkZyN0xZajZ1RFFTN3BHbmNYcFRadXYwNnlkWk0xZkI2",
     "https://www.sherdog.com/news/news/Alex-Pereira-wants-to-fight-top-UFC-exec-203789",
-    "CBMiswFBVV95cUxObkcxTE5fV281TEtuLUdqNWxKRW9pcmE4eUs1UVgxdFIxeDdDZjFvdnczUUdyX0VHRGFFZHRtVzZUWkplbFpkVFF5di0wUUNlcnpDUmdvOHdlLWdXdlhJU2VOOC1YQTJpLUZLMi1HeHd3bWxkRF9oOXUyeXlTRFZWM2M0NEp1cVJIUlJsOE9kYi02ZFY3QUwxNmJ0WERBVy1Xa3BRWVhVR3B6MWE1bnZfLXNQUQ"
+    "CBMiswFBVV95cUxObkcxTE5fV281TEtuLUdqNWxKRW9pcmE4eUs1UVgxdFIxeDdDZjFvdnczUUdyX0VHRGFFZHRtVzZUWkplbFpkVFF5di0wUUNlcnpDUmdvOHdlLWdXdlhJU2VOOC1YQTJpLUZLMi1HeHd3bWxkRF9oOXUyeXlTRFZWM2M0NEp1cVJIUlJsOE9kYi02ZFY3QUwxNmJ0WERBVy1Xa3BRWVhVR3B6MWE1bnZfLXNQUQ",
+    "CBMirwFBVV95cUxPb2U2Q2d3N3loZzJrbVE0ODIzRy1sbUEtOE1yd1k1VnNydzVMZ2FtWVg3NXJQV1NhdF95eFJNNFk3WXNmQUprVjlJb2k2Q1FnWXBVN1JYVHFQNUMxZ2s3RGo3NXY2STBFUE1jcmxZTU5ZSEhUcUFnX3J3MUlCcGNwbTkzQnhhcy0tYS1CZWFubVFhUXd2Nzk0Q3Z6bVFpWmdnUkNLSXVXd2hzTjY0M2xN"
   ],
   "daily": {
     "d": "2026-11-30",
-    "ai": 48,
+    "ai": 50,
     "staged": 0,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-13T06:54:43.447187+00:00",
-      "t": "Kayla Harrison trashes Ronda Rousey’s MMA resume",
-      "names": [
-        "harrison",
-        "rousey"
-      ],
-      "img": "cutout:kayla-harrison"
-    },
     {
       "ts": "2026-10-13T11:02:54.199399+00:00",
       "t": "Islam Makhachev is reportedly set to headline the first numbered UFC event of 2027",
@@ -6351,6 +6342,17 @@
         "lazishvili"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-11-30T13:17:41.643582+00:00",
+      "t": "Pereira calls out the Trump affiliated UFC chief business officer Hunter Campbell",
+      "names": [
+        "pereira",
+        "trump",
+        "hunter",
+        "campbell"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6496,23 +6498,17 @@
     "c948d75bf279847f": 1795874471.5468252,
     "199ab5884175c4e9": 1795953374.4754653,
     "98738413e93ecaaf": 1795983220.5253482,
-    "95a41d73dcc2da29": 1795984725.117424
+    "95a41d73dcc2da29": 1795984725.117424,
+    "1726719236710748": 1796044684.1025503
   },
   "pinged_titles": [
     [
-      "Justin Gaethje: Ilia Topuria ‘has no chance’ of getting UFC championship rematch next",
-      1795983220.5253482,
+      "Pereira calls out the Trump affiliated UFC chief business officer Hunter Campbell",
+      1796044684.1025503,
       [
-        "gaethje",
-        "topuria"
-      ]
-    ],
-    [
-      "Carlos Prates ‘Angry’ Islam Makhachev Ducked Him for UFC 336",
-      1795984725.117424,
-      [
-        "makhachev",
-        "prates"
+        "campbell",
+        "pereira",
+        "trump"
       ]
     ]
   ]
