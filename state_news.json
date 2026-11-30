@@ -1,5 +1,6 @@
 {
   "seen": {
+    "fb546cfd2f48731e": 1796006590.7618861,
     "7ae76491b5e221a5": 1796006544.1310296,
     "517e79a644fd5702": 1796006544.111561,
     "a2a63037af5e4d0f": 1796006544.0937495,
@@ -2498,8 +2499,7 @@
     "09a4aab31e6ed1c6": 1794991296.0058467,
     "08414242537d464f": 1794991229.0601752,
     "ef0ec1f5a46c3e21": 1794991163.1641176,
-    "b37bed557c3903ee": 1794991096.0018134,
-    "73545ce328d6c4a5": 1794991030.1091661
+    "b37bed557c3903ee": 1794991096.0018134
   },
   "initialized": true,
   "v": 4,
@@ -3355,6 +3355,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-11-30T00:00:47+00:00",
       "cluster": "cc2844c7ba0"
+    },
+    {
+      "t": "Arman Tsarukyan tells Justin Gaethje to vacate title if he fights Alexander Volkanovski",
+      "source": "Sherdog",
+      "ts": "2026-11-29T21:03:54+00:00",
+      "cluster": "c292f079222"
     }
   ],
   "digest_items": [],
