@@ -1,5 +1,6 @@
 {
   "seen": {
+    "78c14ed37310cd69": 1796044344.2346914,
     "c4c52e5bed7dead0": 1796044298.5486248,
     "90c8bc87e92707c8": 1796044271.9216259,
     "9486158e2a4ab50e": 1796044246.232498,
@@ -2498,8 +2499,7 @@
     "d21b1b5717fbf82a": 1795025093.3067486,
     "448d293344a90a7e": 1795025093.2933042,
     "13a42158f0c604d8": 1795025045.573855,
-    "b2c210c32d570a3a": 1795025017.752697,
-    "a40a788cd6d11225": 1795025017.7367103
+    "b2c210c32d570a3a": 1795025017.752697
   },
   "initialized": true,
   "v": 4,
@@ -3427,6 +3427,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-11-30T02:44:01+00:00",
       "cluster": "c56fb6411c4"
+    },
+    {
+      "t": "UFC 335 and Saudi Arabia return both lose new fights featuring undefeated stars on late notice",
+      "source": "Bloody Elbow",
+      "ts": "2026-11-30T10:00:00+00:00",
+      "cluster": "c4afce98b3d"
     }
   ],
   "digest_items": [],
