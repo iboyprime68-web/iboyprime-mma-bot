@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6af9b1ca0cc33541": 1796168949.7337697,
     "c9f0887e26acf323": 1796168925.5186527,
     "fa5c7e60f95ad9e4": 1796168925.5025017,
     "2e365f79187aab2c": 1796168899.8274474,
@@ -2498,8 +2499,7 @@
     "b14015a4e77cd721": 1795109145.4581783,
     "8d0d2ef331f38bfe": 1795109079.1629393,
     "634b92eeee3d6a03": 1795109012.4717212,
-    "b051251a48c17718": 1795109012.458872,
-    "0c336b3cd4aebae2": 1795108945.8214488
+    "b051251a48c17718": 1795109012.458872
   },
   "initialized": true,
   "v": 4,
@@ -3295,6 +3295,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-01T16:20:33+00:00",
       "cluster": "c3f356c1bc3"
+    },
+    {
+      "t": "Alex Pereira reveals automatic title shot should he make unexpected move after UFC 335",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-01T23:00:00+00:00",
+      "cluster": "c3a2f066ea8"
     }
   ],
   "digest_items": [],
