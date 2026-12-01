@@ -1,5 +1,6 @@
 {
   "seen": {
+    "f65d0059ed01a7bc": 1796168706.3899367,
     "57ca0de6bedc0740": 1796168681.0146415,
     "8b10f9f9dcfc1702": 1796168655.3671036,
     "66a2e57f23c0d02f": 1796168629.8453636,
@@ -2498,8 +2499,7 @@
     "3adb188b3e59c0c0": 1795108737.5891833,
     "fe62f004c623a3aa": 1795108710.1082711,
     "95e88109c4932a96": 1795108684.9246073,
-    "1bc598e199e198eb": 1795108660.6456785,
-    "4c523b0ae36dce4a": 1795108634.0736609
+    "1bc598e199e198eb": 1795108660.6456785
   },
   "initialized": true,
   "v": 4,
@@ -3247,6 +3247,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-01T18:04:14+00:00",
       "cluster": "c6fc15ab776"
+    },
+    {
+      "t": "Ian Garry claims UFC blocked Michael Morales fight, mocks ‘fairy princess’ who wins interim strap",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-01T15:30:27+00:00",
+      "cluster": "c0ea160d83c"
     }
   ],
   "digest_items": [],
