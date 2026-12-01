@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d80e6ae82570ddfc": 1796100990.6664984,
     "0af8e12c4ba0b629": 1796100922.6285768,
     "c47ce882bf5049eb": 1796100854.3407328,
     "2aebf4f745ce7bd7": 1796100854.3330803,
@@ -2498,8 +2499,7 @@
     "5c4b835ffab7afee": 1795072323.3313513,
     "942399a7a875725c": 1795072323.2892377,
     "4f53b614c9bee98b": 1795049784.3323972,
-    "36a4272369e832ef": 1795049716.144805,
-    "ec52e861aeb5688c": 1795049585.9422524
+    "36a4272369e832ef": 1795049716.144805
   },
   "initialized": true,
   "v": 4,
@@ -3415,6 +3415,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-11-30T22:05:46+00:00",
       "cluster": "c951c728d2c"
+    },
+    {
+      "t": "All’s forgiven! Fighter cut for weight miss (who also lost on Contender Series) swoops in to save UFC 335",
+      "source": "Yahoo Sports",
+      "ts": "2026-11-30T22:08:32+00:00",
+      "cluster": "c5f8eab3667"
     }
   ],
   "digest_items": [],
