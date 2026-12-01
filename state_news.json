@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0bb16a8f23cf7a0e": 1796101086.0236871,
     "e10dd2f01b90286e": 1796101060.0799127,
     "d80e6ae82570ddfc": 1796100990.6664984,
     "0af8e12c4ba0b629": 1796100922.6285768,
@@ -2498,8 +2499,7 @@
     "df7370d577dcffc8": 1795072373.7399843,
     "bdaebaad7831123f": 1795072348.7357442,
     "5c4b835ffab7afee": 1795072323.3313513,
-    "942399a7a875725c": 1795072323.2892377,
-    "4f53b614c9bee98b": 1795049784.3323972
+    "942399a7a875725c": 1795072323.2892377
   },
   "initialized": true,
   "v": 4,
@@ -3421,6 +3421,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-11-30T22:10:17+00:00",
       "cluster": "c1b827e0384"
+    },
+    {
+      "t": "Santiago Luna accuses Ilia Topuria of making excuses for brother's loss",
+      "source": "Sherdog",
+      "ts": "2026-11-30T18:00:57+00:00",
+      "cluster": "c462fc9f22d"
     }
   ],
   "digest_items": [],
