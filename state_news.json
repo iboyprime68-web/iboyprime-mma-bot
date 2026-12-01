@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7c9529ae991814c8": 1796101755.8391225,
     "44a6cff06efd0c86": 1796101708.2379599,
     "8291cec161965ea2": 1796101682.7471917,
     "995ab652260c63f1": 1796101682.7319942,
@@ -2498,8 +2499,7 @@
     "9e80231a511b34f7": 1795073014.7090747,
     "aa49d247eb8f2c7a": 1795073014.7071269,
     "0f0f6187af297e0c": 1795073014.7053957,
-    "e93d8266cfa718b7": 1795072948.7434494,
-    "dacce559cdffcf5d": 1795072948.7175
+    "e93d8266cfa718b7": 1795072948.7434494
   },
   "initialized": true,
   "v": 4,
@@ -3481,6 +3481,12 @@
       "source": "Sherdog",
       "ts": "2026-11-30T19:24:12+00:00",
       "cluster": "ca2ecd30134"
+    },
+    {
+      "t": "UFC analyst believes Israel Adesanya won't retire even after loss in next fight",
+      "source": "Sportskeeda",
+      "ts": "2026-12-01T04:30:00+00:00",
+      "cluster": "c36cb2263ea"
     }
   ],
   "digest_items": [],
