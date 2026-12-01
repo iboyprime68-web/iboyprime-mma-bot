@@ -3262,7 +3262,6 @@
     0
   ],
   "yt_eval": [
-    "https://www.mmamania.com/?p=487076",
     "4f435983-8baf-3ec4-b30f-73c64c3333c1",
     "https://bloodyelbow.com/?p=342386",
     "66e5d97d-97c4-3d48-bfcb-55f55e95661e",
@@ -4761,24 +4760,17 @@
     "https://www.mmafighting.com/?p=524069",
     "926bc5ed-3552-3157-a964-f5182f517a92",
     "https://bloodyelbow.com/?p=344322",
-    "https://www.mmafighting.com/?p=524092"
+    "https://www.mmafighting.com/?p=524092",
+    "17ba12d2-c231-3b38-9ccd-40c10a151abb"
   ],
   "daily": {
     "d": "2026-12-01",
-    "ai": 84,
-    "staged": 0,
+    "ai": 86,
+    "staged": 1,
     "prio": 0,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-13T11:02:54.199399+00:00",
-      "t": "Islam Makhachev is reportedly set to headline the first numbered UFC event of 2027",
-      "names": [
-        "makhachev"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-13T13:04:59.681191+00:00",
       "t": "Every UFC fighter offered $10,000-a-month sponsorship deal amid Sean Strickland pay dispute",
@@ -6117,6 +6109,15 @@
         "trump",
         "hunter",
         "campbell"
+      ],
+      "img": "photo"
+    },
+    {
+      "ts": "2026-12-01T23:45:07.940253+00:00",
+      "t": "Ian Garry claims UFC blocked Michael Morales fight, mocks ‘fairy princess’ who wins interim strap",
+      "names": [
+        "garry",
+        "morales"
       ],
       "img": "photo"
     }
