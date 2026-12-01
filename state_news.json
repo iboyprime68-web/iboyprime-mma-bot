@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1742ad5256e6a02f": 1796168469.5025623,
     "0f3577eaf2b6c8c5": 1796168441.870836,
     "acd76fb09ff81396": 1796168417.0996346,
     "8aa37541a2c0ab9f": 1796168392.1155498,
@@ -2498,8 +2499,7 @@
     "eec30902261bd40d": 1795108480.8886256,
     "fd3b9d26550f2afc": 1795108427.4746528,
     "19efecbd64d0e093": 1795108347.1434002,
-    "94e36eeb80746978": 1795108347.1369,
-    "d6d53df45340c63f": 1795108321.5952382
+    "94e36eeb80746978": 1795108347.1369
   },
   "initialized": true,
   "v": 4,
@@ -3199,6 +3199,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-01T14:17:00+00:00",
       "cluster": "ca66e6a7b28"
+    },
+    {
+      "t": "Navajo Stirling would fight Carlos Ulberg for UFC belt, but he's loyal to Eugene Bareman",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-01T13:50:27+00:00",
+      "cluster": "cef5cdb4a24"
     }
   ],
   "digest_items": [],
