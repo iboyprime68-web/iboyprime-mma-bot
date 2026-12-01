@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6799fde325da3106": 1796168124.012781,
     "f54e3cbddee81358": 1796168098.4863942,
     "f4b948b17defba26": 1796168098.463768,
     "2ae9713a6b47c0fc": 1796102786.897703,
@@ -2498,8 +2499,7 @@
     "013269c0aea8fea1": 1795074779.0297298,
     "3e68bd7a9c1fd5bd": 1795074651.0751755,
     "ce66023ef9264c5b": 1795074523.6926796,
-    "680f5fb686fbb6f5": 1795074395.654399,
-    "134342cabfd48e01": 1795074271.015266
+    "680f5fb686fbb6f5": 1795074395.654399
   },
   "initialized": true,
   "v": 4,
@@ -3127,6 +3127,12 @@
       "source": "Sherdog",
       "ts": "2026-12-01T02:06:34+00:00",
       "cluster": "c31ea75f49c"
+    },
+    {
+      "t": "Morning Report &#124; Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’",
+      "source": "MMA Fighting",
+      "ts": "2026-12-01T04:12:06+00:00",
+      "cluster": "cfd81afb1a4"
     }
   ],
   "digest_items": [],
