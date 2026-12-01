@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1c42477f00d4d60c": 1796101200.876975,
     "106abc152749b706": 1796101133.8736386,
     "0bb16a8f23cf7a0e": 1796101086.0236871,
     "e10dd2f01b90286e": 1796101060.0799127,
@@ -2498,8 +2499,7 @@
     "8e930c02379e36a8": 1795072424.5555716,
     "17392938a7bf11ab": 1795072398.9710743,
     "df7370d577dcffc8": 1795072373.7399843,
-    "bdaebaad7831123f": 1795072348.7357442,
-    "5c4b835ffab7afee": 1795072323.3313513
+    "bdaebaad7831123f": 1795072348.7357442
   },
   "initialized": true,
   "v": 4,
@@ -3433,6 +3433,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-11-30T22:30:01+00:00",
       "cluster": "c48f6ab7a71"
+    },
+    {
+      "t": "Spinning Back Clique: UFC Saudi Arabia preview, coach shuts down Ulberg vs. Stirling",
+      "source": "Yahoo Sports",
+      "ts": "2026-11-30T23:00:37+00:00",
+      "cluster": "c8b6c06f75d"
     }
   ],
   "digest_items": [],
