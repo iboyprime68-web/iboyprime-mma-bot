@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8b10f9f9dcfc1702": 1796168655.3671036,
     "66a2e57f23c0d02f": 1796168629.8453636,
     "bea7819f1d81f569": 1796168629.8309176,
     "f7904e0249c9a3d6": 1796168595.1481078,
@@ -2498,8 +2499,7 @@
     "95e88109c4932a96": 1795108684.9246073,
     "1bc598e199e198eb": 1795108660.6456785,
     "4c523b0ae36dce4a": 1795108634.0736609,
-    "86128cddeda99f4e": 1795108608.5656216,
-    "4d458a9b404fd8d8": 1795108583.6182039
+    "86128cddeda99f4e": 1795108608.5656216
   },
   "initialized": true,
   "v": 4,
@@ -3235,6 +3235,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-01T15:30:24+00:00",
       "cluster": "c5a75439757"
+    },
+    {
+      "t": "Ian Machado Garry responds to claims that he is being ‘punished’ by the UFC with Yaroslav Amosov matchup",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-01T17:00:00+00:00",
+      "cluster": "c897219183c"
     }
   ],
   "digest_items": [],
