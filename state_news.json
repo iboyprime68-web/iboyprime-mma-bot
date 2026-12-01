@@ -1,5 +1,6 @@
 {
   "seen": {
+    "504c278cb8ca6b21": 1796168174.2877843,
     "c778ef4bc2b367a9": 1796168148.927459,
     "6799fde325da3106": 1796168124.012781,
     "f54e3cbddee81358": 1796168098.4863942,
@@ -2498,8 +2499,7 @@
     "3f358b18dcc03168": 1795075596.871073,
     "25b592353c1a0ba2": 1795075468.4062355,
     "013269c0aea8fea1": 1795074779.0297298,
-    "3e68bd7a9c1fd5bd": 1795074651.0751755,
-    "ce66023ef9264c5b": 1795074523.6926796
+    "3e68bd7a9c1fd5bd": 1795074651.0751755
   },
   "initialized": true,
   "v": 4,
@@ -3139,6 +3139,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-01T06:00:00+00:00",
       "cluster": "c6cee345019"
+    },
+    {
+      "t": "RIZIN announce the passing of MMA fighter Sho Sekihara after he was hospitalized following recent loss",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-01T10:08:13+00:00",
+      "cluster": "c4427c5a930"
     }
   ],
   "digest_items": [],
