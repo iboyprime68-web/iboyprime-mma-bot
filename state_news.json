@@ -1,5 +1,6 @@
 {
   "seen": {
+    "106abc152749b706": 1796101133.8736386,
     "0bb16a8f23cf7a0e": 1796101086.0236871,
     "e10dd2f01b90286e": 1796101060.0799127,
     "d80e6ae82570ddfc": 1796100990.6664984,
@@ -2498,8 +2499,7 @@
     "17392938a7bf11ab": 1795072398.9710743,
     "df7370d577dcffc8": 1795072373.7399843,
     "bdaebaad7831123f": 1795072348.7357442,
-    "5c4b835ffab7afee": 1795072323.3313513,
-    "942399a7a875725c": 1795072323.2892377
+    "5c4b835ffab7afee": 1795072323.3313513
   },
   "initialized": true,
   "v": 4,
@@ -3427,6 +3427,12 @@
       "source": "Sherdog",
       "ts": "2026-11-30T18:00:57+00:00",
       "cluster": "c462fc9f22d"
+    },
+    {
+      "t": "UFC Fans Concerned Ahead of UFC 335 After Scary Charles Oliveira Photo",
+      "source": "Yahoo Sports",
+      "ts": "2026-11-30T22:30:01+00:00",
+      "cluster": "c48f6ab7a71"
     }
   ],
   "digest_items": [],
