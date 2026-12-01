@@ -1,5 +1,7 @@
 {
   "seen": {
+    "4e63daea881ac8d6": 1796099990.4298272,
+    "a861b26fbb05ac69": 1796099990.415692,
     "d61854d8db584153": 1796099964.7601914,
     "adc93f019ef18c08": 1796099939.4675996,
     "a474cd4def986daa": 1796099939.4493375,
@@ -2497,9 +2499,7 @@
     "05003f5c971cb752": 1795048155.26494,
     "b8580e717f74cec7": 1795048087.4500196,
     "3a1827e71d16de1c": 1795048019.6352186,
-    "9c3cdb2764db5908": 1795047950.756997,
-    "e5d57c55d7536dd2": 1795047883.5657148,
-    "954b49c013b2cbea": 1795047836.393654
+    "9c3cdb2764db5908": 1795047950.756997
   },
   "initialized": true,
   "v": 4,
@@ -3325,6 +3325,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-11-30T22:30:00+00:00",
       "cluster": "cbc992ea776"
+    },
+    {
+      "t": "Barry Hearn tells Dana White he has ‘mugged himself off’ in first comments on Eddie Hearn feud",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-01T01:30:00+00:00",
+      "cluster": "c17671465c8"
     }
   ],
   "digest_items": [],
