@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6376e3fdc2a77b53": 1796168823.5292294,
     "f85e73c0505ffc7c": 1796168798.574513,
     "538dd9fed9d235b5": 1796168773.2697241,
     "f65d0059ed01a7bc": 1796168706.3899367,
@@ -2498,8 +2499,7 @@
     "d486c88997ca12cc": 1795108874.6306155,
     "febb223aa5d4b1e5": 1795108807.2764688,
     "6c27ef7c707e87d7": 1795108761.9868188,
-    "3adb188b3e59c0c0": 1795108737.5891833,
-    "fe62f004c623a3aa": 1795108710.1082711
+    "3adb188b3e59c0c0": 1795108737.5891833
   },
   "initialized": true,
   "v": 4,
@@ -3265,6 +3265,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-01T19:00:00+00:00",
       "cluster": "c64a0da5755"
+    },
+    {
+      "t": "Khamzat Chimaev interested in grappling match with Jon Jones",
+      "source": "MMA Fighting",
+      "ts": "2026-12-01T19:52:52+00:00",
+      "cluster": "cb8fb234a51"
     }
   ],
   "digest_items": [],
