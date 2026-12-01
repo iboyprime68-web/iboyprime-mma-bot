@@ -1,5 +1,6 @@
 {
   "seen": {
+    "db75ade848f635cd": 1796169539.5849385,
     "0e83c023548c4197": 1796169473.2815166,
     "7f9dacaea7107922": 1796169392.9963946,
     "4b7a84532ecfaff9": 1796169392.9692976,
@@ -2498,8 +2499,7 @@
     "feef99da2774b95e": 1795109959.6709075,
     "caf5b86b807c2020": 1795109893.341249,
     "1c31568ab250d437": 1795109850.6615794,
-    "47f3aa7bd9ab74db": 1795109813.650545,
-    "299a0b7677c40e49": 1795109747.7488773
+    "47f3aa7bd9ab74db": 1795109813.650545
   },
   "initialized": true,
   "v": 4,
@@ -3355,6 +3355,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-01T21:44:02+00:00",
       "cluster": "cb23e023a5e"
+    },
+    {
+      "t": "Navajo Stirling Reveals Plan For Carlos Ulberg’s Heavyweight Move",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-01T22:04:19+00:00",
+      "cluster": "c7ac290a477"
     }
   ],
   "digest_items": [],
