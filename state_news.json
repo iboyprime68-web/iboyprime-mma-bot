@@ -1,5 +1,6 @@
 {
   "seen": {
+    "fdeea3760dad538f": 1796168341.9248974,
     "2963d406cf48e962": 1796168317.0502002,
     "01ac4309d8535900": 1796168250.1708057,
     "9b236face1dde216": 1796168224.100643,
@@ -2498,8 +2499,7 @@
     "75583566480b9ed9": 1795108295.7518258,
     "ba312b49cee2d568": 1795108271.056962,
     "c6ff1ae822af3c65": 1795075596.9176419,
-    "9ff1224783311d28": 1795075596.8948264,
-    "3e45b1930ff0d561": 1795075596.871461
+    "9ff1224783311d28": 1795075596.8948264
   },
   "initialized": true,
   "v": 4,
@@ -3169,6 +3169,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-01T13:06:23+00:00",
       "cluster": "c04f5cf1961"
+    },
+    {
+      "t": "Matt Brown admits ‘it’s definitely a possibility’ UFC is punishing Ian Machado Garry with his fight at UFC Saudi Arabia",
+      "source": "MMA Fighting",
+      "ts": "2026-12-01T13:55:17+00:00",
+      "cluster": "cd84a8d608b"
     }
   ],
   "digest_items": [],
