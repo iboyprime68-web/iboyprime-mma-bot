@@ -1,5 +1,6 @@
 {
   "seen": {
+    "17a020435cf160ab": 1796168561.2863333,
     "603d5e344b412f98": 1796168536.734025,
     "7b8f0d8e3f6a510f": 1796168536.7179787,
     "3f7f2c5aa0b4b2c8": 1796168494.3444376,
@@ -2498,8 +2499,7 @@
     "4d458a9b404fd8d8": 1795108583.6182039,
     "41d47f138a50ec89": 1795108557.0544333,
     "de84ec2e5ba8f2a1": 1795108531.7982473,
-    "fd51baa36fbf15bb": 1795108506.6536841,
-    "eec30902261bd40d": 1795108480.8886256
+    "fd51baa36fbf15bb": 1795108506.6536841
   },
   "initialized": true,
   "v": 4,
@@ -3217,6 +3217,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-01T14:09:41+00:00",
       "cluster": "c132dffc490"
+    },
+    {
+      "t": "Ian Machado Garry comments on ‘fake’ title fight between Carlos Prates and Michael Morales",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-01T15:00:00+00:00",
+      "cluster": "c0f6ef75b7a"
     }
   ],
   "digest_items": [],
