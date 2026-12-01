@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c56e944f0c4d4f66": 1796100513.8518758,
     "5bc0ae9c0029899e": 1796100466.9736059,
     "5ddeb2677e0f91b3": 1796100466.956533,
     "8afbdb1de1e3cc43": 1796100466.9544435,
@@ -2498,8 +2499,7 @@
     "9fa61f89f86358c8": 1795048628.7983875,
     "4e9dd4cc31a42288": 1795048566.6864843,
     "f6e32d2b8faf7a23": 1795048497.9933271,
-    "3886bcf03bf7a77c": 1795048454.6716475,
-    "4b665cd4fd9711a7": 1795048428.3196666
+    "3886bcf03bf7a77c": 1795048454.6716475
   },
   "initialized": true,
   "v": 4,
@@ -3379,6 +3379,12 @@
       "source": "Sherdog",
       "ts": "2026-11-30T17:55:45+00:00",
       "cluster": "c9d9ab04a26"
+    },
+    {
+      "t": "UFC's Jon Anik Makes Bold Prediction for Heavyweight Contender Josh Hokit",
+      "source": "Yahoo Sports",
+      "ts": "2026-11-30T20:15:00+00:00",
+      "cluster": "ce8ca2bcf33"
     }
   ],
   "digest_items": [],
