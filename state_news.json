@@ -1,5 +1,6 @@
 {
   "seen": {
+    "206f65a4753e0513": 1796169193.3035476,
     "f88a5ef5fc957f2b": 1796169126.9650126,
     "70bfa88af7d0f202": 1796169080.5655038,
     "50f012d20e07a661": 1796169080.5411563,
@@ -2498,8 +2499,7 @@
     "7967017832faa6c9": 1795109549.2601876,
     "65ea2e1a826fb788": 1795109522.3510144,
     "984a93024bc7d528": 1795109477.1080828,
-    "df6cd88dceb3cec2": 1795109410.829712,
-    "99ae2f62ce140780": 1795109344.4813836
+    "df6cd88dceb3cec2": 1795109410.829712
   },
   "initialized": true,
   "v": 4,
@@ -3325,6 +3325,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-01T18:28:26+00:00",
       "cluster": "ccf230f2d00"
+    },
+    {
+      "t": "Luke Riley wants Tommy McMillen now, 'but he's going to stumble before then'",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-01T18:50:26+00:00",
+      "cluster": "cc3f351a38c"
     }
   ],
   "digest_items": [],
