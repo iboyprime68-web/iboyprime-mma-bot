@@ -1,5 +1,7 @@
 {
   "seen": {
+    "f3e487b73bcd6ba4": 1796244922.130331,
+    "4c658cfaa3780004": 1796244922.120794,
     "e5ccd48e06ecabd8": 1796244894.7020793,
     "c01f809308d700af": 1796244894.687068,
     "c88fef063416e6a7": 1796244868.0143225,
@@ -2497,9 +2499,7 @@
     "26bc5b025c1e8f9d": 1795135748.9360673,
     "48d3cf76050525aa": 1795135680.1072643,
     "93e6d5b12cec73eb": 1795135680.0890472,
-    "5070d26acc806d07": 1795135618.7270865,
-    "d855ec6622d56f9e": 1795135550.9980867,
-    "6ef4c063b67f76e9": 1795135550.980559
+    "5070d26acc806d07": 1795135618.7270865
   },
   "initialized": true,
   "v": 4,
@@ -3145,6 +3145,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-02T01:40:03+00:00",
       "cluster": "c6c057d56b6"
+    },
+    {
+      "t": "Jon Jones set to reunite with old rival as he partners with Middle Eastern MMA promotion",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-02T16:00:00+00:00",
+      "cluster": "cebe989fd4a"
     }
   ],
   "digest_items": [],
