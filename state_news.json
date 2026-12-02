@@ -1,5 +1,7 @@
 {
   "seen": {
+    "d7e9a852b6f1e0f9": 1796246466.5549395,
+    "14592e265c48acfc": 1796246466.5507915,
     "a7e8dd19179dfeaf": 1796246399.2939754,
     "fb525eca84dd800d": 1796246331.3570926,
     "4e1f9dcfb826b8df": 1796246264.4498708,
@@ -2497,9 +2499,7 @@
     "88741c0cf699a9c7": 1795137185.33464,
     "5d6c878e070fba5a": 1795136995.6465921,
     "ead9979f9ba144b1": 1795136927.6162205,
-    "0794b9a85f937841": 1795136799.9503627,
-    "dc0bba77a7727c57": 1795136799.9488618,
-    "ed2617014a73d184": 1795136799.9475026
+    "0794b9a85f937841": 1795136799.9503627
   },
   "initialized": true,
   "v": 4,
@@ -2527,12 +2527,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-01T03:00:00+00:00",
       "cluster": "c28b68485a6"
-    },
-    {
-      "t": "MMA Junkie Radio #3723: UFC guests Kevin Holland, Amir Albazi, plus drama at 205",
-      "source": "Yahoo Sports",
-      "ts": "2026-11-30T21:20:27+00:00",
-      "cluster": "c59a81deb42"
     },
     {
       "t": "UFC's Song Yadong Gives Surprising Answer Regarding UFC Title Fight Chances",
@@ -3319,6 +3313,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-02T20:25:07+00:00",
       "cluster": "c2569cff1d0"
+    },
+    {
+      "t": "Yaroslav Amosov responds to the narrative of Ian Machado Garry being punished with UFC Saudi Arabia fight",
+      "source": "MMA Sucka",
+      "ts": "2026-12-02T20:29:16+00:00",
+      "cluster": "c7ded95ea85"
     }
   ],
   "digest_items": [],
