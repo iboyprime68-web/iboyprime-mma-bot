@@ -1,5 +1,7 @@
 {
   "seen": {
+    "7e96c746ffbf589c": 1796247161.5600734,
+    "a6781ddb7deb00f1": 1796247161.5503845,
     "7b799a5a5cefcf9e": 1796247083.9060872,
     "9e9bc7ab5a325eb4": 1796247016.8955925,
     "ac4dedfdcc39c129": 1796247016.8865666,
@@ -2497,9 +2499,7 @@
     "cf32731fcc2eef91": 1795162862.2462835,
     "c5e789114475d716": 1795162795.5682647,
     "82d0653e7056c67c": 1795162729.0745275,
-    "d5ba1d304428bf51": 1795162662.0832806,
-    "6a1932ccf7f6953e": 1795162619.0415657,
-    "8a09f976c257bf0e": 1795162594.7618244
+    "d5ba1d304428bf51": 1795162662.0832806
   },
   "initialized": true,
   "v": 4,
@@ -3379,6 +3379,12 @@
       "source": "1News",
       "ts": "2026-12-02T20:48:57+00:00",
       "cluster": "ca0e3ed2865"
+    },
+    {
+      "t": "Latest UFC Sydney fight card, Paramount+ start time, date and location | Salkilld vs. Saint Denis",
+      "source": "MMA Mania",
+      "ts": "2026-12-02T20:56:37+00:00",
+      "cluster": "cb139f4a4ab"
     }
   ],
   "digest_items": [],
