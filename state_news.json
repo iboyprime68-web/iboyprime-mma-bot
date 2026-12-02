@@ -1,5 +1,6 @@
 {
   "seen": {
+    "57fb08eafc7c8648": 1796245149.8821614,
     "001c7fc26274572e": 1796245124.3431273,
     "c68d1f4be4464935": 1796245097.5150065,
     "9ea2038657ea4a2c": 1796245072.1884446,
@@ -2498,8 +2499,7 @@
     "f93cd55a64027ac0": 1795135927.4196906,
     "72a6784801bba935": 1795135816.716081,
     "d3ee95dd45c63461": 1795135816.709204,
-    "6bc9524fc6e9d899": 1795135816.6930356,
-    "01811762b4fdf5fd": 1795135748.9554627
+    "6bc9524fc6e9d899": 1795135816.6930356
   },
   "initialized": true,
   "v": 4,
@@ -3193,6 +3193,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-02T02:18:17+00:00",
       "cluster": "c4d99e1111c"
+    },
+    {
+      "t": "Former UFC contender vacates his Oktagon MMA title amid calls for Dana White to re-sign him",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-02T19:00:00+00:00",
+      "cluster": "c0362c0d9a7"
     }
   ],
   "digest_items": [],
