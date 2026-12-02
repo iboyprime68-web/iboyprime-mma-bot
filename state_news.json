@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2362cc18eac1c419": 1796244968.9999895,
     "f3e487b73bcd6ba4": 1796244922.130331,
     "4c658cfaa3780004": 1796244922.120794,
     "e5ccd48e06ecabd8": 1796244894.7020793,
@@ -2498,8 +2499,7 @@
     "01091d614481af95": 1795135748.9367163,
     "26bc5b025c1e8f9d": 1795135748.9360673,
     "48d3cf76050525aa": 1795135680.1072643,
-    "93e6d5b12cec73eb": 1795135680.0890472,
-    "5070d26acc806d07": 1795135618.7270865
+    "93e6d5b12cec73eb": 1795135680.0890472
   },
   "initialized": true,
   "v": 4,
@@ -3151,6 +3151,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-02T16:00:00+00:00",
       "cluster": "cebe989fd4a"
+    },
+    {
+      "t": "Khamzat Chimaev challenges Jon Jones to grapple, calls him UFC's GOAT",
+      "source": "Sherdog",
+      "ts": "2026-12-01T21:26:48+00:00",
+      "cluster": "cc51a0d49e4"
     }
   ],
   "digest_items": [],
