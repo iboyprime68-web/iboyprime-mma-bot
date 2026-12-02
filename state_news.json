@@ -1,5 +1,7 @@
 {
   "seen": {
+    "bb4f274469f36971": 1796245919.9965334,
+    "4fafa22718c5a804": 1796245919.9833376,
     "af1b5a4705f71ecb": 1796245853.3827052,
     "7b1968b611356d8c": 1796245785.6490948,
     "bece42ecffae87ad": 1796245718.0495985,
@@ -2497,9 +2499,7 @@
     "afd36cbfcde168cc": 1795136406.786743,
     "fe83be123c52cfc8": 1795136406.7658725,
     "0aad53ae23684abe": 1795136406.7645936,
-    "8c8644f17ae1e740": 1795136406.7638102,
-    "564995bfaa6106d7": 1795136406.7637117,
-    "f51518047b12c9de": 1795136406.7634683
+    "8c8644f17ae1e740": 1795136406.7638102
   },
   "initialized": true,
   "v": 4,
@@ -3265,6 +3265,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-02T16:20:19+00:00",
       "cluster": "ca8ceddc9c2"
+    },
+    {
+      "t": "Ki UFC? Scott Coker and Co. find surprising ally in push for ‘grounded’ rule change",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-02T17:07:35+00:00",
+      "cluster": "c8410c20b55"
     }
   ],
   "digest_items": [],
