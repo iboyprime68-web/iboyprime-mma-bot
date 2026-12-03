@@ -1,5 +1,7 @@
 {
   "seen": {
+    "1987a828c1b3b2e0": 1796333222.7331486,
+    "d74299505dfa283f": 1796333222.720754,
     "f74696fdc719701b": 1796333160.9455998,
     "aafa0d0539b6eff9": 1796333160.9389904,
     "a096a0d996d3e824": 1796333160.9382396,
@@ -2497,9 +2499,7 @@
     "1e6eca6ab2e9c952": 1795196804.274225,
     "17aa48eb29f232f8": 1795196778.0325196,
     "09ca72bb00132a18": 1795196753.138548,
-    "6f1f1da0c6322d53": 1795196728.2154253,
-    "b91df1d308368667": 1795196702.4320843,
-    "c992a03c275dffdf": 1795196658.2265468
+    "6f1f1da0c6322d53": 1795196728.2154253
   },
   "initialized": true,
   "v": 4,
@@ -2737,12 +2737,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-02T16:00:00+00:00",
       "cluster": "cebe989fd4a"
-    },
-    {
-      "t": "Khamzat Chimaev challenges Jon Jones to grapple, calls him UFC's GOAT",
-      "source": "Sherdog",
-      "ts": "2026-12-01T21:26:48+00:00",
-      "cluster": "cc51a0d49e4"
     },
     {
       "t": "‘Brutal reminder’: Pros react to tragic death of Sho Sekihara",
@@ -3307,6 +3301,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-03T18:36:26+00:00",
       "cluster": "cc1a101f371"
+    },
+    {
+      "t": "Former UFC fighter vacates Oktagon title",
+      "source": "Sherdog",
+      "ts": "2026-12-03T02:25:57+00:00",
+      "cluster": "c0926498dfb"
     }
   ],
   "digest_items": [],
