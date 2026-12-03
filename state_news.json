@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d04bbab582faf49c": 1796334568.9227095,
     "e30d057891591546": 1796334502.1917953,
     "d3baf68395f1cfdb": 1796334477.0256152,
     "e594cd5ae2df2b26": 1796334431.2662656,
@@ -2498,8 +2499,7 @@
     "af0a902fad99bccd": 1795197635.4183545,
     "be2d93e686879cfe": 1795197635.4134426,
     "85d01d448c9eb083": 1795197635.4070208,
-    "cad9ad2518d6d166": 1795197635.401613,
-    "2052a5cd9caa7818": 1795197635.4013727
+    "cad9ad2518d6d166": 1795197635.401613
   },
   "initialized": true,
   "v": 4,
@@ -3427,6 +3427,12 @@
       "source": "Sports Illustrated",
       "ts": "2026-12-03T21:38:29+00:00",
       "cluster": "cc9b25ee14c"
+    },
+    {
+      "t": "Jason Jackson wants UFC Deal, Rashad Evans says he's earned It",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-03T21:32:29+00:00",
+      "cluster": "c91f6455d46"
     }
   ],
   "digest_items": [],
