@@ -1,5 +1,6 @@
 {
   "seen": {
+    "dfa4daac43180a54": 1796331530.269851,
     "0371448e77442a76": 1796331504.7279534,
     "a9fbff30219ac9f8": 1796331477.2049594,
     "cc0f97504b9ffe34": 1796331452.0603695,
@@ -2498,8 +2499,7 @@
     "a2d345e3816dda65": 1795163461.5141382,
     "52fa7055587f5d88": 1795163395.2664838,
     "9a08ea6f3bfb79d7": 1795163395.2474422,
-    "69d2d6be8b22ad12": 1795163370.3548012,
-    "7b8be5ade1cfeb51": 1795163324.9002864
+    "69d2d6be8b22ad12": 1795163370.3548012
   },
   "initialized": true,
   "v": 4,
@@ -3115,6 +3115,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-02T18:30:29+00:00",
       "cluster": "c32d8ceabb9"
+    },
+    {
+      "t": "Reaction: Shara Magomedov out; Israel Adesanya gets new main event opponent for UFC Saudi Arabia",
+      "source": "MMA Fighting",
+      "ts": "2026-12-03T14:30:51+00:00",
+      "cluster": "c396a30c72d"
     }
   ],
   "digest_items": [],
