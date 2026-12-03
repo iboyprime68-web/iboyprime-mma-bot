@@ -1,5 +1,7 @@
 {
   "seen": {
+    "baf7f05a73f4af84": 1796332691.0290215,
+    "48fae9ddfda707d1": 1796332691.0193102,
     "81fb78a00df86033": 1796332624.4733593,
     "6c2a32196dd5f626": 1796332624.4632375,
     "386c23424c566217": 1796332598.4309394,
@@ -2497,9 +2499,7 @@
     "00eb99a5147d6174": 1795196503.360031,
     "353ee7acfac2ce83": 1795196477.0253294,
     "84540088148ca98c": 1795196451.5010748,
-    "c4d88bdfd5dc0e66": 1795196426.3046246,
-    "167bde7a88be68e3": 1795196400.8778205,
-    "d3de7521f9006eeb": 1795196376.0600498
+    "c4d88bdfd5dc0e66": 1795196426.3046246
   },
   "initialized": true,
   "v": 4,
@@ -3259,6 +3259,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-03T15:18:45+00:00",
       "cluster": "c314ae07a40"
+    },
+    {
+      "t": "Demetrious Johnson vs Merab Dvalishvili announced as UFC legend makes his debut in RAF",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-03T15:22:32+00:00",
+      "cluster": "c83e547a42f"
     }
   ],
   "digest_items": [],
