@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e30d057891591546": 1796334502.1917953,
     "d3baf68395f1cfdb": 1796334477.0256152,
     "e594cd5ae2df2b26": 1796334431.2662656,
     "b5f7cc317c460a7d": 1796334431.2587667,
@@ -2498,8 +2499,7 @@
     "be2d93e686879cfe": 1795197635.4134426,
     "85d01d448c9eb083": 1795197635.4070208,
     "cad9ad2518d6d166": 1795197635.401613,
-    "2052a5cd9caa7818": 1795197635.4013727,
-    "812a299dbf4e15e4": 1795197635.3975575
+    "2052a5cd9caa7818": 1795197635.4013727
   },
   "initialized": true,
   "v": 4,
@@ -3421,6 +3421,12 @@
       "source": "Sherdog",
       "ts": "2026-12-03T04:17:54+00:00",
       "cluster": "c65749be68a"
+    },
+    {
+      "t": "UFC Saudi Arabia Personnel Reportedly Woken Up by Nearby Missile Attack in Riyadh",
+      "source": "Sports Illustrated",
+      "ts": "2026-12-03T21:38:29+00:00",
+      "cluster": "cc9b25ee14c"
     }
   ],
   "digest_items": [],
