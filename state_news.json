@@ -1,5 +1,6 @@
 {
   "seen": {
+    "386f8b682fca352d": 1796331774.8334165,
     "86968c5717ecbf9f": 1796331730.244732,
     "f0bc4d84b2bc23dc": 1796331730.2329092,
     "e1d8ac430b4810d4": 1796331688.0204105,
@@ -2498,8 +2499,7 @@
     "91dbd2ce183834d9": 1795164227.722935,
     "b15ceff98f95b7a2": 1795164098.520284,
     "742251d011749923": 1795163845.2928638,
-    "cdaf0e7a748b03f9": 1795163677.98359,
-    "17af872ad698e0ee": 1795163677.9645402
+    "cdaf0e7a748b03f9": 1795163677.98359
   },
   "initialized": true,
   "v": 4,
@@ -3157,6 +3157,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-02T22:00:00+00:00",
       "cluster": "c83a89343f5"
+    },
+    {
+      "t": "UFC commentator Joe Rogan swears off political talk on podcast after ‘President Rogan’ suggestion",
+      "source": "MMA Fighting",
+      "ts": "2026-12-03T17:48:13+00:00",
+      "cluster": "ce3dc3c1d5a"
     }
   ],
   "digest_items": [],
