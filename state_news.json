@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0371448e77442a76": 1796331504.7279534,
     "a9fbff30219ac9f8": 1796331477.2049594,
     "cc0f97504b9ffe34": 1796331452.0603695,
     "c230b59fd96f84a9": 1796331426.639629,
@@ -2498,8 +2499,7 @@
     "52fa7055587f5d88": 1795163395.2664838,
     "9a08ea6f3bfb79d7": 1795163395.2474422,
     "69d2d6be8b22ad12": 1795163370.3548012,
-    "7b8be5ade1cfeb51": 1795163324.9002864,
-    "84a8dac1ca065b25": 1795163324.882102
+    "7b8be5ade1cfeb51": 1795163324.9002864
   },
   "initialized": true,
   "v": 4,
@@ -3109,6 +3109,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-03T02:09:19+00:00",
       "cluster": "c446f84ff59"
+    },
+    {
+      "t": "Portion of the UFC's Year-Ending UFC 335 Fight Card Set to Air on CBS",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-02T18:30:29+00:00",
+      "cluster": "c32d8ceabb9"
     }
   ],
   "digest_items": [],
