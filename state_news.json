@@ -1,5 +1,6 @@
 {
   "seen": {
+    "aa331fb5bdf6e4cd": 1796331360.9118302,
     "7de9f53e5bdd59c2": 1796331335.75297,
     "46fbcadc46b9b14f": 1796247893.9534836,
     "4ffe92b75bcb9cd9": 1796247893.9426303,
@@ -2498,8 +2499,7 @@
     "e6653efc86603402": 1795163324.88077,
     "7c611bacd2b0e5bb": 1795163324.8795755,
     "dbe6a1e7d7ed504a": 1795163258.4595335,
-    "60bf36ce0dd800b5": 1795163191.871985,
-    "501bbd1b3ab1b9ed": 1795163191.8647883
+    "60bf36ce0dd800b5": 1795163191.871985
   },
   "initialized": true,
   "v": 4,
@@ -3079,6 +3079,12 @@
       "source": "Sherdog",
       "ts": "2026-12-02T07:53:34+00:00",
       "cluster": "c5cfa626d85"
+    },
+    {
+      "t": "Conor McGregor calls UFC 329 comeback flop ‘something I’m still dealing with traumatically’",
+      "source": "MMA Fighting",
+      "ts": "2026-12-02T17:24:42+00:00",
+      "cluster": "cbad1d4442e"
     }
   ],
   "digest_items": [],
