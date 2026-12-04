@@ -3664,7 +3664,6 @@
     0
   ],
   "yt_eval": [
-    "https://bloodyelbow.com/?p=342768",
     "CBMivAFBVV95cUxPQmtQcWxuN3htWmwxZ2tYNkdid3dCTkh4UWxRcWhXNk1tcjlMOU9QNlpNRmJ0NGtUVUVIRnltaEQtMjFDb01hLUZJMm9GNFVJdmIxM3VhQzlJTDVYcTdHdk5CVUZ4aXZVbVkwaGtFTEJDNllBU2F0ekExTUNhdTR1ZFhfUmtuUDRuNGo4dmxaM2haRDFiNzVaUVJjY3Y3bWlqTDBuWTBvcXZ4c1lXaVpEVW95RXhoQWtQX3JLcw",
     "CBMie0FVX3lxTFBicE1Lb2s0elU5ellSMDlPWFEwWWd6Rk1BM2ZYaTRwdV9YTlpxd2MwdUtMdTBkeWZFOXJoekhadGtReG5fZlNkem8wc0pSMjVGNzZ5Y0pBUGpHOWJNSkJ5QW5BVlhtZU1ZSFVZNExhdk5pTTRJRXRzSHEySQ",
     "https://www.mmamania.com/?p=487428",
@@ -5163,25 +5162,17 @@
     "CBMiuwFBVV95cUxNM2VxOG5KeTMzX1RwSC1Yd05RYlBMSENTVVhMOEIwX2FrSk1BYUJvaUdSZjQwZ212UzQ5Y19mSTlVS0xnX3RfRlFXblRBamZyUjFPWlRmNzM4eXY4MFFKcHlMN1JkX09jOWFTLTR5RnFtUlBXV2pTaXY0d25mcUNMNDVqMHNnMC1tRmV0MjJxQWNTQ2o2OWN6UWxvTURyMmpNX0Noa09kRVBLNjF2NElLbXVOQ3ZKZngwaTZR",
     "https://www.mmamania.com/?p=489299",
     "CBMijwFBVV95cUxObHdaeEVkVWFNS3V5SGN5XzYtejJZcmwxQVA0LWVwYXJDV25qREJ5bnFuNU4weTlBVVdmbHhwMmhOZ2tQOWxweURhNU5Gcm43TkV3c0R4NTJMN3ZWYVUwT1ZMTDhBTFhwTkhqekdLalcwM1FsUHkyNzNvZ1BQQ1BlYkc5dWtMSEIyWDlSNnJQRQ",
-    "https://www.mmamania.com/?p=489735"
+    "https://www.mmamania.com/?p=489735",
+    "CBMirgFBVV95cUxQaGlLaktWMFpFZW1sU0xVZHJrWlQtZ2pXYWRsZFI5cGFZM1hWdTVySTNxUzVoUVdoLVdpaDk5VWhsS1A4eUR0VGdEMFNXdjFXdjNZOXJfa1UtdkRwUzR3WTh1UEo0Y1NEdlY0SkkxUlo1ZDUxRkhhRnFybGp2blBVRkcwZkRyTEZzZ2RpX1Q3RkJJTnRhNld5Q3JEZktfS3paYkpoM0dONHRIc2J3QkE"
   ],
   "daily": {
     "d": "2026-12-04",
-    "ai": 120,
+    "ai": 122,
     "staged": 0,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-14T15:11:28.422071+00:00",
-      "t": "Jon Jones rules out UFC return after disappointment of missing White House event",
-      "names": [
-        "jones",
-        "house"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-15T14:06:18.781723+00:00",
       "t": "Alexander Volkanovski Proposes Justin Gaethje Lightweight Title Superfight",
@@ -6524,6 +6515,15 @@
         "kopylov"
       ],
       "img": "cutout:israel-adesanya"
+    },
+    {
+      "ts": "2026-12-04T20:26:50.957659+00:00",
+      "t": "Charles Oliveira calls for Justin Gaethje's retirement to keep the lightweight division moving forward",
+      "names": [
+        "oliveira",
+        "gaethje"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6670,16 +6670,16 @@
     "199ab5884175c4e9": 1795953374.4754653,
     "98738413e93ecaaf": 1795983220.5253482,
     "95a41d73dcc2da29": 1795984725.117424,
-    "1726719236710748": 1796044684.1025503
+    "1726719236710748": 1796044684.1025503,
+    "330f771f4a79585a": 1796416026.8160672
   },
   "pinged_titles": [
     [
-      "Pereira calls out the Trump affiliated UFC chief business officer Hunter Campbell",
-      1796044684.1025503,
+      "Charles Oliveira calls for Justin Gaethje's retirement to keep the lightweight division moving forward",
+      1796416026.8160672,
       [
-        "campbell",
-        "pereira",
-        "trump"
+        "gaethje",
+        "oliveira"
       ]
     ]
   ]
