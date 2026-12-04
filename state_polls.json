@@ -1,14 +1,13 @@
 {
   "v": 2,
-  "cursor": 37,
+  "cursor": 38,
   "staged_at": [
-    "2026-11-30T22:42:56.296242+00:00",
     "2026-12-02T07:02:53.618451+00:00",
     "2026-12-03T11:44:30.098929+00:00",
-    "2026-12-04T08:56:53.794662+00:00"
+    "2026-12-04T08:56:53.794662+00:00",
+    "2026-12-04T18:08:19.889330+00:00"
   ],
   "asked": [
-    "What is the greatest what-if in UFC history?",
     "What does the UFC need to bring back?",
     "Who is the greatest double champion in UFC history?",
     "What is the worst referee mistake in UFC history?",
@@ -47,33 +46,34 @@
     "What is the most stacked division in the UFC right now?",
     "Which redemption arc are you most invested in right now?",
     "Which late main event replacement is the most cursed in UFC history?",
-    "Adesanya changed camps and coaches before UFC Saudi Arabia. Which corner shakeup actually saved a career?"
+    "Adesanya changed camps and coaches before UFC Saudi Arabia. Which corner shakeup actually saved a career?",
+    "Which division needs saving right now?"
   ],
   "last_entry": {
-    "q": "Adesanya changed camps and coaches before UFC Saudi Arabia. Which corner shakeup actually saved a career?",
+    "q": "Which division needs saving right now?",
     "type": "poll",
     "options": [
       {
-        "label": "Adesanya's switch",
-        "emoji": "🔄",
+        "label": "Heavyweight",
+        "emoji": "🦕",
         "art": ""
       },
       {
-        "label": "GSP and Zahabi",
-        "emoji": "🧠",
-        "art": "A quiet corner stool beside a folded towel, harsh overhead gym light, empty arena darkness behind"
+        "label": "Light heavyweight",
+        "emoji": "🌵",
+        "art": ""
       },
       {
-        "label": "Cejudo and Eric Albarracin",
-        "emoji": "🥇",
-        "art": "A gold medal hanging from a hook in a dim locker room, single spotlight, dust in the air"
+        "label": "Middleweight",
+        "emoji": "🌀",
+        "art": ""
       },
       {
-        "label": "Other (comment below)",
-        "emoji": "🧳",
+        "label": "Flyweight",
+        "emoji": "🐜",
         "art": ""
       }
     ],
-    "gag": "A confused cornerman holding a map upside down outside the wrong arena gate at night"
+    "gag": "a grandmother in a sparkly fight robe shadowboxing in her living room while the kettle boils"
   }
 }
