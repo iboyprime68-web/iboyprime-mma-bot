@@ -1,5 +1,6 @@
 {
   "seen": {
+    "f37f3636213442fe": 1796380487.0959034,
     "9b905aec0cb193e8": 1796380461.5395615,
     "24a1d5fd4afc14bf": 1796380436.199199,
     "76b3b8fe73571f85": 1796380410.5602636,
@@ -2498,8 +2499,7 @@
     "9780781aa412e7b5": 1795197774.0266147,
     "7e68d845ed413696": 1795197774.0263553,
     "7fc86f9b462a7b1e": 1795197707.6467514,
-    "4d904d3458309d75": 1795197661.678489,
-    "af0a902fad99bccd": 1795197635.4183545
+    "4d904d3458309d75": 1795197661.678489
   },
   "initialized": true,
   "v": 4,
@@ -3169,6 +3169,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-03T12:00:00+00:00",
       "cluster": "cba72bba439"
+    },
+    {
+      "t": "Jose Aldo announces his second match since UFC retirement after the grappling draw with Marlon Vera",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-03T13:00:00+00:00",
+      "cluster": "c49b687ccc7"
     }
   ],
   "digest_items": [],
