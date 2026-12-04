@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6d32cc37e4e58bd2": 1796413819.882865,
     "fc34e5c6416cbc69": 1796413751.0806046,
     "4ce3ab2d99fbb1de": 1796413751.0548732,
     "21ff2451fa50936d": 1796413681.9965963,
@@ -2498,8 +2499,7 @@
     "87c426b11d7fba4a": 1795242181.922119,
     "e86244f13d6a7971": 1795242181.9188132,
     "01a9eb6ddf97c84b": 1795242181.9166074,
-    "219231cb4d56b6f3": 1795242181.8899176,
-    "4b5daa9e177cdbdf": 1795242181.8875098
+    "219231cb4d56b6f3": 1795242181.8899176
   },
   "initialized": true,
   "v": 4,
@@ -3475,6 +3475,12 @@
       "source": "Sherdog",
       "ts": "2026-12-04T04:44:18+00:00",
       "cluster": "c92f681e7cd"
+    },
+    {
+      "t": "Video: UFC Saudi Arabia full card faceoffs with Adesanya-Kopylov, Machado Garry-Amosov",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-04T14:40:18+00:00",
+      "cluster": "cdfec94b58e"
     }
   ],
   "digest_items": [],
