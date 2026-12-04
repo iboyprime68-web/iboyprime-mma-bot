@@ -1,5 +1,6 @@
 {
   "seen": {
+    "430e80a04a357b1f": 1796414682.6317313,
     "0ca05a4d8fbb070f": 1796414656.3341897,
     "a2a13e7e12f0a0ac": 1796414588.2957766,
     "f13fd5e51fae274c": 1796414588.2764113,
@@ -2498,8 +2499,7 @@
     "c5c0014ca58fc1b3": 1795243227.741707,
     "9ba1453586ad5d22": 1795242853.42877,
     "7980e905f2241bc7": 1795242787.7414486,
-    "0a2fb290ad7bbd58": 1795242787.7331195,
-    "5c3cb8687eb726b9": 1795242787.7323046
+    "0a2fb290ad7bbd58": 1795242787.7331195
   },
   "initialized": true,
   "v": 4,
@@ -3559,6 +3559,12 @@
       "source": "StreetInsider",
       "ts": "2026-12-04T19:23:48+00:00",
       "cluster": "cf1e6f38e04"
+    },
+    {
+      "t": "Faceoffs! Garry towers over Amosov, Izzy claps Kopylov at UFC Saudi Arabia",
+      "source": "MMA Mania",
+      "ts": "2026-12-04T13:43:51+00:00",
+      "cluster": "c8b470aa784"
     }
   ],
   "digest_items": [],
