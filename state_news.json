@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1b2241a30d2b3b84": 1796413277.304656,
     "1b6be2fa9519c4da": 1796413250.7086346,
     "d69b40f7103b55b6": 1796413225.4080591,
     "e277dfeeef6cf720": 1796413199.983462,
@@ -2498,8 +2499,7 @@
     "9c9c1fb9b57d87cf": 1795220886.0583105,
     "9dba203aa0e5647a": 1795220818.9492867,
     "38ffed043d34b304": 1795220691.2448502,
-    "d0cc00425ac57639": 1795220415.6998868,
-    "5fb0f0a8e3d6f341": 1795220371.8064723
+    "d0cc00425ac57639": 1795220415.6998868
   },
   "initialized": true,
   "v": 4,
@@ -3379,6 +3379,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-04T13:06:31+00:00",
       "cluster": "c26fd18f333"
+    },
+    {
+      "t": "Israel Adesanya’s opponent makes weight on 3 days’ notice to rescue UFC Saudi Arabia main event",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-04T12:57:35+00:00",
+      "cluster": "c1fa8ebaf51"
     }
   ],
   "digest_items": [],
