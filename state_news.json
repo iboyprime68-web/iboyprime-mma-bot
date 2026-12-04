@@ -1,5 +1,8 @@
 {
   "seen": {
+    "42cf86786b6baa2a": 1796414164.0112493,
+    "8e109800aa5621a7": 1796414163.9916399,
+    "8b858e7911ebc8a3": 1796414163.9728775,
     "2d1e6284bd92d9f7": 1796414096.0622404,
     "35e1a299df6d5983": 1796414069.5512106,
     "654675abcee63192": 1796414069.522667,
@@ -2496,10 +2499,7 @@
     "03e32434aefcb613": 1795242353.2702467,
     "09574c8e75b7e935": 1795242353.242362,
     "e29482f4be36eb83": 1795242353.21499,
-    "197c75bab7709d54": 1795242313.6671631,
-    "1c46e07dafe9c8b7": 1795242313.6416059,
-    "544b6478f8351adf": 1795242313.6166348,
-    "cf6742b3d293c3bc": 1795242247.486779
+    "197c75bab7709d54": 1795242313.6671631
   },
   "initialized": true,
   "v": 4,
@@ -2521,12 +2521,6 @@
       "source": "MMA Fighting",
       "ts": "2026-12-02T20:46:33+00:00",
       "cluster": "c3cbff4c36e"
-    },
-    {
-      "t": "Report: Tom Pagliarulo draws Kai Kamaka III for March 6 UFC debut",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-02T19:55:31+00:00",
-      "cluster": "c9b22c3931b"
     },
     {
       "t": "Renato Moicano Eyes Dan Hooker Fight, Unfazed by UFC Release",
@@ -3511,6 +3505,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-04T16:20:26+00:00",
       "cluster": "c52018dcb92"
+    },
+    {
+      "t": "Former UFC champion might change divisions after recent knockout loss",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-04T17:00:00+00:00",
+      "cluster": "c212e41018c"
     }
   ],
   "digest_items": [],
