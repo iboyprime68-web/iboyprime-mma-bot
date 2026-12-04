@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c5024c89f2646a98": 1796380847.6240191,
     "6111748fb4850e8a": 1796380822.0535252,
     "808a3fd2fe3e5cf0": 1796380822.044963,
     "adeecfa1d6754b0d": 1796380784.0881624,
@@ -2498,8 +2499,7 @@
     "017faf72ed5e00f1": 1795198657.5532477,
     "f6bdcf0ddb72983d": 1795198530.9061427,
     "9d382fa318e8f21f": 1795198530.9050815,
-    "9ee6605ab51369db": 1795198462.686472,
-    "3adcad1ed84465ef": 1795198395.5960941
+    "9ee6605ab51369db": 1795198462.686472
   },
   "initialized": true,
   "v": 4,
@@ -3247,6 +3247,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-03T22:10:18+00:00",
       "cluster": "cc840b55c3e"
+    },
+    {
+      "t": "Tommy McMillen slams Luke Riley in response to the Englishman’s recent callout",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-04T00:00:00+00:00",
+      "cluster": "c52f38131a4"
     }
   ],
   "digest_items": [],
