@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6c5beef0ee0af0ec": 1796414375.6814532,
     "5f490352c61cb25a": 1796414307.9014087,
     "316c6aa05c4f66cd": 1796414240.203213,
     "42cf86786b6baa2a": 1796414164.0112493,
@@ -2498,8 +2499,7 @@
     "14b4f8041794221f": 1795242445.1162424,
     "936dbd9075031662": 1795242445.0912893,
     "6a6a4a18be42168f": 1795242378.6100016,
-    "03e32434aefcb613": 1795242353.2702467,
-    "09574c8e75b7e935": 1795242353.242362
+    "03e32434aefcb613": 1795242353.2702467
   },
   "initialized": true,
   "v": 4,
@@ -3523,6 +3523,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-04T18:51:30+00:00",
       "cluster": "c1ad3ce174c"
+    },
+    {
+      "t": "'Not one person!' Sean O'Malley reveals no one at his gym thought he'd become UFC champ",
+      "source": "MMA Mania",
+      "ts": "2026-12-04T12:53:57+00:00",
+      "cluster": "c1b52ede6c5"
     }
   ],
   "digest_items": [],
