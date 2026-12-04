@@ -1,5 +1,6 @@
 {
   "seen": {
+    "64f4c6a8532bb486": 1796382257.5225458,
     "dfda96252b234875": 1796382190.9568172,
     "58cf811151b45280": 1796382190.953395,
     "39da1301239ad810": 1796382190.950982,
@@ -2498,8 +2499,7 @@
     "282fcaea9a0dbe89": 1795219359.6603255,
     "1beb6363b58613bd": 1795219291.20151,
     "9a4a9b270d7abcf2": 1795219244.259891,
-    "df1bcaefe6a66b81": 1795219244.2440886,
-    "0da07827a600dac9": 1795219219.0675218
+    "df1bcaefe6a66b81": 1795219244.2440886
   },
   "initialized": true,
   "v": 4,
@@ -3403,6 +3403,12 @@
       "source": "The Stats Zone",
       "ts": "2026-12-04T10:46:00+00:00",
       "cluster": "cd05eba6297"
+    },
+    {
+      "t": "UFC Fight Night: Mairon Santos vs Akbar Abdullaev Preview & Prediction",
+      "source": "The Stats Zone",
+      "ts": "2026-12-04T10:47:00+00:00",
+      "cluster": "cc0aa200ffe"
     }
   ],
   "digest_items": [],
