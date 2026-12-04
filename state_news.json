@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c13e1064a4bf5beb": 1796413302.7820072,
     "1b2241a30d2b3b84": 1796413277.304656,
     "1b6be2fa9519c4da": 1796413250.7086346,
     "d69b40f7103b55b6": 1796413225.4080591,
@@ -2498,8 +2499,7 @@
     "a725c03c429800b1": 1795220886.0757716,
     "9c9c1fb9b57d87cf": 1795220886.0583105,
     "9dba203aa0e5647a": 1795220818.9492867,
-    "38ffed043d34b304": 1795220691.2448502,
-    "d0cc00425ac57639": 1795220415.6998868
+    "38ffed043d34b304": 1795220691.2448502
   },
   "initialized": true,
   "v": 4,
@@ -3385,6 +3385,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-04T12:57:35+00:00",
       "cluster": "c1fa8ebaf51"
+    },
+    {
+      "t": "Morning Report: Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA",
+      "source": "MMA Fighting",
+      "ts": "2026-12-04T13:09:00+00:00",
+      "cluster": "c96843969a9"
     }
   ],
   "digest_items": [],
