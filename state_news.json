@@ -1,5 +1,6 @@
 {
   "seen": {
+    "24a1d5fd4afc14bf": 1796380436.199199,
     "76b3b8fe73571f85": 1796380410.5602636,
     "d04bbab582faf49c": 1796334568.9227095,
     "e30d057891591546": 1796334502.1917953,
@@ -2498,8 +2499,7 @@
     "7fc86f9b462a7b1e": 1795197707.6467514,
     "4d904d3458309d75": 1795197661.678489,
     "af0a902fad99bccd": 1795197635.4183545,
-    "be2d93e686879cfe": 1795197635.4134426,
-    "85d01d448c9eb083": 1795197635.4070208
+    "be2d93e686879cfe": 1795197635.4134426
   },
   "initialized": true,
   "v": 4,
@@ -3157,6 +3157,12 @@
       "source": "Sherdog",
       "ts": "2026-12-03T04:54:49+00:00",
       "cluster": "ceb425f3bf2"
+    },
+    {
+      "t": "Ian Machado Garry vs Yaroslav Amosov: Bloody Elbow staff predict the UFC Saudi Arabia co-main event",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-03T06:00:00+00:00",
+      "cluster": "cbdf036af5d"
     }
   ],
   "digest_items": [],
