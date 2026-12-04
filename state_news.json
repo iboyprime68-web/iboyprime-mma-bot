@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4852f0f40eae76d2": 1796413148.0646114,
     "2c2be00c70aecd63": 1796413121.8567772,
     "45745837d9233b64": 1796383693.2243917,
     "d3870e6b56ec5a9a": 1796383693.2136333,
@@ -2498,8 +2499,7 @@
     "adee109beda3865a": 1795220371.8055766,
     "fd41c3c89157cf39": 1795220242.3708253,
     "975ee165fb6be396": 1795220242.3644598,
-    "2e1854465b7628c1": 1795220242.361864,
-    "e8eef0313b829750": 1795220175.6798246
+    "2e1854465b7628c1": 1795220242.361864
   },
   "initialized": true,
   "v": 4,
@@ -3349,6 +3349,12 @@
       "source": "Sherdog",
       "ts": "2026-12-04T03:14:52+00:00",
       "cluster": "cb8b0cc8639"
+    },
+    {
+      "t": "Charles Oliveira reportedly requires last-minute medical procedure ahead of UFC 335 title defense",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-04T12:00:00+00:00",
+      "cluster": "c0a9273fd49"
     }
   ],
   "digest_items": [],
