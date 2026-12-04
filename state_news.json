@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0ca05a4d8fbb070f": 1796414656.3341897,
     "a2a13e7e12f0a0ac": 1796414588.2957766,
     "f13fd5e51fae274c": 1796414588.2764113,
     "45273f62c9296943": 1796414520.630895,
@@ -2498,8 +2499,7 @@
     "9ba1453586ad5d22": 1795242853.42877,
     "7980e905f2241bc7": 1795242787.7414486,
     "0a2fb290ad7bbd58": 1795242787.7331195,
-    "5c3cb8687eb726b9": 1795242787.7323046,
-    "c48c9da9fdcd2723": 1795242721.7167687
+    "5c3cb8687eb726b9": 1795242787.7323046
   },
   "initialized": true,
   "v": 4,
@@ -3553,6 +3553,12 @@
       "source": "NewsBreak: Local News & Alerts",
       "ts": "2026-12-04T19:23:36+00:00",
       "cluster": "cbf646b57ec"
+    },
+    {
+      "t": "Xtreme One Lands UFC FIGHT PASS as Exclusive Global Streaming Home for XFC 55",
+      "source": "StreetInsider",
+      "ts": "2026-12-04T19:23:48+00:00",
+      "cluster": "cf1e6f38e04"
     }
   ],
   "digest_items": [],
