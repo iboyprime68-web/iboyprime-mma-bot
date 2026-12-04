@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c71bfbfdf11c9e75": 1796383586.1209142,
     "41f618d2f531278f": 1796383560.7696536,
     "5074452fb48f7b72": 1796383496.8538258,
     "7dc3a820a1cb535c": 1796383496.8533227,
@@ -2498,8 +2499,7 @@
     "e8eef0313b829750": 1795220175.6798246,
     "6d0d2ca3e73cf3f0": 1795220108.7633212,
     "06be04e4186caee5": 1795220108.7578104,
-    "7b2ba0535036bf29": 1795220108.7565095,
-    "ec3fe46f29c8c5b1": 1795220041.0609076
+    "7b2ba0535036bf29": 1795220108.7565095
   },
   "initialized": true,
   "v": 4,
@@ -3481,6 +3481,12 @@
       "source": "CoinGabbar",
       "ts": "2026-12-04T11:15:00+00:00",
       "cluster": "cd9632967ed"
+    },
+    {
+      "t": "Jiri Prochazka reveals what went wrong in KO loss to Navajo Stirling at UFC Qatar",
+      "source": "Sherdog",
+      "ts": "2026-12-04T02:50:47+00:00",
+      "cluster": "cb1aca2d42c"
     }
   ],
   "digest_items": [],
