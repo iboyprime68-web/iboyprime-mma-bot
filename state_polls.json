@@ -1,14 +1,13 @@
 {
   "v": 2,
-  "cursor": 38,
+  "cursor": 39,
   "staged_at": [
-    "2026-12-02T07:02:53.618451+00:00",
     "2026-12-03T11:44:30.098929+00:00",
     "2026-12-04T08:56:53.794662+00:00",
-    "2026-12-04T18:08:19.889330+00:00"
+    "2026-12-04T18:08:19.889330+00:00",
+    "2026-12-05T18:10:44.701628+00:00"
   ],
   "asked": [
-    "What does the UFC need to bring back?",
     "Who is the greatest double champion in UFC history?",
     "What is the worst referee mistake in UFC history?",
     "Who is number one pound for pound right now?",
@@ -47,33 +46,34 @@
     "Which redemption arc are you most invested in right now?",
     "Which late main event replacement is the most cursed in UFC history?",
     "Adesanya changed camps and coaches before UFC Saudi Arabia. Which corner shakeup actually saved a career?",
-    "Which division needs saving right now?"
+    "Which division needs saving right now?",
+    "Who has the best boxing in MMA right now?"
   ],
   "last_entry": {
-    "q": "Which division needs saving right now?",
+    "q": "Who has the best boxing in MMA right now?",
     "type": "poll",
     "options": [
       {
-        "label": "Heavyweight",
-        "emoji": "🦕",
+        "label": "Ilia Topuria",
+        "emoji": "🥊",
         "art": ""
       },
       {
-        "label": "Light heavyweight",
-        "emoji": "🌵",
+        "label": "Petr Yan",
+        "emoji": "🎯",
         "art": ""
       },
       {
-        "label": "Middleweight",
-        "emoji": "🌀",
+        "label": "Sean O'Malley",
+        "emoji": "🎨",
         "art": ""
       },
       {
-        "label": "Flyweight",
-        "emoji": "🐜",
+        "label": "Max Holloway",
+        "emoji": "🌺",
         "art": ""
       }
     ],
-    "gag": "a grandmother in a sparkly fight robe shadowboxing in her living room while the kettle boils"
+    "gag": "a golden retriever in tiny boxing gloves sitting alone in the middle of an empty octagon, looking confused"
   }
 }
