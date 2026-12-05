@@ -1,5 +1,6 @@
 {
   "seen": {
+    "024bda5140616a05": 1796501909.0347774,
     "1ed4325a08d01b24": 1796501884.580332,
     "53f3db7da7a47d82": 1796501819.5397224,
     "cef525d57b516a3a": 1796501819.5330992,
@@ -2498,8 +2499,7 @@
     "51d83bd99486ec8d": 1795299549.3026829,
     "442f71bd1aec601f": 1795299549.2992074,
     "656aad0f6795b2f3": 1795299549.2981415,
-    "dcfbc878bcdd61ce": 1795299483.359334,
-    "c4c31dc8348bdc8a": 1795299419.9334464
+    "dcfbc878bcdd61ce": 1795299483.359334
   },
   "initialized": true,
   "v": 4,
@@ -3679,6 +3679,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-05T17:04:26+00:00",
       "cluster": "c8a907b295e"
+    },
+    {
+      "t": "UFC Saudi Arabia live blog: Ian Machado Garry vs. Yaroslav Amosov",
+      "source": "MMA Fighting",
+      "ts": "2026-12-05T20:17:53+00:00",
+      "cluster": "cb048316c3a"
     }
   ],
   "digest_items": [],
