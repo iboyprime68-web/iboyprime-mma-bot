@@ -1,5 +1,7 @@
 {
   "seen": {
+    "27783137804ead74": 1796470725.2090273,
+    "150ffe194919003d": 1796470725.19284,
     "4a8dea994b6c9e46": 1796440395.4506502,
     "d498d82d12c63315": 1796440331.8191702,
     "c8e23664fd3671cc": 1796440202.813458,
@@ -2497,9 +2499,7 @@
     "f75d387145e3252c": 1795296768.9706154,
     "0adf14504a4457b9": 1795296768.957723,
     "4c452c1c2185b8e3": 1795296768.9557166,
-    "7d0432501d1d1196": 1795296743.5222785,
-    "6bedb720a4542ad7": 1795296718.81009,
-    "1fde5c980916e8b8": 1795296694.0703444
+    "7d0432501d1d1196": 1795296743.5222785
   },
   "initialized": true,
   "v": 4,
@@ -2649,12 +2649,6 @@
       "cluster": "ce3aceddb31"
     },
     {
-      "t": "Din Thomas is back cornering UFC fighters after saying he'd step away",
-      "source": "Sherdog",
-      "ts": "2026-12-03T03:36:41+00:00",
-      "cluster": "c9c83f11390"
-    },
-    {
       "t": "Alex Pereira 'without a doubt' still chasing third division UFC title",
       "source": "Yahoo Sports",
       "ts": "2026-12-03T19:40:21+00:00",
@@ -2685,12 +2679,6 @@
       "cluster": "c4f6e57b74c"
     },
     {
-      "t": "Islam Dulatov reveals how Abus Magomedov shaped his career",
-      "source": "Sherdog",
-      "ts": "2026-12-03T03:54:31+00:00",
-      "cluster": "cf022601a24"
-    },
-    {
       "t": "Israel Adesanya changed coaches and camps for UFC Saudi Arabia headliner, but will it really cure what ails him?",
       "source": "Yahoo Sports",
       "ts": "2026-12-03T20:48:39+00:00",
@@ -2713,12 +2701,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-03T21:00:00+00:00",
       "cluster": "c4ebc76f135"
-    },
-    {
-      "t": "Yair Rodriguez insists Diego Lopes fight is only a matter of time",
-      "source": "Sherdog",
-      "ts": "2026-12-03T04:05:45+00:00",
-      "cluster": "c7c0c072b38"
     },
     {
       "t": "UFC selling BMF title experience for $800K seven years after The Rock introduced new belt",
@@ -2745,12 +2727,6 @@
       "cluster": "cdeb1d4e825"
     },
     {
-      "t": "Sean Brady reveals what Yaroslav Amosov must do to beat Ian Garry",
-      "source": "Sherdog",
-      "ts": "2026-12-03T04:17:54+00:00",
-      "cluster": "c65749be68a"
-    },
-    {
       "t": "UFC Saudi Arabia Personnel Reportedly Woken Up by Nearby Missile Attack in Riyadh",
       "source": "Sports Illustrated",
       "ts": "2026-12-03T21:38:29+00:00",
@@ -2761,18 +2737,6 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-03T21:32:29+00:00",
       "cluster": "c91f6455d46"
-    },
-    {
-      "t": "Luke Riley calls Gabriel Santos his ‘toughest test’ yet in the UFC",
-      "source": "Sherdog",
-      "ts": "2026-12-03T04:54:49+00:00",
-      "cluster": "ceb425f3bf2"
-    },
-    {
-      "t": "Ian Machado Garry vs Yaroslav Amosov: Bloody Elbow staff predict the UFC Saudi Arabia co-main event",
-      "source": "Bloody Elbow",
-      "ts": "2026-12-03T06:00:00+00:00",
-      "cluster": "cbdf036af5d"
     },
     {
       "t": "Jon Jones dances with UFC heavyweight who KO’d Gable Steveson ahead of attending MMA event together",
@@ -2833,12 +2797,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-03T23:00:00+00:00",
       "cluster": "cadbfa240f1"
-    },
-    {
-      "t": "Sean Sharaf faces retirement dilemma after Gable Steveson upset",
-      "source": "Sherdog",
-      "ts": "2026-12-03T05:14:43+00:00",
-      "cluster": "c2dda251392"
     },
     {
       "t": "WWE rematch in BKFC? Gzim Selmani all-in on fight with former colleague Bobby Lashley",
@@ -3655,12 +3613,18 @@
       "source": "MMA Sucka",
       "ts": "2026-12-05T03:05:10+00:00",
       "cluster": "c30d2f512c7"
+    },
+    {
+      "t": "UFC Saudi Arabia start time, full fight card details &#124; Adesanya vs. Kopylov",
+      "source": "MMA Mania",
+      "ts": "2026-12-05T02:53:54+00:00",
+      "cluster": "c369c1fc679"
     }
   ],
   "digest_items": [],
   "digest_last": "2026-09-02 21:30",
   "hour": [
-    "2026-12-05T03",
+    "2026-12-05T11",
     0
   ],
   "yt_eval": [
