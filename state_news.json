@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3a33749a1222c039": 1796439235.6487687,
     "269bf53700567001": 1796438924.907741,
     "52a08fb402a8666f": 1796438924.9069896,
     "c319ea48d695855b": 1796438924.9055073,
@@ -2498,8 +2499,7 @@
     "835a09e87494bfb1": 1795275776.9369373,
     "40c143daa38d3136": 1795275649.2461321,
     "7cb3f1c6572d92b4": 1795275649.223879,
-    "63d5c5c62ff58b3d": 1795275585.4091015,
-    "1e56a71449ba0064": 1795275585.403512
+    "63d5c5c62ff58b3d": 1795275585.4091015
   },
   "initialized": true,
   "v": 4,
@@ -3613,6 +3613,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-05T02:07:18+00:00",
       "cluster": "c0162bdb828"
+    },
+    {
+      "t": "'A record even Jung Chan-sung could not achieve' — Park Jun-yong aims for UFC 10th win following Kim Dong-hyun... Set to clash with Marcio Tullio in Saudi Arabia",
+      "source": "스타뉴스",
+      "ts": "2026-12-05T02:50:13+00:00",
+      "cluster": "c51105ae4ad"
     }
   ],
   "digest_items": [],
