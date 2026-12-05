@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2aa08688a63483f1": 1796437273.91565,
     "be249d07927f49f5": 1796437247.2329156,
     "2bffc8f7918b88a4": 1796437222.4096982,
     "916ccb23c93fe54e": 1796437197.35364,
@@ -2498,8 +2499,7 @@
     "3058a232ed1c1229": 1795273922.0977106,
     "6d164fe4413947d2": 1795273896.8145738,
     "8be677a01d0ddaee": 1795273871.8983862,
-    "3c7e24c0b167d9fa": 1795273846.718285,
-    "af046ed1009230a4": 1795273846.67632
+    "3c7e24c0b167d9fa": 1795273846.718285
   },
   "initialized": true,
   "v": 4,
@@ -3487,6 +3487,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-04T18:35:21+00:00",
       "cluster": "c5babd066fc"
+    },
+    {
+      "t": "Jan Blachowicz Sends Message After Jiri Prochazka Dismisses Fight",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-04T20:13:01+00:00",
+      "cluster": "c716da4d7cf"
     }
   ],
   "digest_items": [],
