@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e5d960932eb73560": 1796501577.4428306,
     "66cc9e89a00b13a8": 1796501553.1752226,
     "55c9260c984ab4b4": 1796501527.9327376,
     "d7af85f81d4a7171": 1796501503.9915016,
@@ -2498,8 +2499,7 @@
     "8f8f88ead3a3a2e4": 1795299213.670179,
     "02c165f41eb0443c": 1795299138.7697794,
     "c624b31deddbd9c8": 1795299138.7646751,
-    "e2741a526efa21c2": 1795299138.7606475,
-    "f6447c079d0bc684": 1795299071.4134111
+    "e2741a526efa21c2": 1795299138.7606475
   },
   "initialized": true,
   "v": 4,
@@ -3643,6 +3643,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-05T16:13:02+00:00",
       "cluster": "c7194b60247"
+    },
+    {
+      "t": "UFC Saudi Arabia video: Mairon Santos annihilates super prospect Akbar Abdullaev with head kick knockout",
+      "source": "MMA Fighting",
+      "ts": "2026-12-05T19:19:22+00:00",
+      "cluster": "c2510191b3b"
     }
   ],
   "digest_items": [],
