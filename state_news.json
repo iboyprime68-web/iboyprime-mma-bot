@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4e1a6756d5102fc0": 1796437450.9146943,
     "695c2bb983030c87": 1796437426.2221105,
     "d821f54c912c8609": 1796437426.203682,
     "22a7e957ee6de1ff": 1796437386.30584,
@@ -2498,8 +2499,7 @@
     "c0c3a2c7e8edbcee": 1795274136.8777,
     "af3642661369b207": 1795274071.600604,
     "f10799d20bbf285e": 1795274045.9722989,
-    "c0e6853f8da8ca6c": 1795274021.3397,
-    "149dd5c0157537ea": 1795273996.9027026
+    "c0e6853f8da8ca6c": 1795274021.3397
   },
   "initialized": true,
   "v": 4,
@@ -3523,6 +3523,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-04T21:20:27+00:00",
       "cluster": "cc38a4d73b5"
+    },
+    {
+      "t": "Israel Adesanya vs Roman Kopylov: Bloody Elbow staff predict the UFC Saudi Arabia main event",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-05T00:00:00+00:00",
+      "cluster": "c197e5a9d09"
     }
   ],
   "digest_items": [],
