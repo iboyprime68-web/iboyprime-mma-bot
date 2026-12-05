@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6e25edf9b9df3bdc": 1796501455.0265963,
     "96563d8d3bee9bb2": 1796501430.9669929,
     "2d75dd74ff55d001": 1796501406.5990906,
     "212a9ba2fdcae413": 1796501406.5815554,
@@ -2498,8 +2499,7 @@
     "9c5f0cd0cfcabbf5": 1795299071.3963819,
     "589544798d139f7c": 1795299005.940741,
     "ef00b7fac6929bf9": 1795299005.9358044,
-    "f6b4c753c2af6218": 1795299005.934574,
-    "2b1dc1128fb7d44f": 1795299005.9311619
+    "f6b4c753c2af6218": 1795299005.934574
   },
   "initialized": true,
   "v": 4,
@@ -3613,6 +3613,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-05T18:00:00+00:00",
       "cluster": "c86573dcb90"
+    },
+    {
+      "t": "UFC Saudi Arabia briefly delayed by fighter wearing his shorts backwards",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-05T18:39:16+00:00",
+      "cluster": "c8a7cdef113"
     }
   ],
   "digest_items": [],
