@@ -1,5 +1,8 @@
 {
   "seen": {
+    "576bdb1b566f5b31": 1796439681.2152214,
+    "7261c2a9dfba10f4": 1796439681.1984677,
+    "66f0d62c13e73b51": 1796439681.1969903,
     "34592b1ed5194623": 1796439638.162737,
     "dae0f1e89486d3eb": 1796439613.236469,
     "85e308f7a839b8db": 1796439613.2191408,
@@ -2496,10 +2499,7 @@
     "1d5a865550b8f190": 1795276412.7506588,
     "af82b4a7517cf5d8": 1795276346.9930053,
     "eba92178c027923d": 1795276346.9698422,
-    "d2d014dce9f34ca7": 1795276346.9485261,
-    "cd27d44898d23488": 1795276281.1416264,
-    "179f1fa56138abdb": 1795276281.118948,
-    "37a16eaf01b4a6b4": 1795276215.7167656
+    "d2d014dce9f34ca7": 1795276346.9485261
   },
   "initialized": true,
   "v": 4,
@@ -2539,12 +2539,6 @@
       "source": "MMA Fighting",
       "ts": "2026-12-03T18:27:48+00:00",
       "cluster": "c9ca805b8e3"
-    },
-    {
-      "t": "MMA Junkie's Fight of the Month for November: Ciryl Gane vs. Josh Hokit sets records",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-03T03:00:58+00:00",
-      "cluster": "c38c3876356"
     },
     {
       "t": "Ian Machado Garry insists he’d beat Islam Makhachev 8 times out of 10",
@@ -3625,6 +3619,12 @@
       "source": "Cageside Press",
       "ts": "2026-12-05T02:06:00+00:00",
       "cluster": "c8fc5161c98"
+    },
+    {
+      "t": "Modestino Rodrigues",
+      "source": "UFC.com",
+      "ts": "2026-12-05T02:29:35+00:00",
+      "cluster": "c9e1915b444"
     }
   ],
   "digest_items": [],
