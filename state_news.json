@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5890bb0e5b88c53f": 1796437903.7389503,
     "ae25cd99412d637c": 1796437837.8896499,
     "bc78a6edb14b4196": 1796437837.8733826,
     "18bd9b819dbe6ab3": 1796437812.3965337,
@@ -2498,8 +2499,7 @@
     "d08346528e21bb12": 1795274777.919897,
     "e6b61ce3782e05ba": 1795274732.7686203,
     "e350bcfdedca8903": 1795274732.7609785,
-    "d0cc32148de91ea5": 1795274732.7414293,
-    "46414b34081c0fe8": 1795274732.7187178
+    "d0cc32148de91ea5": 1795274732.7414293
   },
   "initialized": true,
   "v": 4,
@@ -3571,6 +3571,12 @@
       "source": "www.sportingnews.com",
       "ts": "2026-12-05T01:30:01+00:00",
       "cluster": "ca8cb53bf52"
+    },
+    {
+      "t": "NFL Stars, UFC Champion Headline Dodge Sno-Brawl Celebrity Race: Full Driver Lineup",
+      "source": "Heavy.com",
+      "ts": "2026-12-05T01:48:00+00:00",
+      "cluster": "c597c88c5ec"
     }
   ],
   "digest_items": [],
