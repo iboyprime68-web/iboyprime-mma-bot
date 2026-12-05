@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7c15c696ad7fa3a8": 1796502307.9501953,
     "4daacf673a7bd4eb": 1796502283.5561526,
     "cc84931ef7b615c8": 1796502283.5500433,
     "aca296c7b01c0114": 1796502217.9947634,
@@ -2498,8 +2499,7 @@
     "f0e7a333137f91b3": 1795312754.8987699,
     "86aea95446958251": 1795312754.868142,
     "4dddf0271814ea22": 1795312714.246065,
-    "3abaae05dcdb6ef2": 1795312688.9222612,
-    "9315d14ce0b85a25": 1795299878.5809953
+    "3abaae05dcdb6ef2": 1795312688.9222612
   },
   "initialized": true,
   "v": 4,
@@ -3715,6 +3715,12 @@
       "source": "شبكة تواصل الإخبارية",
       "ts": "2026-12-05T19:25:50+00:00",
       "cluster": "c10d4114336"
+    },
+    {
+      "t": "UFC Saudi Arabia results: Luke Riley lashes out at crowd after hard-fought decision win over Gabriel Santos",
+      "source": "MMA Fighting",
+      "ts": "2026-12-05T20:24:07+00:00",
+      "cluster": "c8f73bad4f2"
     }
   ],
   "digest_items": [],
