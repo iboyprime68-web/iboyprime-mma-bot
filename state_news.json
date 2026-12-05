@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6947fc17d449126f": 1796502085.1754103,
     "cf90daad0fea769d": 1796502019.7081575,
     "4ca866f6c9f8b84c": 1796501954.202043,
     "024bda5140616a05": 1796501909.0347774,
@@ -2498,8 +2499,7 @@
     "8e76ab14dcea5095": 1795299615.477355,
     "13129cb063069b87": 1795299549.3109717,
     "f415d5e418ba064b": 1795299549.3061106,
-    "51d83bd99486ec8d": 1795299549.3026829,
-    "442f71bd1aec601f": 1795299549.2992074
+    "51d83bd99486ec8d": 1795299549.3026829
   },
   "initialized": true,
   "v": 4,
@@ -2743,12 +2743,6 @@
       "source": "The Stats Zone",
       "ts": "2026-12-04T10:45:00+00:00",
       "cluster": "c192d07bf66"
-    },
-    {
-      "t": "UFC heavyweight doubts Alex Pereira is big enough for division yet",
-      "source": "Sherdog",
-      "ts": "2026-12-03T20:20:38+00:00",
-      "cluster": "c2de36b072d"
     },
     {
       "t": "Umar \"Young Eagle\" Nurmagomedov",
@@ -3697,6 +3691,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-05T18:00:00+00:00",
       "cluster": "c65e5515636"
+    },
+    {
+      "t": "UFC Saudi Arabia video: Uran Satybaldiev rallies from brink of defeat to TKO Ivan Gnizditskiy",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-05T18:26:44+00:00",
+      "cluster": "cef6951f97e"
     }
   ],
   "digest_items": [],
