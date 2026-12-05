@@ -1,5 +1,6 @@
 {
   "seen": {
+    "98e2a1cd0e3f6284": 1796437567.6278663,
     "e18145466b8bba23": 1796437501.3909717,
     "c1090ba6c808240f": 1796437501.372271,
     "70c1ea79629702a8": 1796437475.5207064,
@@ -2498,8 +2499,7 @@
     "d403154df2ff9a05": 1795274338.4611928,
     "92e9735069ffe5e3": 1795274273.1738882,
     "bb75f1d2fe1744b5": 1795274207.4260921,
-    "258e922cbe4630a6": 1795274161.887468,
-    "1a0461873c1e504f": 1795274161.863392
+    "258e922cbe4630a6": 1795274161.887468
   },
   "initialized": true,
   "v": 4,
@@ -2629,12 +2629,6 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-03T18:36:26+00:00",
       "cluster": "cc1a101f371"
-    },
-    {
-      "t": "Former UFC fighter vacates Oktagon title",
-      "source": "Sherdog",
-      "ts": "2026-12-03T02:25:57+00:00",
-      "cluster": "c0926498dfb"
     },
     {
       "t": "Ian Garry Weighs In on Potential UFC Ban on Oblique Kicks",
@@ -3541,6 +3535,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-04T21:22:55+00:00",
       "cluster": "c6d26548748"
+    },
+    {
+      "t": "UFC Saudi Arabia preview: ‘Adesanya vs. Kopylov’ predictions",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-04T21:31:00+00:00",
+      "cluster": "c959794e577"
     }
   ],
   "digest_items": [],
