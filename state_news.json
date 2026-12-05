@@ -3652,7 +3652,6 @@
     0
   ],
   "yt_eval": [
-    "02686f91-208d-3802-b55b-acd27c75279a",
     "https://www.mmafighting.com/?p=522440",
     "https://bloodyelbow.com/?p=342800",
     "f931c65b-13ca-492a-8a9f-70f10050d8a6",
@@ -5151,25 +5150,17 @@
     "https://www.mmamania.com/489705/ufc-qatar-start-time-full-fight-card-details-jiri-vs-stirling",
     "https://bloodyelbow.com/?p=344750",
     "https://bloodyelbow.com/?p=344754",
-    "955c7a4f-9e68-30df-9138-da5abb5136bc"
+    "955c7a4f-9e68-30df-9138-da5abb5136bc",
+    "https://bloodyelbow.com/?p=344791"
   ],
   "daily": {
     "d": "2026-12-05",
-    "ai": 39,
+    "ai": 41,
     "staged": 1,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-15T16:31:51.966305+00:00",
-      "t": "UFC champion Sean Strickland finds 'dead' body on Edmonton street, calls city a 'trash can'",
-      "names": [
-        "strickland",
-        "edmonton"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-16T07:15:03.730698+00:00",
       "t": "Valter Walker goes off on ‘small d—k’ Alex Pereira: ‘He has a very bruised ego’",
@@ -6513,6 +6504,16 @@
         "masvidal"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-12-05T11:40:27.424132+00:00",
+      "t": "UFC title fight confirmed by coach following Dana White’s leaks and Denise Gomes’ prior comments",
+      "names": [
+        "white",
+        "gomes",
+        "dern"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6660,15 +6661,16 @@
     "98738413e93ecaaf": 1795983220.5253482,
     "95a41d73dcc2da29": 1795984725.117424,
     "1726719236710748": 1796044684.1025503,
-    "330f771f4a79585a": 1796416026.8160672
+    "330f771f4a79585a": 1796416026.8160672,
+    "227f480674f26240": 1796470840.2230747
   },
   "pinged_titles": [
     [
-      "Charles Oliveira calls for Justin Gaethje's retirement to keep the lightweight division moving forward",
-      1796416026.8160672,
+      "UFC title fight confirmed by coach following Dana White’s leaks and Denise Gomes’ prior comments",
+      1796470840.2230747,
       [
-        "gaethje",
-        "oliveira"
+        "gomes",
+        "white"
       ]
     ]
   ]
