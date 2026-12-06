@@ -1,5 +1,6 @@
 {
   "seen": {
+    "33ba45bf1859cdf7": 1796588187.7335508,
     "091bcca74f7e206f": 1796588161.7776155,
     "98fea43447e92bbb": 1796588094.229458,
     "1302f1645b1d605f": 1796588026.4847558,
@@ -2498,8 +2499,7 @@
     "35627e4f7d3cbdaf": 1795391147.95609,
     "a285a71bddbaba7d": 1795391122.1968055,
     "9fef947989a063e2": 1795391122.1789927,
-    "3b7e9c5aa8330f43": 1795391122.1725898,
-    "38b01b301882296d": 1795391054.7491198
+    "3b7e9c5aa8330f43": 1795391122.1725898
   },
   "initialized": true,
   "v": 4,
@@ -3721,6 +3721,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-06T15:58:07+00:00",
       "cluster": "c1df1cf235e"
+    },
+    {
+      "t": "Move over, Christmas! UFC Flyweight champion Joshua Van gets his own day in Houston",
+      "source": "MMA Mania",
+      "ts": "2026-12-06T07:08:06+00:00",
+      "cluster": "c94816d1776"
     }
   ],
   "digest_items": [],
