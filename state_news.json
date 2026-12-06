@@ -1,5 +1,6 @@
 {
   "seen": {
+    "59c76789670853ae": 1796558442.3008661,
     "1e4702e52a8dfa84": 1796558415.9787364,
     "dc47f6e8a4df4d73": 1796558026.3616693,
     "cf3ce5ca3acdb9f9": 1796557898.2975066,
@@ -2498,8 +2499,7 @@
     "df906e2afb5fcbb7": 1795370744.0186205,
     "afb251625d6f8bbc": 1795370676.9113805,
     "1c1cf9913ce5bcd2": 1795370676.8946996,
-    "aa90f6fa74db9ac9": 1795370610.477298,
-    "ff31cca06c79e291": 1795370610.4635997
+    "aa90f6fa74db9ac9": 1795370610.477298
   },
   "initialized": true,
   "v": 4,
@@ -3901,6 +3901,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-06T12:00:00+00:00",
       "cluster": "c25dec8591a"
+    },
+    {
+      "t": "UFC Saudi Arabia results: Biggest winners, loser from ‘Adesanya vs. Kopylov’",
+      "source": "MMA Mania",
+      "ts": "2026-12-06T11:53:31+00:00",
+      "cluster": "c75e4615c95"
     }
   ],
   "digest_items": [],
