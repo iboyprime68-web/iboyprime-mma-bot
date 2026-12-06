@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d74480ab4c456a88": 1796588778.021933,
     "c393a44828e99e59": 1796588710.2516735,
     "a5bf577ba1150315": 1796588710.2327275,
     "cdb79827952bdcd6": 1796588710.2308483,
@@ -2498,8 +2499,7 @@
     "d19ff5bf637fd3c4": 1795391398.9486883,
     "8d14434e60e6ee96": 1795391330.690438,
     "b06ab127cea79c94": 1795391330.683973,
-    "a4f1bde56e59fdf0": 1795391330.6687984,
-    "1bb94a766838b4b5": 1795391330.6536295
+    "a4f1bde56e59fdf0": 1795391330.6687984
   },
   "initialized": true,
   "v": 4,
@@ -3757,6 +3757,12 @@
       "source": "MMA Junkie",
       "ts": "2026-12-06T19:40:00+00:00",
       "cluster": "c1e53c1a508"
+    },
+    {
+      "t": "Charles Oliveira vs. Diego Lopes, UFC 335 first press conference faceoff",
+      "source": "The Lufkin Daily News",
+      "ts": "2026-12-06T19:40:25+00:00",
+      "cluster": "ccb0059c4ff"
     }
   ],
   "digest_items": [],
