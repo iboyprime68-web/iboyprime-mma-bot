@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ec2c682f726ac471": 1796587922.0031903,
     "edb08b3c1f34b0a2": 1796587896.3683593,
     "ce210fd879a31bbd": 1796587896.347932,
     "0fb973892a03a83e": 1796587871.0898778,
@@ -2498,8 +2499,7 @@
     "412accf6eff7dd4d": 1795390777.9933505,
     "c237d0862c58d209": 1795390777.974229,
     "a4551f4b6cb10715": 1795390777.97318,
-    "3191e1eb7957f7b8": 1795390709.6354954,
-    "75041c8bd96f11ea": 1795390709.6141188
+    "3191e1eb7957f7b8": 1795390709.6354954
   },
   "initialized": true,
   "v": 4,
@@ -3685,6 +3685,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-06T17:00:00+00:00",
       "cluster": "c8f8ba4ba6b"
+    },
+    {
+      "t": "UFC Saudi Arabia star hospitalized after TKO loss as fans tell him to retire due to years of damage",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-06T18:00:00+00:00",
+      "cluster": "c0804787fa0"
     }
   ],
   "digest_items": [],
