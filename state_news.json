@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1846d7f1c375eadb": 1796587687.6561873,
     "2e4524d64991addc": 1796587661.8384225,
     "a13e6bdb187d17ba": 1796587635.8792348,
     "43edd762ed499dbd": 1796587608.5075192,
@@ -2498,8 +2499,7 @@
     "dc0b27198398568a": 1795390364.6772997,
     "4e33b2a43ecbc118": 1795390299.5616791,
     "c1d86528d85c09ab": 1795390272.96169,
-    "b0276d87a1a0a682": 1795390247.0783415,
-    "01c239cd44417f0c": 1795390221.1307976
+    "b0276d87a1a0a682": 1795390247.0783415
   },
   "initialized": true,
   "v": 4,
@@ -3631,6 +3631,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-06T13:00:00+00:00",
       "cluster": "ccdb19e7ea6"
+    },
+    {
+      "t": "Video: Sean O’Malley, N3on walk David Benavidez to ring for lopsided knockout of Michal Cieslak",
+      "source": "MMA Fighting",
+      "ts": "2026-12-06T13:29:45+00:00",
+      "cluster": "ca763d30662"
     }
   ],
   "digest_items": [],
