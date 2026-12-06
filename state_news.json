@@ -1,5 +1,6 @@
 {
   "seen": {
+    "226796964bb29359": 1796523010.7962506,
     "ff990cd9e7ce35b1": 1796522985.4334571,
     "bbdc74ce3d3def2f": 1796504395.5472002,
     "52cb735f939b4b69": 1796504330.4427297,
@@ -2498,8 +2499,7 @@
     "b953a63de4be7363": 1795314395.7164183,
     "8ee8b3eeb707e52a": 1795314205.4557974,
     "a7cfc188c86710d5": 1795314205.425824,
-    "28a8423638c7412c": 1795314139.0628724,
-    "b25f8f7d55f4cad4": 1795314072.055853
+    "28a8423638c7412c": 1795314139.0628724
   },
   "initialized": true,
   "v": 4,
@@ -3751,6 +3751,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-05T18:06:12+00:00",
       "cluster": "c745866459d"
+    },
+    {
+      "t": "UFC Saudi Arabia video: Ian Machado Garry delivers brutal body kick before stopping Yaroslav Amosov in 4th round",
+      "source": "MMA Fighting",
+      "ts": "2026-12-05T21:04:23+00:00",
+      "cluster": "c0a8e6e9355"
     }
   ],
   "digest_items": [],
