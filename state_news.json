@@ -1,5 +1,8 @@
 {
   "seen": {
+    "70dd8a48131d00c6": 1796610537.6286871,
+    "cc315c2f0d0008be": 1796610537.608022,
+    "5feffcb95035c643": 1796610537.6075923,
     "2d290b0e645d184d": 1796610469.8311675,
     "908e1cd03e277c48": 1796610402.419311,
     "d7600c5a70e72bb4": 1796610402.395911,
@@ -2496,10 +2499,7 @@
     "aba580b078eeb15d": 1795417745.4668028,
     "34b4d768ecf1f766": 1795417615.6133606,
     "e74cab45acae8d10": 1795417615.596636,
-    "8ff78ca12379d2b7": 1795417615.595142,
-    "df3b027151416dde": 1795417615.5943727,
-    "5cc0ccd5e911f409": 1795417615.5936408,
-    "87b0db389075a26f": 1795417102.7718136
+    "8ff78ca12379d2b7": 1795417615.595142
   },
   "initialized": true,
   "v": 4,
@@ -2509,12 +2509,6 @@
       "source": "Sherdog",
       "ts": "2026-12-05T02:30:12.219613+00:00",
       "cluster": "ccf2fbbe94f"
-    },
-    {
-      "t": "UFC 335 Gets Short-Notice Rematch Between Grizzled Vets",
-      "source": "Heavy.com",
-      "ts": "2026-12-05T02:28:00+00:00",
-      "cluster": "c2a37239bb3"
     },
     {
       "t": "Khabib Nurmagomedov Has One Question for 15-Year-Old Who Wants to Become MMA Fighter",
@@ -3859,6 +3853,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-06T23:00:42+00:00",
       "cluster": "c73e776362f"
+    },
+    {
+      "t": "Demetrious Johnson: 'Hard to watch' Israel Adesanya get 'beat up' at UFC Saudi Arabia",
+      "source": "MMA Junkie",
+      "ts": "2026-12-07T01:30:00+00:00",
+      "cluster": "ccf3189c3b0"
     }
   ],
   "digest_items": [],
