@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5d82565ef0aa78ac": 1796610106.6208344,
     "c87bfc1119442b3e": 1796610067.8900044,
     "5b964801422730cb": 1796610042.2007444,
     "708c028de6f06bd0": 1796590839.1219678,
@@ -2498,8 +2499,7 @@
     "13e7b616c90a1b72": 1795416548.3349807,
     "08d7c3cc10e4fdec": 1795416480.0385065,
     "b1b2807c588a7842": 1795416480.0211174,
-    "382decce307b72c1": 1795416411.8184755,
-    "001925b5d92dec3d": 1795416411.812376
+    "382decce307b72c1": 1795416411.8184755
   },
   "initialized": true,
   "v": 4,
@@ -3805,6 +3805,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-06T13:03:21+00:00",
       "cluster": "c82246f3278"
+    },
+    {
+      "t": "UFC 335: King Green return among late additions to Charles Oliveira vs. Diego Lopes fight card",
+      "source": "MMA Fighting",
+      "ts": "2026-12-06T13:04:52+00:00",
+      "cluster": "cb2aecd04d3"
     }
   ],
   "digest_items": [],
