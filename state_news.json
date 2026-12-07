@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d323fc8000e0ed42": 1796648621.475058,
     "a8668b657177cca7": 1796648554.94113,
     "d7fefa6bbe936ce4": 1796648554.9260998,
     "cbdf5ea6c4c7c3f6": 1796648554.9259117,
@@ -2498,8 +2499,7 @@
     "9e5116ddd0f271f5": 1795463534.0553727,
     "1e28b8301dacd5a4": 1795463534.0494077,
     "27efc30b34e8a792": 1795463220.072657,
-    "c713acf0970f1617": 1795463153.2257552,
-    "a8ea071fe12a6b57": 1795463026.4198198
+    "c713acf0970f1617": 1795463153.2257552
   },
   "initialized": true,
   "v": 4,
@@ -3811,6 +3811,12 @@
       "source": "Sherdog",
       "ts": "2026-12-07T12:15:26+00:00",
       "cluster": "ced25380a04"
+    },
+    {
+      "t": "UFC GYM® expands its footprint in south India with new location at Harrington Road in Chennai",
+      "source": "Business Upturn",
+      "ts": "2026-12-07T12:17:27+00:00",
+      "cluster": "c3282274a30"
     }
   ],
   "digest_items": [],
