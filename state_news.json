@@ -1,5 +1,7 @@
 {
   "seen": {
+    "14073ff407a1a6e6": 1796610605.4507854,
+    "c1e99abb017b4e3f": 1796610605.4295805,
     "70dd8a48131d00c6": 1796610537.6286871,
     "cc315c2f0d0008be": 1796610537.608022,
     "5feffcb95035c643": 1796610537.6075923,
@@ -2497,9 +2499,7 @@
     "798b81037e37d41f": 1795417944.3799355,
     "883413be3c30ad1c": 1795417879.6851184,
     "aba580b078eeb15d": 1795417745.4668028,
-    "34b4d768ecf1f766": 1795417615.6133606,
-    "e74cab45acae8d10": 1795417615.596636,
-    "8ff78ca12379d2b7": 1795417615.595142
+    "34b4d768ecf1f766": 1795417615.6133606
   },
   "initialized": true,
   "v": 4,
@@ -2521,12 +2521,6 @@
       "source": "스타뉴스",
       "ts": "2026-12-05T02:50:13+00:00",
       "cluster": "c51105ae4ad"
-    },
-    {
-      "t": "Modestino Rodrigues",
-      "source": "UFC.com",
-      "ts": "2026-12-05T02:29:35+00:00",
-      "cluster": "c9e1915b444"
     },
     {
       "t": "Conor McGregor still haunted by ‘heartbreaking’ UFC 329 injury: ‘It’s something I’m still dealing with traumatically’",
@@ -3859,6 +3853,12 @@
       "source": "MMA Junkie",
       "ts": "2026-12-07T01:30:00+00:00",
       "cluster": "ccf3189c3b0"
+    },
+    {
+      "t": "Israel Adesanya’s Coach Comments on UFC Saudi Arabia Loss",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-07T01:34:00+00:00",
+      "cluster": "c13057c09fa"
     }
   ],
   "digest_items": [],
