@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4c258a6051e6acad": 1796610332.0556972,
     "da2768e5bf30c945": 1796610263.9250169,
     "3359cc0945c69079": 1796610237.421965,
     "141b9437b819e82c": 1796610211.4722385,
@@ -2498,8 +2499,7 @@
     "22a7ba6fe90a7a07": 1795416821.4102228,
     "f9aa050851fedc19": 1795416821.4036357,
     "efdc6336cf1effee": 1795416821.4021316,
-    "b618566d8657b3bb": 1795416821.38683,
-    "4ba6fc0741741112": 1795416752.7293708
+    "b618566d8657b3bb": 1795416821.38683
   },
   "initialized": true,
   "v": 4,
@@ -2509,12 +2509,6 @@
       "source": "Sherdog",
       "ts": "2026-12-05T02:30:12.219613+00:00",
       "cluster": "ccf2fbbe94f"
-    },
-    {
-      "t": "Ian Machado Garry WILL DEFEAT Yaraslov Amosov: UFC Saudi Arabia Breakdown & Picks",
-      "source": "TWSN",
-      "ts": "2026-12-05T02:25:00+00:00",
-      "cluster": "cafaef24536"
     },
     {
       "t": "UFC 335 Gets Short-Notice Rematch Between Grizzled Vets",
@@ -3847,6 +3841,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-06T21:20:20+00:00",
       "cluster": "c2e0d86985e"
+    },
+    {
+      "t": "Watch Countdown to UFC 335 full video featuring Oliveira-Lopes, Pereira-Pavlovich",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-06T22:00:00+00:00",
+      "cluster": "cfaf2157107"
     }
   ],
   "digest_items": [],
