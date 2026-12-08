@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3addec57d85ffcaf": 1796699630.3103073,
     "29b6ab33f80b6352": 1796699562.8832219,
     "4ac172c67045003c": 1796699515.6579351,
     "956102474ae7df2b": 1796699488.8146236,
@@ -2498,8 +2499,7 @@
     "f56a504dcfd79d86": 1795534746.7483115,
     "3f84128c5a312dde": 1795534746.7285447,
     "f36b680c2ba28576": 1795534719.8998916,
-    "4efaeaa4d013b196": 1795534694.307152,
-    "4bb6138deb8de348": 1795534668.60983
+    "4efaeaa4d013b196": 1795534694.307152
   },
   "initialized": true,
   "v": 4,
@@ -3535,6 +3535,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-07T20:47:26+00:00",
       "cluster": "c73be4d194e"
+    },
+    {
+      "t": "UFC Unveils Official Poster for UFC 336 Featuring Van vs. Kape & Prates vs. Morales",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-07T21:07:42+00:00",
+      "cluster": "cebcc990c9c"
     }
   ],
   "digest_items": [],
