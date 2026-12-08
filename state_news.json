@@ -1,5 +1,7 @@
 {
   "seen": {
+    "600abc265b76e3c4": 1796698926.107813,
+    "fc95a8b72fb48877": 1796698926.090691,
     "ed927265f9ff07a1": 1796698894.0040073,
     "54bafacee6980787": 1796698893.9855292,
     "1a09fd24bb3dd0ae": 1796698859.8480144,
@@ -2497,19 +2499,11 @@
     "50b38ad07115144d": 1795497491.9437013,
     "6ccc6990a3785498": 1795497491.9422493,
     "9d108b9880011cf6": 1795497444.5587173,
-    "6e01156a32177875": 1795497444.5385282,
-    "12840dd2a9c5384f": 1795497417.5629394,
-    "3514c3d00a972c76": 1795497349.337781
+    "6e01156a32177875": 1795497444.5385282
   },
   "initialized": true,
   "v": 4,
   "recent": [
-    {
-      "t": "UFC Fight Night: Adesanya vs Kopylov Fight Results",
-      "source": "ESPN India",
-      "ts": "2026-12-06T03:01:34+00:00",
-      "cluster": "cc38c638b12"
-    },
     {
       "t": "Three times Cristiano Ronaldo stole the show during UFC Saudi Arabia",
       "source": "Bloody Elbow",
@@ -3481,6 +3475,12 @@
       "source": "MMA Mania",
       "ts": "2026-12-07T16:46:57+00:00",
       "cluster": "c93d5f4debe"
+    },
+    {
+      "t": "UFC 335 'Embedded,' No. 1: Alex Pereira doesn't know the rules of playing pool",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-07T17:45:33+00:00",
+      "cluster": "cd85cb6d469"
     }
   ],
   "digest_items": [],
