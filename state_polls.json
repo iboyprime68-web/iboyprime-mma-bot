@@ -1,14 +1,13 @@
 {
   "v": 2,
-  "cursor": 39,
+  "cursor": 40,
   "staged_at": [
-    "2026-12-04T18:08:19.889330+00:00",
     "2026-12-05T18:10:44.701628+00:00",
     "2026-12-06T17:59:49.242724+00:00",
-    "2026-12-07T23:01:28.143788+00:00"
+    "2026-12-07T23:01:28.143788+00:00",
+    "2026-12-08T21:27:23.260698+00:00"
   ],
   "asked": [
-    "Who is number one pound for pound right now?",
     "Which early stoppage was the worst in UFC history?",
     "Which broadcast team calls fights the best?",
     "Who is the most overrated talker in the UFC right now?",
@@ -47,33 +46,34 @@
     "Which division needs saving right now?",
     "Who has the best boxing in MMA right now?",
     "Adesanya has lost again and calls for retirement are getting louder. What should he do next?",
-    "Adesanya has lost five straight. What should he do next?"
+    "Adesanya has lost five straight. What should he do next?",
+    "Which finish would hurt the most to take?"
   ],
   "last_entry": {
-    "q": "Adesanya has lost five straight. What should he do next?",
+    "q": "Which finish would hurt the most to take?",
     "type": "poll",
     "options": [
       {
-        "label": "Retire now",
-        "emoji": "🛑",
+        "label": "Spinning elbow",
+        "emoji": "🌀",
         "art": ""
       },
       {
-        "label": "One more fight",
-        "emoji": "🥊",
+        "label": "Head kick",
+        "emoji": "🦵",
         "art": ""
       },
       {
-        "label": "Drop to 185",
-        "emoji": "⬇️",
+        "label": "Flying knee",
+        "emoji": "🚀",
         "art": ""
       },
       {
-        "label": "Other (comment below)",
-        "emoji": "🤔",
+        "label": "Liver shot",
+        "emoji": "🥴",
         "art": ""
       }
     ],
-    "gag": "A worn leather armchair in an empty octagon, a single spotlight on it, dust in the air"
+    "gag": "a goat in sunglasses and a gold chain at a press conference podium full of microphones"
   }
 }
