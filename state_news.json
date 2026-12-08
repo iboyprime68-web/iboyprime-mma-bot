@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9cefff8ffaa4de3d": 1796699766.157241,
     "966946e7d0c37245": 1796699698.201443,
     "3addec57d85ffcaf": 1796699630.3103073,
     "29b6ab33f80b6352": 1796699562.8832219,
@@ -2498,8 +2499,7 @@
     "f3ab9306dcf8d421": 1795534796.8423753,
     "04e167f9be1368a4": 1795534772.0841362,
     "f56a504dcfd79d86": 1795534746.7483115,
-    "3f84128c5a312dde": 1795534746.7285447,
-    "f36b680c2ba28576": 1795534719.8998916
+    "3f84128c5a312dde": 1795534746.7285447
   },
   "initialized": true,
   "v": 4,
@@ -3547,6 +3547,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-07T23:00:38+00:00",
       "cluster": "c6e7b85df19"
+    },
+    {
+      "t": "Video: Alex Pereira reacts live to Israel Adesanya's UFC Saudi Arabia loss",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-07T23:50:24+00:00",
+      "cluster": "ca92a637eb8"
     }
   ],
   "digest_items": [],
