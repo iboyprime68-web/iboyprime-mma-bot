@@ -1,5 +1,7 @@
 {
   "seen": {
+    "91fb06ccd1c5ce93": 1796740349.4458153,
+    "3132fa5f04e09c63": 1796740349.4332476,
     "e75a1595a196ef60": 1796740283.7665627,
     "2172afd40ba239ed": 1796740217.532311,
     "4553abf701ff5795": 1796740217.5209289,
@@ -2497,9 +2499,7 @@
     "dc78b259a1336740": 1795567119.4656138,
     "dcc009be167d9514": 1795567119.4473162,
     "0eee54615a125332": 1795567119.4444299,
-    "7b37a319a87d20a1": 1795567081.658018,
-    "8ef06eddf2e2fcc9": 1795567081.6362047,
-    "251f509dcd7a47dc": 1795567055.7338758
+    "7b37a319a87d20a1": 1795567081.658018
   },
   "initialized": true,
   "v": 4,
@@ -3673,6 +3673,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-08T14:16:41+00:00",
       "cluster": "c62bbd81e28"
+    },
+    {
+      "t": "TKO & WWE land financial incentive deal to bring WrestleMania & Royal Rumble to Florida, includes new Performance Center",
+      "source": "POST Wrestling",
+      "ts": "2026-12-08T14:19:30+00:00",
+      "cluster": "c9c64420102"
     }
   ],
   "digest_items": [],
