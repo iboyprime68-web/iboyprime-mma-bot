@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1af582d1e34d527f": 1796738913.5472982,
     "afdce7898f7aa6d6": 1796738868.1270874,
     "7519345729249c0e": 1796738801.8095546,
     "8cf7bfe125fd45c8": 1796738736.026648,
@@ -2498,8 +2499,7 @@
     "1b02dfe6c13a0447": 1795536201.5496697,
     "49764c7d616a4981": 1795536201.5476816,
     "bf028b3955a876b1": 1795536201.5457659,
-    "cca90a2572c8e917": 1795536135.875461,
-    "8cfe2138175066d5": 1795536135.8735893
+    "cca90a2572c8e917": 1795536135.875461
   },
   "initialized": true,
   "v": 4,
@@ -3529,6 +3529,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-08T09:34:04+00:00",
       "cluster": "cab6a81677c"
+    },
+    {
+      "t": "Khamzat Chimaev will grapple Michael Page on Christmas Day because ALF League is stupid",
+      "source": "MMA Mania",
+      "ts": "2026-12-07T21:32:10+00:00",
+      "cluster": "cc427442b39"
     }
   ],
   "digest_items": [],
