@@ -1,5 +1,6 @@
 {
   "seen": {
+    "f5b53afe8bfa995f": 1796699419.9619308,
     "b37fc400a188a955": 1796699351.8306851,
     "16dfb65c447d0acb": 1796699283.0196636,
     "a4f99b709c3d5867": 1796699204.380162,
@@ -2498,8 +2499,7 @@
     "e3c60e826dbba908": 1795498051.9826105,
     "dce625b47f51d382": 1795498005.3175387,
     "a7ca91126fa24ed1": 1795497878.3709388,
-    "80c0e9952dd0265b": 1795497747.4172425,
-    "e668373769ea0e16": 1795497491.964753
+    "80c0e9952dd0265b": 1795497747.4172425
   },
   "initialized": true,
   "v": 4,
@@ -3511,6 +3511,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-07T19:37:28+00:00",
       "cluster": "cdc4d1f49a8"
+    },
+    {
+      "t": "Islam Dulatov reveals serious health issue shortened UFC Saudi Arabia camp",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-07T19:40:44+00:00",
+      "cluster": "c1ac5ccfc1d"
     }
   ],
   "digest_items": [],
