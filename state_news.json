@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4b76cd31728b1125": 1796698706.0082877,
     "7cc2ac88e9d5823b": 1796698679.1982849,
     "1e4e43dd2e5b8e6e": 1796698653.4512162,
     "3b8dc3b91ea98a51": 1796698653.4370093,
@@ -2498,8 +2499,7 @@
     "f644f7dcaa4277ce": 1795497282.1685598,
     "2049f76bab3f22be": 1795497214.1916988,
     "d23aff930c27e92f": 1795497214.1766272,
-    "d023f77e72af9542": 1795497146.802297,
-    "a065d727c490b0b1": 1795497120.9571106
+    "d023f77e72af9542": 1795497146.802297
   },
   "initialized": true,
   "v": 4,
@@ -3445,6 +3445,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-07T23:03:40+00:00",
       "cluster": "ca3a99cdcff"
+    },
+    {
+      "t": "UFC Announces Three New Fights for Next Year's UFC Sydney Card",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-07T15:12:26+00:00",
+      "cluster": "cc7b5fa4cd2"
     }
   ],
   "digest_items": [],
