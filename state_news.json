@@ -1,5 +1,6 @@
 {
   "seen": {
+    "dcda49fc199b6b8c": 1796739204.4832594,
     "e3a466f535234c6e": 1796739138.9016714,
     "47fc41cdd15c43fd": 1796739072.9407032,
     "7e341a67649a290f": 1796739072.9290245,
@@ -2498,8 +2499,7 @@
     "db660208b33b3c19": 1795536657.866482,
     "309db2beb74c5fc0": 1795536657.8646133,
     "18aed9afe909415c": 1795536528.8014898,
-    "7dd7d88571429776": 1795536398.8888226,
-    "1e8ba494701a49fe": 1795536268.7180521
+    "7dd7d88571429776": 1795536398.8888226
   },
   "initialized": true,
   "v": 4,
@@ -3559,6 +3559,12 @@
       "source": "Sports Illustrated",
       "ts": "2026-12-08T13:18:26+00:00",
       "cluster": "cb8b5484411"
+    },
+    {
+      "t": "WWE WrestleMania and Royal Rumble Coming to Orlando as Part of Massive TKO Deal",
+      "source": "Ringside News",
+      "ts": "2026-12-08T13:21:34+00:00",
+      "cluster": "c8361d1b500"
     }
   ],
   "digest_items": [],
