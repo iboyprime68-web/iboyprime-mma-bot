@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0b37daa893c2aba5": 1796821318.0370862,
     "6a519526c8e76cc7": 1796821290.312226,
     "2def201e82569a52": 1796821290.2929804,
     "a8104c14c0228c04": 1796821290.2908266,
@@ -2498,8 +2499,7 @@
     "806a399e100b09da": 1795637936.1432927,
     "84f7003028de1fe5": 1795637869.8559813,
     "e2e01b3835bfd7f7": 1795637869.8513992,
-    "22c0b750d8a5a220": 1795637803.1764734,
-    "f9153615c0cea0e7": 1795637803.1619356
+    "22c0b750d8a5a220": 1795637803.1764734
   },
   "initialized": true,
   "v": 4,
@@ -3775,6 +3775,12 @@
       "source": "ESPN",
       "ts": "2026-12-09T12:52:00+00:00",
       "cluster": "cf014e4a416"
+    },
+    {
+      "t": "Deontay Wilder opponent Martin Bakole raises serious weight concerns ahead of Fury vs Joshua",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-09T13:00:00+00:00",
+      "cluster": "c57cdc2d19e"
     }
   ],
   "digest_items": [],
