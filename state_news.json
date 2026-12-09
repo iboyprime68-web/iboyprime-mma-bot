@@ -1,5 +1,6 @@
 {
   "seen": {
+    "834ba18cb78e85bd": 1796819793.255635,
     "164ce1197837fe5d": 1796819621.9412758,
     "7b826bfb1cca510e": 1796819574.3287199,
     "848d38914f8a6333": 1796819548.1521323,
@@ -2498,8 +2499,7 @@
     "6ae30cb67ffa3aaf": 1795636344.9249227,
     "f927cb035d0d9316": 1795636318.750865,
     "76c802505c07f2c5": 1795636292.112665,
-    "c6c81b49844b4c64": 1795636267.148771,
-    "95402bde40a76b5b": 1795636219.386703
+    "c6c81b49844b4c64": 1795636267.148771
   },
   "initialized": true,
   "v": 4,
@@ -3661,6 +3661,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-09T08:00:00+00:00",
       "cluster": "cf7f4881a30"
+    },
+    {
+      "t": "Henry Cejudo Proposes Kamaru Usman Fight Ian Garry for Title Shot Against Islam Makhachev",
+      "source": "Wisevoter",
+      "ts": "2026-12-09T11:39:00+00:00",
+      "cluster": "cef6ddad36d"
     }
   ],
   "digest_items": [],
