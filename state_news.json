@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8fc78f58f0e2f406": 1796821157.5104008,
     "f5f17e4fd1e8963f": 1796821085.3430374,
     "30144678ecd00ae9": 1796821017.934064,
     "cd87fdabdc4038b1": 1796820949.970788,
@@ -2498,8 +2499,7 @@
     "366efa54af692fd3": 1795637667.3905659,
     "816ded4b60504cdf": 1795637600.5304875,
     "719898825b5ee12b": 1795637573.7670884,
-    "4cf3d669b7bfa3d5": 1795637527.3218536,
-    "595efdd767dac70c": 1795637460.8864937
+    "4cf3d669b7bfa3d5": 1795637527.3218536
   },
   "initialized": true,
   "v": 4,
@@ -3757,6 +3757,12 @@
       "source": "MMANews.com",
       "ts": "2026-12-09T12:51:45+00:00",
       "cluster": "cd64da6bd82"
+    },
+    {
+      "t": "Former UFC champ questions whether Alex Pereira belongs at heavyweight",
+      "source": "Sherdog",
+      "ts": "2026-12-09T04:07:04+00:00",
+      "cluster": "c5a360a15ad"
     }
   ],
   "digest_items": [],
