@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2bbaf0a2a7bb01af": 1796777167.4048371,
     "2405201eb410d0bc": 1796777130.1227732,
     "085a76356ea1c1fa": 1796777130.1093695,
     "fd078206efd4e50b": 1796777130.1023,
@@ -2498,8 +2499,7 @@
     "4661d8b638ce8c53": 1795568764.146669,
     "acbfc159d3731294": 1795568697.127579,
     "4228a4cf00622d48": 1795568653.491516,
-    "acb979c4edfaa3ea": 1795568627.300743,
-    "8dc611bc9d3a32c5": 1795568627.2799869
+    "acb979c4edfaa3ea": 1795568627.300743
   },
   "initialized": true,
   "v": 4,
@@ -3529,6 +3529,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-08T20:51:35+00:00",
       "cluster": "c75bc0e2304"
+    },
+    {
+      "t": "UFC Legend Questions Alex Pereira Moving Back Down to 205 lbs",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-08T18:16:49+00:00",
+      "cluster": "c2ca00e91e6"
     }
   ],
   "digest_items": [],
