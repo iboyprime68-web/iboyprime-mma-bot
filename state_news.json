@@ -1,5 +1,6 @@
 {
   "seen": {
+    "641dbbb05c047fdc": 1796778630.0709472,
     "b44a5d61757ec650": 1796778563.6460211,
     "9df186d51508ee7c": 1796778520.404868,
     "63dda8a192ede770": 1796778520.4014974,
@@ -2498,8 +2499,7 @@
     "dac1faeb13e6beee": 1795600386.3707016,
     "521f6e11c92cbbd1": 1795600320.9552534,
     "db474a3edef676bd": 1795600320.933382,
-    "b03c8c6fe8683c20": 1795600254.3125703,
-    "8d0989f3479672b2": 1795600128.3871713
+    "b03c8c6fe8683c20": 1795600254.3125703
   },
   "initialized": true,
   "v": 4,
@@ -3697,6 +3697,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-08T21:00:03+00:00",
       "cluster": "cdc70991ad8"
+    },
+    {
+      "t": "Brendan Schaub predicts Israel Adesanya's final UFC opponent",
+      "source": "MMA Sucka",
+      "ts": "2026-12-09T00:16:50+00:00",
+      "cluster": "ca7d95a2d28"
     }
   ],
   "digest_items": [],
