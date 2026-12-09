@@ -1,5 +1,6 @@
 {
   "seen": {
+    "a2aa1ba187f9c604": 1796821698.6783376,
     "3974f8fde3f2237b": 1796821630.9486148,
     "aa7a83f0601961ae": 1796821500.459464,
     "57d97e3dbf9bba81": 1796821474.4449444,
@@ -2498,8 +2499,7 @@
     "61eac2f56f22f190": 1795638204.4003832,
     "992d49bfe6d6c97f": 1795638204.3952315,
     "c053b7fc67e8290e": 1795638204.394471,
-    "ab7aa58e4f860290": 1795638138.1446152,
-    "6a54975aa7123eda": 1795638071.4190073
+    "ab7aa58e4f860290": 1795638138.1446152
   },
   "initialized": true,
   "v": 4,
@@ -3793,6 +3793,12 @@
       "source": "Wisevoter",
       "ts": "2026-12-09T12:59:00+00:00",
       "cluster": "ce208b1d819"
+    },
+    {
+      "t": "Top-Ranked UFC Contender Announces MMA Retirement After 15-Fight UFC Run",
+      "source": "Sports Illustrated",
+      "ts": "2026-12-09T13:02:20+00:00",
+      "cluster": "c6831725b2f"
     }
   ],
   "digest_items": [],
