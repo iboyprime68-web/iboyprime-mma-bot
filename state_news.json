@@ -3472,7 +3472,6 @@
     0
   ],
   "yt_eval": [
-    "CBMi0gFBVV95cUxNZ050aHBSaU0ycWxRX1dNRVBRdWlfOWRPOGl6ejViSVNuZ1U5WTkzT2tPMHQxVzZXczZFVTVDOC1GX0UwVkdzTU1WU3p3T2NyY3ZpSnBwejJfdlZaNDZxVmNLU2pJU19TQkNjX2kxQjZNeXpYX2Zuakd0T21PYURDd21SdHF6V0o4d2lGdzBOWVlKYUhGelBQYzh6ZGV3TEt6WmZXTzl6RmtPWmhiQ0VJM1AtTVEtRzN2VXJZUmVlbnI5WjdJMERxZlk1QW1hbDY0bVE",
     "CBMifEFVX3lxTFBPYlc0MXhaYTF6ZjdJVEpNTXdRZEpIaHkzUkdJbU9XZm1LYzNXYnp3bVpMcy1YR2xIY3RKcUMzdVMwaWRqaDJGOHV5dEgtTG9NOGFvdDNfako5aklmMmpaY1JPMDBad3I1N1dtOTBBdjZET1MwYjJHUzV1Y2M",
     "CBMiuwFBVV95cUxOTUxtM2NCVHRuUTFOTHhvUFVuRldUY1VWMXM4amNpWnJ6Ui1fMUMtUGVoaEJmdDAzSVBsRFVVZS1jU2MtM0YwZkpmSGtCb0c3YUpRN2l5ampoeFBPalVyRzdzZUt6azlkQmY4QWRET29Ca3JaZVFkd3BtblYzbnQycEZqeGdhRmNIWVZwU0FZNmVxVnJZR3plVTJyMW5ncC1pSEVxNEpKWU1UTC1JVWxBY3NXWnlsM3A2clhB",
     "CBMi4AFBVV95cUxOSExxS1FkYzZ0UlFoZUNpN296NDZYYUxabWozMzNfNmVMMmVZTVkzYTM5RjVEMHROQ3BnTUlodmZzdHVtVzY1TVdnaDBUMl9wSkQzc3FJeG9ZWFUyVm5ORmF1cUxCMnU3bU1ORGhSWmlnTGVjMjRLN094X3ZGdU1IV0t5OEdyZlpPblhCLVhYbGpxRThOYTl3ZDdzMG80b0dyenpuQndCX2pMOGxNNUMzdGtqVmxobVZBTFV0anFTWW9vUXA3Unk3cm9ySURDNGZjUXRMVENndC1kZ2wtUHdRQ9IB7gFBVV95cUxOQkprN1NTSnV3bGVOTFZ3Sm9MR0RSNXBFMUh1OEJoYmMxNUVCdV9nY1lUMGdpczJQTGRRbWJuRFpkRDktbHo0LXplT0ZLREZHbnpDWjN2RV9OaGoxakhiX0U0UmxvUVpnZHVtRTZmd3VZOUUzaG13U0RjS2hKTjlLZnR6S0RtT3l5U0VDd042SDJvcXA2WndoWDlfSkk4YVo3TUVqaVNWbFRvUksyVXJEZWxZdmxsNENTbXVXc1A0d1IwTzFQN0RxM041VnlyMWF3V3BSYXlHZ1dyZVlxTjN5bndZWWFLc2JCU0htSS1R",
@@ -4971,25 +4970,17 @@
     "https://www.mmafighting.com/?p=525020",
     "https://bloodyelbow.com/?p=345175",
     "https://bloodyelbow.com/?p=345205",
-    "642269ab-ddfc-31d0-9815-3c5bea948a62"
+    "642269ab-ddfc-31d0-9815-3c5bea948a62",
+    "https://www.mmafighting.com/?p=525078"
   ],
   "daily": {
     "d": "2026-12-09",
-    "ai": 5,
+    "ai": 7,
     "staged": 1,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-18T03:28:07.407221+00:00",
-      "t": "\"How the h*ll did you let him in this country?\" - Dana White addresses Sean Strickland’s UFC pay standoff with the promotion after UFC Edmonton",
-      "names": [
-        "white",
-        "strickland"
-      ],
-      "img": "cutout:sean-strickland"
-    },
     {
       "ts": "2026-10-19T00:30:24.633694+00:00",
       "t": "‘Don’t waste my time’… Ryan Garcia confirms Floyd Mayweather super-fight talks have begun",
@@ -6334,6 +6325,17 @@
         "diaz",
         "fury",
         "february"
+      ],
+      "img": "photo"
+    },
+    {
+      "ts": "2026-12-09T00:39:51.411117+00:00",
+      "t": "Dana White reveals he called Barack Obama to apologize for Josh Hokit’s comments at UFC White House",
+      "names": [
+        "white",
+        "obama",
+        "hokit",
+        "house"
       ],
       "img": "photo"
     }
