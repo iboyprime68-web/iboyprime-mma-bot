@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ef0324116a328bd5": 1796875446.8260927,
     "32a7fffbc0e76e5b": 1796875419.4363163,
     "4118d9b53f4f50a4": 1796875419.4199228,
     "3eea7dc397cc8a3f": 1796875393.8555398,
@@ -2498,8 +2499,7 @@
     "bfcb2cfed5c15e46": 1795661109.086236,
     "332eba16f519420d": 1795661109.0710075,
     "22ebfa0fe1c9387e": 1795661109.0572307,
-    "fa36eb830ced7b26": 1795661109.0541322,
-    "e38e699e402b702e": 1795661061.9604762
+    "fa36eb830ced7b26": 1795661109.0541322
   },
   "initialized": true,
   "v": 4,
@@ -3421,6 +3421,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-09T19:00:00+00:00",
       "cluster": "c336cfe56c9"
+    },
+    {
+      "t": "Former bantamweight champion’s retirement bout announced for UFC Cleveland",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-09T15:40:25+00:00",
+      "cluster": "c18ba937cb8"
     }
   ],
   "digest_items": [],
