@@ -1,5 +1,6 @@
 {
   "seen": {
+    "37753d1b31133127": 1796932134.6854174,
     "1dc17bf09a7d6bb7": 1796932067.683928,
     "4ba08290b4ebdcb4": 1796932067.6434357,
     "884b90cf74444f86": 1796931989.9056466,
@@ -2498,8 +2499,7 @@
     "8ed584f319a5bd9e": 1795728953.6952176,
     "2878c3e3acfc7289": 1795728886.957745,
     "50ce01a037ec3214": 1795728840.5355144,
-    "a9033a6a7799f044": 1795728815.680445,
-    "f2e402e21e937ba4": 1795728749.2066894
+    "a9033a6a7799f044": 1795728815.680445
   },
   "initialized": true,
   "v": 4,
@@ -3667,6 +3667,12 @@
       "source": "MMA Mania",
       "ts": "2026-12-10T06:06:42+00:00",
       "cluster": "c50afe7282f"
+    },
+    {
+      "t": "Multiple UFC veterans indicted on charges of fight-fixing and money laundering, one arrest made",
+      "source": "MMA Mania",
+      "ts": "2026-12-10T18:52:57+00:00",
+      "cluster": "c97af45d2a8"
     }
   ],
   "digest_items": [],
