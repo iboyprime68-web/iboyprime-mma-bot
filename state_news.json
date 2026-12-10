@@ -1,5 +1,7 @@
 {
   "seen": {
+    "34edc77423b7acc3": 1796875262.660029,
+    "01e29c4ca441d2bf": 1796875262.641228,
     "6ded3cd4a63508f7": 1796875234.834063,
     "463d216d808dad31": 1796875207.9976048,
     "debab0fe3edb9aac": 1796875181.6344686,
@@ -2497,9 +2499,7 @@
     "9ec7e1a8207f5504": 1795660959.3208957,
     "a1369b0ee513083d": 1795660959.3042223,
     "d4c7d11dc12e9403": 1795660959.2997885,
-    "121ecc76841901cf": 1795660932.9863899,
-    "581ab1bf06148419": 1795639418.227328,
-    "c9e70dbbb8d09f71": 1795639227.1130106
+    "121ecc76841901cf": 1795660932.9863899
   },
   "initialized": true,
   "v": 4,
@@ -3385,6 +3385,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-09T15:20:31+00:00",
       "cluster": "c39413e5ffd"
+    },
+    {
+      "t": "UFC 335 promo airs at Fury vs Joshua press conference despite Dana White no-showing again",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-09T17:00:00+00:00",
+      "cluster": "c431426edde"
     }
   ],
   "digest_items": [],
