@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4b7edb42dd744dca": 1796875484.580121,
     "ef0324116a328bd5": 1796875446.8260927,
     "32a7fffbc0e76e5b": 1796875419.4363163,
     "4118d9b53f4f50a4": 1796875419.4199228,
@@ -2498,8 +2499,7 @@
     "dad2b2d06af93f46": 1795661134.8551188,
     "bfcb2cfed5c15e46": 1795661109.086236,
     "332eba16f519420d": 1795661109.0710075,
-    "22ebfa0fe1c9387e": 1795661109.0572307,
-    "fa36eb830ced7b26": 1795661109.0541322
+    "22ebfa0fe1c9387e": 1795661109.0572307
   },
   "initialized": true,
   "v": 4,
@@ -3427,6 +3427,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-09T15:40:25+00:00",
       "cluster": "c18ba937cb8"
+    },
+    {
+      "t": "Eddie Hearn roasts Dana White in face-to-face interview after UFC boss missed Fury vs Joshua presser",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-09T20:00:00+00:00",
+      "cluster": "c404caa8b53"
     }
   ],
   "digest_items": [],
