@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e015278fe15b6484": 1796931785.8341029,
     "a0fec7004e7f8bac": 1796931760.2893424,
     "144cd27e462eff4c": 1796931760.2614415,
     "08c3e712b3d74a45": 1796931760.2595112,
@@ -2498,8 +2499,7 @@
     "46eb3ecd628a9412": 1795728586.3430614,
     "21f401449263bf6c": 1795728561.6836796,
     "0e263839ca6e9ed7": 1795728561.671529,
-    "386de419b5fb30d5": 1795728537.3947456,
-    "ebfc9e39a0e26ab8": 1795728510.2772462
+    "386de419b5fb30d5": 1795728537.3947456
   },
   "initialized": true,
   "v": 4,
@@ -2569,12 +2569,6 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-08T21:39:59+00:00",
       "cluster": "c6658482c88"
-    },
-    {
-      "t": "Eddie Hearn alleges contract breach over UFC's role in Fury-Joshua",
-      "source": "Sherdog",
-      "ts": "2026-12-08T19:42:53+00:00",
-      "cluster": "cb8199345fe"
     },
     {
       "t": "UFC 335 pre-event facts: Charles Oliveira owns epic list of records",
@@ -3643,6 +3637,12 @@
       "source": "Sherdog",
       "ts": "2026-12-10T04:13:22+00:00",
       "cluster": "c316d04aa4d"
+    },
+    {
+      "t": "Several Ex-UFC Fighters Accused Of Rigging Fights, Face Federal Charges",
+      "source": "BroBible",
+      "ts": "2026-12-10T18:42:40+00:00",
+      "cluster": "cef90e09058"
     }
   ],
   "digest_items": [],
