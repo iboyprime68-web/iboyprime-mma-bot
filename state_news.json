@@ -1,5 +1,7 @@
 {
   "seen": {
+    "32a7fffbc0e76e5b": 1796875419.4363163,
+    "4118d9b53f4f50a4": 1796875419.4199228,
     "3eea7dc397cc8a3f": 1796875393.8555398,
     "afd2cddfc9aa3003": 1796875368.1754346,
     "08c6e7865e8deab2": 1796875341.586593,
@@ -2497,9 +2499,7 @@
     "332eba16f519420d": 1795661109.0710075,
     "22ebfa0fe1c9387e": 1795661109.0572307,
     "fa36eb830ced7b26": 1795661109.0541322,
-    "e38e699e402b702e": 1795661061.9604762,
-    "ab1e0775813c5a95": 1795661036.7119625,
-    "9921a56be52059c0": 1795661010.9617407
+    "e38e699e402b702e": 1795661061.9604762
   },
   "initialized": true,
   "v": 4,
@@ -3415,6 +3415,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-09T18:00:00+00:00",
       "cluster": "c00a29ec5b5"
+    },
+    {
+      "t": "UFC employee who earned a contract from Dana White with a 117-second knockout books his debut",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-09T19:00:00+00:00",
+      "cluster": "c336cfe56c9"
     }
   ],
   "digest_items": [],
