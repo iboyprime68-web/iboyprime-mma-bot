@@ -1,5 +1,11 @@
 {
   "seen": {
+    "5a01e197236dbad8": 1796933232.0679874,
+    "0d91e60c843a297d": 1796933232.0586731,
+    "1f9daf0ebe8fea0e": 1796933232.0561328,
+    "8b1ec1aafd503ce0": 1796933232.0376441,
+    "9436079f46f43c9d": 1796933232.036635,
+    "8e0dadd9e051e9cd": 1796933232.0311081,
     "57535d088ffba613": 1796933155.1418731,
     "0df126f1d4e49141": 1796933074.4348826,
     "6a36870b814bdd2b": 1796933074.4273748,
@@ -2493,13 +2499,7 @@
     "fbfae804fbdca96a": 1795730445.1786802,
     "ba9aa74a9a263512": 1795730418.4176693,
     "3ff7f8bc75911335": 1795730372.7748408,
-    "2176b5bb6b958317": 1795730306.5021844,
-    "a77245777f501694": 1795730242.0314426,
-    "7e5ffc563a6c4651": 1795730242.0171115,
-    "72a144ad6a026f3c": 1795730175.8411133,
-    "c94d28a963b6ac13": 1795730108.4789937,
-    "3195762a0bf64325": 1795730030.386724,
-    "f04831cb7a32d7ff": 1795729964.206592
+    "2176b5bb6b958317": 1795730306.5021844
   },
   "initialized": true,
   "v": 4,
@@ -2527,12 +2527,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-09T00:00:00+00:00",
       "cluster": "cd3d30cb51b"
-    },
-    {
-      "t": "UFC CEO Dana White Addresses Israel Adesanya's Glove Removal After Latest Loss",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-08T20:06:52+00:00",
-      "cluster": "cb8fb56b415"
     },
     {
       "t": "UFC 335 'Embedded,' No. 2: Charles Oliveira's wife 'starting to feel a little anxious'",
@@ -3763,6 +3757,12 @@
       "source": "MiddleEasy",
       "ts": "2026-12-10T19:29:01+00:00",
       "cluster": "cd2c0bfb10f"
+    },
+    {
+      "t": "TKO, owner of UFC and WWE, reportedly in talks to acquire Formula 1",
+      "source": "Awful Announcing",
+      "ts": "2026-12-10T19:33:50+00:00",
+      "cluster": "cfd9bd0a2ad"
     }
   ],
   "digest_items": [],
