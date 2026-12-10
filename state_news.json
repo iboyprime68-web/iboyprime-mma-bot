@@ -1,5 +1,6 @@
 {
   "seen": {
+    "41b7cf5c27673ed6": 1796875876.6703286,
     "5b87d69b98484a30": 1796875850.7413096,
     "716d939fd7945524": 1796875850.7240696,
     "3c8e9f30c77f11af": 1796875824.2121484,
@@ -2498,8 +2499,7 @@
     "3acbc9e85a83910a": 1795661522.65436,
     "134912b32adc0452": 1795661522.6529007,
     "04e43643fa7950cc": 1795661522.651494,
-    "7398964cfddfb18c": 1795661522.6500196,
-    "cfcc5c93b86e19f6": 1795661522.6486442
+    "7398964cfddfb18c": 1795661522.6500196
   },
   "initialized": true,
   "v": 4,
@@ -3499,6 +3499,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-09T19:51:41+00:00",
       "cluster": "c53d9f5f70f"
+    },
+    {
+      "t": "Prankster claims responsibility for X-rated Fury vs. Joshua press conference disruption",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-10T00:00:00+00:00",
+      "cluster": "c6c673dfae0"
     }
   ],
   "digest_items": [],
