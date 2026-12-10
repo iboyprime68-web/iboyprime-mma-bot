@@ -1,5 +1,6 @@
 {
   "seen": {
+    "907d6e2f920b9a9b": 1796930610.3226295,
     "0dbdff6404a04d7b": 1796930577.6964881,
     "d163d648684d2ce2": 1796930552.833107,
     "57c1012e3fee1c5d": 1796930523.588238,
@@ -2498,8 +2499,7 @@
     "a8c46f25a459bc60": 1795695346.2817395,
     "88be679c1ad1c6f9": 1795695346.2814968,
     "0ff67db09921cdb7": 1795695237.8572578,
-    "e140e2cb530ec25b": 1795695215.1272492,
-    "59e7085ee8e0b15b": 1795695215.1267128
+    "e140e2cb530ec25b": 1795695215.1272492
   },
   "initialized": true,
   "v": 4,
@@ -3475,6 +3475,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-10T12:00:00+00:00",
       "cluster": "c96a20c549a"
+    },
+    {
+      "t": "Charles Oliveira Says UFC 335 Missed a Massive Opportunity by Choosing Las Vegas Over Brazil",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-10T05:09:45+00:00",
+      "cluster": "cfb7cd55bd0"
     }
   ],
   "digest_items": [],
