@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7b198e35f41e098e": 1796930962.7367754,
     "0f2cc91baa705676": 1796930937.301235,
     "6d086faa2d8e2c12": 1796930937.2810075,
     "8e016325777d7c2b": 1796930911.2507138,
@@ -2498,8 +2499,7 @@
     "3526263f70ebc3f8": 1795696768.964996,
     "b130ed633918b43d": 1795696639.0188744,
     "93604b5e594cfd82": 1795696571.7322662,
-    "37ad9aadde37948e": 1795696571.722076,
-    "4613ca72d97858bc": 1795696504.330165
+    "37ad9aadde37948e": 1795696571.722076
   },
   "initialized": true,
   "v": 4,
@@ -3553,6 +3553,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-10T14:14:49+00:00",
       "cluster": "c925db63876"
+    },
+    {
+      "t": "Charles Oliveira addresses claims of an injury coming into UFC 335: ‘People need the hype’",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-10T17:30:00+00:00",
+      "cluster": "c01ced0f079"
     }
   ],
   "digest_items": [],
