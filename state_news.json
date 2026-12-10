@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d8d21e04130a97b9": 1796931155.177571,
     "8a078f8d31eaca46": 1796931088.3789299,
     "35d49edfb537adb6": 1796931063.0191398,
     "d2bf59a83c915add": 1796931041.164246,
@@ -2498,8 +2499,7 @@
     "ddd5fdc8ea89eb63": 1795728254.473304,
     "15de22e01dd21b6f": 1795728229.3742564,
     "4fc4d75b1c5f8ffe": 1795697735.2143633,
-    "920eec91c74edeb2": 1795697543.1331475,
-    "2541213e2085391b": 1795697349.9798934
+    "920eec91c74edeb2": 1795697543.1331475
   },
   "initialized": true,
   "v": 4,
@@ -3583,6 +3583,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-10T14:15:40+00:00",
       "cluster": "c61a49194a8"
+    },
+    {
+      "t": "Roman Kopylov questions calls for Israel Adesanya to retire",
+      "source": "Sherdog",
+      "ts": "2026-12-10T02:47:32+00:00",
+      "cluster": "ced3a457a20"
     }
   ],
   "digest_items": [],
