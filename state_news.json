@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7244db9b42becdd6": 1796933435.7742753,
     "16fe40daad521995": 1796933369.4147315,
     "80190abc5c7db232": 1796933324.1927717,
     "a65aa5122c3a315f": 1796933298.2248788,
@@ -2498,8 +2499,7 @@
     "2be0f00cbcc843c7": 1795730445.184579,
     "69a7cf270a8e2fe7": 1795730445.183091,
     "5b53ace768a87058": 1795730445.1817262,
-    "e033126fd2a1ead5": 1795730445.1810517,
-    "9baf134bdec9c8c0": 1795730445.180325
+    "e033126fd2a1ead5": 1795730445.1810517
   },
   "initialized": true,
   "v": 4,
@@ -3781,6 +3781,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-10T19:37:31+00:00",
       "cluster": "cf553edd56a"
+    },
+    {
+      "t": "James Krause, Darrick Minner and Jeff Molina indicted in alleged UFC fight-fixing scheme",
+      "source": "CBS Sports",
+      "ts": "2026-12-10T19:38:05+00:00",
+      "cluster": "cad929734f6"
     }
   ],
   "digest_items": [],
