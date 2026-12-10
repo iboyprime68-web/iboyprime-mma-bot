@@ -1,5 +1,6 @@
 {
   "seen": {
+    "13d632e925d44e81": 1796932429.8890128,
     "599cfa88546da690": 1796932379.8894062,
     "5bdd4dd7b4223c30": 1796932354.7407134,
     "667c8b7d76d975bf": 1796932354.7331614,
@@ -2498,8 +2499,7 @@
     "22585a64412ca88c": 1795729294.1561346,
     "4c7bca98d96dffc0": 1795729227.931762,
     "f0d4e3b2cbaf0922": 1795729227.9179792,
-    "4ed2439f2944b3aa": 1795729161.4686677,
-    "02e2ebc0e3556f46": 1795729094.8833928
+    "4ed2439f2944b3aa": 1795729161.4686677
   },
   "initialized": true,
   "v": 4,
@@ -2527,12 +2527,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-09T00:00:00+00:00",
       "cluster": "cd3d30cb51b"
-    },
-    {
-      "t": "Alex Pereira '100&#37; certain' UFC 335 win will earn him a title shot",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-08T19:53:00+00:00",
-      "cluster": "c424a8e85ab"
     },
     {
       "t": "UFC CEO Dana White Addresses Israel Adesanya's Glove Removal After Latest Loss",
@@ -3697,6 +3691,12 @@
       "source": "MMA Mania",
       "ts": "2026-12-10T06:12:46+00:00",
       "cluster": "cb52d466750"
+    },
+    {
+      "t": "Dana White Comments on Carlos Ulberg vs. Navajo Stirling Issue",
+      "source": "Heavy.com",
+      "ts": "2026-12-10T19:02:49+00:00",
+      "cluster": "c26881ce588"
     }
   ],
   "digest_items": [],
