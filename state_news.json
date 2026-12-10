@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0f8f4fd1633c9162": 1796876032.1044452,
     "a615b4e040147dc6": 1796876005.7457912,
     "07ce89aabb0cc7c3": 1796875979.4450634,
     "e42d0cc0cf0a677e": 1796875953.9251192,
@@ -2498,8 +2499,7 @@
     "77ebf98bce929955": 1795661522.6625798,
     "127cc7532096c963": 1795661522.6619458,
     "cb5eaf4590a5f80a": 1795661522.6604183,
-    "091cc1f2e75a3fce": 1795661522.658993,
-    "4d26d9d96e2a4b88": 1795661522.6575022
+    "091cc1f2e75a3fce": 1795661522.658993
   },
   "initialized": true,
   "v": 4,
@@ -3535,6 +3535,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-09T20:30:42+00:00",
       "cluster": "ce7c7133659"
+    },
+    {
+      "t": "Legendary referee says he would’ve taken point from Ian Machado Garry in crackdown on fouls",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-10T03:00:00+00:00",
+      "cluster": "c3da6cce2f9"
     }
   ],
   "digest_items": [],
