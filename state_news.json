@@ -1,5 +1,6 @@
 {
   "seen": {
+    "27fde140939c0054": 1796931460.5309188,
     "17a1224eb25eae35": 1796931435.1517844,
     "eb6a560672e8bb8e": 1796931356.39568,
     "def1cb0ffefa249e": 1796931289.6136549,
@@ -2498,8 +2499,7 @@
     "371502a8f8afa0b5": 1795728404.6289835,
     "0bc5ec4d4c88f9da": 1795728379.8550112,
     "861193266f5a5dad": 1795728379.839805,
-    "e463e0eb344f217b": 1795728379.8257072,
-    "de48765dbc2b0f54": 1795728354.268286
+    "e463e0eb344f217b": 1795728379.8257072
   },
   "initialized": true,
   "v": 4,
@@ -3613,6 +3613,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-10T17:40:26+00:00",
       "cluster": "c043d73675e"
+    },
+    {
+      "t": "UFC fighter says he received threats over posting Bible photo in Saudi Arabia",
+      "source": "Sherdog",
+      "ts": "2026-12-10T03:02:39+00:00",
+      "cluster": "c2a0abce623"
     }
   ],
   "digest_items": [],
