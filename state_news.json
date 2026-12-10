@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e7eb4fd5eeea2f40": 1796931506.859111,
     "27fde140939c0054": 1796931460.5309188,
     "17a1224eb25eae35": 1796931435.1517844,
     "eb6a560672e8bb8e": 1796931356.39568,
@@ -2498,8 +2499,7 @@
     "4b4c51e31e202fe5": 1795728429.366878,
     "371502a8f8afa0b5": 1795728404.6289835,
     "0bc5ec4d4c88f9da": 1795728379.8550112,
-    "861193266f5a5dad": 1795728379.839805,
-    "e463e0eb344f217b": 1795728379.8257072
+    "861193266f5a5dad": 1795728379.839805
   },
   "initialized": true,
   "v": 4,
@@ -3619,6 +3619,12 @@
       "source": "Sherdog",
       "ts": "2026-12-10T03:02:39+00:00",
       "cluster": "c2a0abce623"
+    },
+    {
+      "t": "Alex Pereira Claims UFC Brass Promised Massive Next Fight With Win at UFC 335",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-10T15:30:01+00:00",
+      "cluster": "c3a271408f7"
     }
   ],
   "digest_items": [],
