@@ -1,5 +1,6 @@
 {
   "seen": {
+    "13abfcda197c6e1c": 1796931640.2034843,
     "a9338ae19ee51fe9": 1796931573.9476333,
     "e7eb4fd5eeea2f40": 1796931506.859111,
     "27fde140939c0054": 1796931460.5309188,
@@ -2498,8 +2499,7 @@
     "25d40067e32cdbcc": 1795728454.5870216,
     "11b634de532c7c08": 1795728454.5717447,
     "4b4c51e31e202fe5": 1795728429.366878,
-    "371502a8f8afa0b5": 1795728404.6289835,
-    "0bc5ec4d4c88f9da": 1795728379.8550112
+    "371502a8f8afa0b5": 1795728404.6289835
   },
   "initialized": true,
   "v": 4,
@@ -3631,6 +3631,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-10T18:00:30+00:00",
       "cluster": "c71b5c75b43"
+    },
+    {
+      "t": "UFC 335's 6 big questions: Could Charles Oliveira actually kill the BMF title?",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-10T18:04:06+00:00",
+      "cluster": "cf64ef5b78f"
     }
   ],
   "digest_items": [],
