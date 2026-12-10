@@ -1,5 +1,7 @@
 {
   "seen": {
+    "e42d0cc0cf0a677e": 1796875953.9251192,
+    "917d68c07feb14d3": 1796875953.9173434,
     "a814b08fb940a0e5": 1796875928.1299973,
     "c2aee500177d6d42": 1796875901.4985995,
     "41b7cf5c27673ed6": 1796875876.6703286,
@@ -2497,9 +2499,7 @@
     "091cc1f2e75a3fce": 1795661522.658993,
     "4d26d9d96e2a4b88": 1795661522.6575022,
     "c8b773da0795fab8": 1795661522.6560137,
-    "2da8ef7cfef34af9": 1795661522.6558,
-    "3acbc9e85a83910a": 1795661522.65436,
-    "134912b32adc0452": 1795661522.6529007
+    "2da8ef7cfef34af9": 1795661522.6558
   },
   "initialized": true,
   "v": 4,
@@ -3517,6 +3517,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-09T20:05:20+00:00",
       "cluster": "cbd8fdf7b00"
+    },
+    {
+      "t": "Kamaru Usman named as ex-UFC double champ pitches new fight to determine Islam Makhachev opponent",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-10T01:00:00+00:00",
+      "cluster": "c618c203aeb"
     }
   ],
   "digest_items": [],
