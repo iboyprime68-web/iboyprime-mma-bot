@@ -1,5 +1,7 @@
 {
   "seen": {
+    "2f9cb0be41b96dae": 1796877654.5680158,
+    "66f63e83ab0d5f6e": 1796877654.5528014,
     "b8d27ef573f49cbb": 1796877587.3649557,
     "e71096188355a47c": 1796877520.8684678,
     "133e296e1bbf125d": 1796877520.8627245,
@@ -2497,9 +2499,7 @@
     "52a496e27b3ff332": 1795695012.7342684,
     "2c17577ded233c43": 1795695012.7329805,
     "8e9797c180b95a84": 1795695012.7326093,
-    "52b7307e60adae66": 1795694946.0037706,
-    "0dc91d5d9743e3c8": 1795694919.6335506,
-    "8ae76c236ff5cc16": 1795694885.4522276
+    "52b7307e60adae66": 1795694946.0037706
   },
   "initialized": true,
   "v": 4,
@@ -2593,12 +2593,6 @@
       "source": "Cageside Seats",
       "ts": "2026-12-08T13:50:58+00:00",
       "cluster": "c07d3e68929"
-    },
-    {
-      "t": "Diego Lopes says he'll share BMF belt with Alessandro Costa if he wins",
-      "source": "Sherdog",
-      "ts": "2026-12-08T04:40:43+00:00",
-      "cluster": "cf99b5ef6cd"
     },
     {
       "t": "Jake Gyllenhaal Takes on Dustin Poirier in Road House 2",
@@ -3697,6 +3691,12 @@
       "source": "Wisevoter",
       "ts": "2026-12-10T04:07:00+00:00",
       "cluster": "ca7d541c185"
+    },
+    {
+      "t": "Dana White Reveals Why Anderson Silva Still Doesn't Talk to Him",
+      "source": "MMA Sucka",
+      "ts": "2026-12-10T04:16:41+00:00",
+      "cluster": "c89696ac937"
     }
   ],
   "digest_items": [],
