@@ -1,5 +1,6 @@
 {
   "seen": {
+    "87de78fffb783fb0": 1796931016.488474,
     "8faab72c1fe811b7": 1796930987.3031263,
     "ef8f9d819f850d90": 1796930987.2856584,
     "8cbcbc6ab84861ba": 1796930987.284398,
@@ -2498,8 +2499,7 @@
     "b92ba910d1d40e13": 1795697032.4101806,
     "3504f5a4cea4b3c4": 1795696965.9402122,
     "c58a206be777fd54": 1795696965.929246,
-    "adc1e6173d7932fa": 1795696898.327484,
-    "1744f781a39c9a14": 1795696768.975588
+    "adc1e6173d7932fa": 1795696898.327484
   },
   "initialized": true,
   "v": 4,
@@ -3565,6 +3565,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-10T18:48:12+00:00",
       "cluster": "ca86afbd547"
+    },
+    {
+      "t": "Israel Adesanya Addresses UFC Future in New Update After Fifth-Straight Loss",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-10T14:15:00+00:00",
+      "cluster": "c9b7dd13e8d"
     }
   ],
   "digest_items": [],
