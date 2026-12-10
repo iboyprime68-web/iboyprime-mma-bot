@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6ded3cd4a63508f7": 1796875234.834063,
     "463d216d808dad31": 1796875207.9976048,
     "debab0fe3edb9aac": 1796875181.6344686,
     "9eda886dc94d46db": 1796875156.1468775,
@@ -2498,8 +2499,7 @@
     "d4c7d11dc12e9403": 1795660959.2997885,
     "121ecc76841901cf": 1795660932.9863899,
     "581ab1bf06148419": 1795639418.227328,
-    "c9e70dbbb8d09f71": 1795639227.1130106,
-    "21a5598fb44b90de": 1795639163.197653
+    "c9e70dbbb8d09f71": 1795639227.1130106
   },
   "initialized": true,
   "v": 4,
@@ -3379,6 +3379,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-09T14:40:18+00:00",
       "cluster": "cce45feb2cc"
+    },
+    {
+      "t": "Video: Tommy McMillen tosses Death Sentence around in spar with Sean O’Malley in opposing corner",
+      "source": "MMA Fighting",
+      "ts": "2026-12-09T15:20:31+00:00",
+      "cluster": "c39413e5ffd"
     }
   ],
   "digest_items": [],
