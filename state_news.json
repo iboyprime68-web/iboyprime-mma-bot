@@ -1,5 +1,6 @@
 {
   "seen": {
+    "376b4e184b360efc": 1796877313.4075282,
     "ef8d534f88b72018": 1796877246.4887702,
     "a45c415468c6a4b9": 1796877246.483336,
     "ca20a73a9c17406e": 1796877178.5167155,
@@ -2498,8 +2499,7 @@
     "3e9fb43e8594a1f2": 1795694629.4921641,
     "3adf13981bed7ffd": 1795694602.9789217,
     "3edf14e603c14966": 1795664182.1240194,
-    "5fb3f3be95f5e45d": 1795664182.1093755,
-    "411f5259177d45bf": 1795663679.2821915
+    "5fb3f3be95f5e45d": 1795664182.1093755
   },
   "initialized": true,
   "v": 4,
@@ -3661,6 +3661,12 @@
       "source": "Adelaide Now",
       "ts": "2026-12-10T03:42:00+00:00",
       "cluster": "c41a1672bca"
+    },
+    {
+      "t": "Park Jun-yong, Second South Korean With 10 UFC Wins: 'Aiming to Surpass Kim Dong-hyun in UFC Appearances'",
+      "source": "뉴스1",
+      "ts": "2026-12-10T03:47:38+00:00",
+      "cluster": "cae8de70a67"
     }
   ],
   "digest_items": [],
