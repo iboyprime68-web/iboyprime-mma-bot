@@ -2,13 +2,12 @@
   "v": 2,
   "cursor": 40,
   "staged_at": [
-    "2026-12-05T18:10:44.701628+00:00",
     "2026-12-06T17:59:49.242724+00:00",
     "2026-12-07T23:01:28.143788+00:00",
-    "2026-12-08T21:27:23.260698+00:00"
+    "2026-12-08T21:27:23.260698+00:00",
+    "2026-12-10T00:12:22.221534+00:00"
   ],
   "asked": [
-    "Which early stoppage was the worst in UFC history?",
     "Which broadcast team calls fights the best?",
     "Who is the most overrated talker in the UFC right now?",
     "What is the worst UFC title fight the fans never got to see?",
@@ -47,33 +46,34 @@
     "Who has the best boxing in MMA right now?",
     "Adesanya has lost again and calls for retirement are getting louder. What should he do next?",
     "Adesanya has lost five straight. What should he do next?",
-    "Which finish would hurt the most to take?"
+    "Which finish would hurt the most to take?",
+    "Former champ says Alex Pereira does not belong at heavyweight. Is he right?"
   ],
   "last_entry": {
-    "q": "Which finish would hurt the most to take?",
+    "q": "Former champ says Alex Pereira does not belong at heavyweight. Is he right?",
     "type": "poll",
     "options": [
       {
-        "label": "Spinning elbow",
-        "emoji": "🌀",
+        "label": "Pereira belongs",
+        "emoji": "🗿",
         "art": ""
       },
       {
-        "label": "Head kick",
-        "emoji": "🦵",
-        "art": ""
+        "label": "He gets exposed",
+        "emoji": "💥",
+        "art": "A hulking heavyweight silhouette landing a crushing hook on a smaller stone-faced figure, dramatic arena light"
       },
       {
-        "label": "Flying knee",
-        "emoji": "🚀",
-        "art": ""
+        "label": "Too small",
+        "emoji": "📏",
+        "art": "A giant heavyweight standing over a much shorter fighter on a scale, harsh spotlight, no text"
       },
       {
-        "label": "Liver shot",
-        "emoji": "🥴",
+        "label": "Other (comment below)",
+        "emoji": "🤔",
         "art": ""
       }
     ],
-    "gag": "a goat in sunglasses and a gold chain at a press conference podium full of microphones"
+    "gag": "A tiny fighter in oversized heavyweight shorts dragging a giant scale across the cage while fans point and laugh"
   }
 }
