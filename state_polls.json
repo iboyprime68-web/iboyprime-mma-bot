@@ -2,13 +2,12 @@
   "v": 2,
   "cursor": 40,
   "staged_at": [
-    "2026-12-06T17:59:49.242724+00:00",
     "2026-12-07T23:01:28.143788+00:00",
     "2026-12-08T21:27:23.260698+00:00",
-    "2026-12-10T00:12:22.221534+00:00"
+    "2026-12-10T00:12:22.221534+00:00",
+    "2026-12-11T02:44:05.214360+00:00"
   ],
   "asked": [
-    "Which broadcast team calls fights the best?",
     "Who is the most overrated talker in the UFC right now?",
     "What is the worst UFC title fight the fans never got to see?",
     "Which farewell fight deserves the biggest send off in UFC history?",
@@ -47,33 +46,34 @@
     "Adesanya has lost again and calls for retirement are getting louder. What should he do next?",
     "Adesanya has lost five straight. What should he do next?",
     "Which finish would hurt the most to take?",
-    "Former champ says Alex Pereira does not belong at heavyweight. Is he right?"
+    "Former champ says Alex Pereira does not belong at heavyweight. Is he right?",
+    "What is the most shocking scandal in UFC history?"
   ],
   "last_entry": {
-    "q": "Former champ says Alex Pereira does not belong at heavyweight. Is he right?",
+    "q": "What is the most shocking scandal in UFC history?",
     "type": "poll",
     "options": [
       {
-        "label": "Pereira belongs",
-        "emoji": "🗿",
-        "art": ""
+        "label": "Krause fix",
+        "emoji": "🕵️",
+        "art": "A shadowy figure passing a thick envelope under a dim arena tunnel light"
       },
       {
-        "label": "He gets exposed",
-        "emoji": "💥",
-        "art": "A hulking heavyweight silhouette landing a crushing hook on a smaller stone-faced figure, dramatic arena light"
+        "label": "Jones hit and run",
+        "emoji": "🚗",
+        "art": "A smashed car bumper by a roadside at night, flashing police lights behind"
       },
       {
-        "label": "Too small",
-        "emoji": "📏",
-        "art": "A giant heavyweight standing over a much shorter fighter on a scale, harsh spotlight, no text"
+        "label": "McGregor bus",
+        "emoji": "🚌",
+        "art": "A shattered bus window with a dolly crashing through it in a garage"
       },
       {
         "label": "Other (comment below)",
-        "emoji": "🤔",
-        "art": ""
+        "emoji": "🤫",
+        "art": "A cartoon referee secretly stuffing cash into his sock while whistling"
       }
     ],
-    "gag": "A tiny fighter in oversized heavyweight shorts dragging a giant scale across the cage while fans point and laugh"
+    "gag": "A cartoon referee secretly stuffing cash into his sock while whistling"
   }
 }
