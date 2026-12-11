@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2154907be1ee32f3": 1796984271.894722,
     "8d80df32eb412e0f": 1796984246.4740937,
     "93759a81dce3b875": 1796984201.4993541,
     "7cb52f4962204dfe": 1796984135.2867992,
@@ -2498,8 +2499,7 @@
     "1cd3021dabcf37db": 1795752557.1427202,
     "e8da6178df8c8dfd": 1795752510.8325572,
     "bb9f7fc8c49969e9": 1795752510.8138897,
-    "e01cca0e1ef934ba": 1795752443.966224,
-    "610bcf6a439c1f65": 1795752376.550137
+    "e01cca0e1ef934ba": 1795752443.966224
   },
   "initialized": true,
   "v": 4,
@@ -3589,6 +3589,12 @@
       "source": "Sherdog",
       "ts": "2026-12-10T19:56:44+00:00",
       "cluster": "c35652629d4"
+    },
+    {
+      "t": "Dana White Explains Why He Rage Quit During Eddie Hearn Interview on Piers Morgan",
+      "source": "EssentiallySports",
+      "ts": "2026-12-11T09:25:00+00:00",
+      "cluster": "cac00bbec8c"
     }
   ],
   "digest_items": [],
