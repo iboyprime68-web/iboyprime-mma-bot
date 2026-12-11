@@ -1,5 +1,6 @@
 {
   "seen": {
+    "cedeb018f0f2ae40": 1796986043.9990163,
     "fb7a8f38d6c11ada": 1796985977.854556,
     "bff759c583c8b9ef": 1796985912.5180945,
     "421d57ad558faf4b": 1796985847.048842,
@@ -2498,8 +2499,7 @@
     "e654a3919fd1d9c4": 1795754338.2300394,
     "1c1f0896b0be0e1b": 1795754212.4697702,
     "6ed85960ad50c37b": 1795754106.4481058,
-    "f0cd027329a63c53": 1795754021.8921223,
-    "785cecf1cb4cfdcd": 1795753892.6183496
+    "f0cd027329a63c53": 1795754021.8921223
   },
   "initialized": true,
   "v": 4,
@@ -3769,6 +3769,12 @@
       "source": "Cleveland.com",
       "ts": "2026-12-11T10:30:00+00:00",
       "cluster": "ce58b195a7b"
+    },
+    {
+      "t": "Charles Oliveira Shares Interesting Perspective About BMF Belt",
+      "source": "MMA Sucka",
+      "ts": "2026-12-11T10:32:29+00:00",
+      "cluster": "cf711259de5"
     }
   ],
   "digest_items": [],
