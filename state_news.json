@@ -3736,7 +3736,6 @@
     0
   ],
   "yt_eval": [
-    "https://bloodyelbow.com/?p=343509",
     "https://bloodyelbow.com/?p=343512",
     "https://bloodyelbow.com/?p=343516",
     "https://www.mmafighting.com/?p=523288",
@@ -5235,25 +5234,17 @@
     "CBMiZ0FVX3lxTE83MlZQeGx5YTNoeGxzb1E5WFR4LTBCM2NlT3pMX0NPZ2RTVGFiT1dOa3pmT0lRRndYMHRWYlZrZF9PVGtQOXp4S2Y3LU96d21OUzNLeFd3dTl3WjhEVGNJRFZjMWN5NXM",
     "CBMi0AFBVV95cUxPOVhWTUJDby1DRmRaWUh5WWF3Z2FXcXVIeThTazNlMG1ZSk9fRDg5ZHVKLUZJSVFPUDE4WEJ1Q2ZlZWZGTUVBQjFzUnFVNFc2UGlKUXRYQnpwd1pZelRKUEtkRGVPT0RLelItZ2RCU0U0SmNBTzNOTDM3MlpranB6Smg4NWhvTDc3NzBRYlhxMjFzY3VCcWZUaXZyZ2xkUHFUa0g2YVlweTIzQ3dzMzV4Q0dWMzd1blBQOW5LWUY1MkRPUUdZR0hDVmQ3RExEZUVn",
     "CBMilwFBVV95cUxPeGswQ2pjWlNiaTQ0cW94YUVtdjBIVlloakpYYnJKY25sQ05BSGlMRGhhbU5DU0RwZV9CUlZuWGRnXzN4QnZXbUF6cG84bmc1cE5OZkM2Zk9DYWJZYW85WnZiSW8ycU5SOVNlQ19GYTR0SjhrUjNOdlREQUE2ak9rTHFuOTVLTjVRWWVDN1dLTmluTDZsSjB3",
-    "https://www.sherdog.com/news/news/Fury-vs-Joshua-weighin-results-Deontay-Wilder-outweighed-by-83-pounds-203943"
+    "https://www.sherdog.com/news/news/Fury-vs-Joshua-weighin-results-Deontay-Wilder-outweighed-by-83-pounds-203943",
+    "CBMitAFBVV95cUxPMDljeDlsUVJRNUl0UVNPNE5PYlVycFlOMXFhTkUwV1A2Skw4NHN2akNtS0xhN1h6WmZFYTA1emlPZF9yOTJ3aWRqUEhWNzZPTUYwQnVuMnIxWkNHSVNlV25sZWtxam5hQjZhdGExbVpUSGYyaFR2cjVGVlQzNEV3T0JSb2tLUzhoWUNlN0NyQ28zVWNWMlhBdEE0cU5jWHZkNnVkaTdVSjl3UFpUSTRUanlHZVQ"
   ],
   "daily": {
     "d": "2026-12-11",
-    "ai": 46,
-    "staged": 0,
+    "ai": 48,
+    "staged": 1,
     "prio": 0,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-19T22:10:02.435899+00:00",
-      "t": "Charles Oliveira reveals why he turned down Arman Tsarukyan fight",
-      "names": [
-        "oliveira",
-        "tsarukyan"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-19T22:13:21.999632+00:00",
       "t": "Controversial UFC champion declares: ‘Take the belt, it’s not for me’",
@@ -6605,6 +6596,15 @@
         "indictment"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-12-11T10:39:23.080096+00:00",
+      "t": "Dana White lines up Alex Pereira’s next opponent after UFC 335 ‘win, lose or draw’",
+      "names": [
+        "white",
+        "pereira"
+      ],
+      "img": "wash"
     }
   ],
   "seed_pending": [],
