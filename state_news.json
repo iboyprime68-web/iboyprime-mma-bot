@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8a2faffa7ddc58e6": 1797045092.6346548,
     "7702414b02d7e8d4": 1797045058.060073,
     "79ce010b1a0cc92d": 1797045032.2128828,
     "f1fd04bc541c31c7": 1796986581.310737,
@@ -2498,8 +2499,7 @@
     "01a8db0ce45fe67f": 1795786890.687028,
     "099295737f4dfe9c": 1795786823.6132293,
     "4dc2f6028e296f15": 1795786823.6011815,
-    "a6ad0281ce9c15b3": 1795786756.512837,
-    "606ec950a18885c6": 1795786710.0931
+    "a6ad0281ce9c15b3": 1795786756.512837
   },
   "initialized": true,
   "v": 4,
@@ -3361,6 +3361,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-11T14:00:00+00:00",
       "cluster": "c06994cbead"
+    },
+    {
+      "t": "Morning Report: Dricus du Plessis reveals he turned down UFC light heavyweight title shot",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-11T13:00:00+00:00",
+      "cluster": "c41c22a3dc6"
     }
   ],
   "digest_items": [],
