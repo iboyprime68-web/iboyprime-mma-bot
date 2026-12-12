@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d5c5aa0f3534711f": 1797103630.2302914,
     "70b75a842bcca2b7": 1797103604.3069506,
     "2f4ae17a25def47b": 1797103578.6357975,
     "eb03f1276f8347ea": 1797103578.624676,
@@ -2498,8 +2499,7 @@
     "60808549adac39d4": 1795821963.5312083,
     "aaa97b2a9878ab4d": 1795821837.427242,
     "3c14c79e59475d87": 1795821469.0654309,
-    "082b20ec82ee2ab4": 1795821469.0652337,
-    "b4f7076c4c1c57ad": 1795821469.0650272
+    "082b20ec82ee2ab4": 1795821469.0652337
   },
   "initialized": true,
   "v": 4,
@@ -3361,6 +3361,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-12T15:37:15+00:00",
       "cluster": "ce0e39dad8a"
+    },
+    {
+      "t": "UFC 335: Paramount+ Live Stream & How to Watch Oliveira-Lopes, Pereira-Pavlovich",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-12T14:15:00+00:00",
+      "cluster": "cd2df124903"
     }
   ],
   "digest_items": [],
