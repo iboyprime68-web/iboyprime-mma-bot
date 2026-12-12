@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ad8943265d253ad3": 1797045795.9308567,
     "fa39c09e0231bb9e": 1797045771.233355,
     "0b34dda7464f4208": 1797045745.2940762,
     "8241c29faf1e3672": 1797045720.1909878,
@@ -2498,8 +2499,7 @@
     "8bd7789c7c08950c": 1795788111.3833237,
     "9017911117096991": 1795788111.383018,
     "62ff9538f20c334e": 1795788111.3827388,
-    "c1d9a6523fa1f205": 1795788111.3812237,
-    "c78cc8efc11b65ce": 1795788111.3809524
+    "c1d9a6523fa1f205": 1795788111.3812237
   },
   "initialized": true,
   "v": 4,
@@ -3517,6 +3517,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-11T16:20:16+00:00",
       "cluster": "c3dec47176d"
+    },
+    {
+      "t": "Dana White watches his 14-0 heavyweight suffer upset loss after Undertaker-inspired ring walk",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-12T00:14:07+00:00",
+      "cluster": "cb1b17f72bd"
     }
   ],
   "digest_items": [],
