@@ -3700,7 +3700,6 @@
     0
   ],
   "yt_eval": [
-    "CBMilgFBVV95cUxQWFEzc3BFTnFScnBMblZ5MXdKaG1MdUt3YlNaWGdFUWxXZHlSYjBaUmxXNmxYbWQ0U2hNaGJEV2V2UEgwS1IxTzNQUmFfZXg5M1FYdVFKZ2txTy1ZY1lQNUstV2hJbDBlSVRCNVZiWTdScksteTg2V215U01iLTdvOEthVHhibXFxZUw3bUNUSXh3WS0zYkE",
     "CBMiqAFBVV95cUxPLVQ0LTNGTzM5ZUE1Z3JnWWtCWWsxWU9HemVkcEVDV0VqUWNFd1ZKMUM5ZWg2aTJZak9qQjVBX1U2d0VQNm5lTHlVckliOC1OVERqUS1HSllFZWtid2had2xUUTM1emlCbUpXQXQ2Z3pGQ0tjZnctdDBTVlFtcEM4WmVSZXFJVkNaME05LVlqekZDTWFQUExZem5odTQ3OGRzbWs2eElJQ2I",
     "CBMikAFBVV95cUxQX2JYVTdETW9uMEkzNXRaUEFkY21YbkxiZEo4YXFmUFRVMXVONzhmLXhvOGVNZ2kxb3R1OFBOYUtCU0RjYjRKcDNweHh2UXNtYU0tR3VRZjZWWHBKUnBrOGZOMXM3cXJNUk9jTHJpV3JCY0hFcVpDU0tBWFVmN29VOG5fWjRObTROaGx3R1l2MVA",
     "CBMilwFBVV95cUxPZG4tTDhReS0xVHJVdEVaMVRVelNRQmJoVkJVNDlPSVZrYnA1dGU5ZzFQc3U0Z3ZRSHhnQTVKd0NwVTVaU1NPOXZoN2d6a3ZrV2Y2emFmYXJ2b1lyVWd6VE95MVR1bldkMlRQMkhQc2J3dkpiYUpfdG1Qei1ld3cxZWNGN3RYQ3U3cC1KMVVsRW1uMS1aRDJz",
@@ -5199,25 +5198,17 @@
     "CBMiigFBVV95cUxNdWd1MjBSS1EzOTlRWWVrSEMzUnc5QjhPLUV3ZXZOdmNZQmp2WUJOanhZUjJjYmhwWTRoX1VlSkxuYUhvVXU1dkhlZ1d4dGlQVzBnSXlnOVpjZ2U3UU96VEpKRGNaeDktUERFcDZwc2NLUTlHMnhpay1IZ3VrZ1EyRjhVWlJyZ2d1SWc",
     "CBMiiAFBVV95cUxNczJmbmdDcUpJY2dGR1EwQzZ0aVRlcklQSzhNVnRmLUFEdmdkMEJlX3hITjJJUENSUUo4VzlqRkhPSlFheVhPOWRhVzlPOS0xT2dBcjhNYkI4SFBrRFhndlhTOWNvNHg4OGhhaVl5TFJ2UHhRSFFSTndyMkpkSHBhUzFaUTJ6bUt5",
     "CBMiZEFVX3lxTE0xQ0JJLWhPeEN6OW84ajBfTWIwX3dYTUFHUUg4VnR4ZnB4bkJ3WF8xZjV1TWl2NGYta2UtY2ZfWkdabFJZTUVfRTZZQ2FuRUR4dFBaUEl2SHpyc1E4VW10Ykt0Q00",
-    "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
+    "CBMiY0FVX3lxTFByOEYycHJTSV9LX05SRTNDYjZxaEJOczM0bWhObi1QaDhrN1lvUVVDNVhvSHpmNkFmODVzYkRkaV9xdzJUdkRqU25hWXRKSFFTeEdiUHhNenM1Q1Q3Q2JGWVk3NA"
   ],
   "daily": {
     "d": "2026-12-12",
-    "ai": 72,
+    "ai": 74,
     "staged": 0,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-19T22:13:21.999632+00:00",
-      "t": "Controversial UFC champion declares: ‘Take the belt, it’s not for me’",
-      "names": [
-        "controversial",
-        "strickland"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-20T12:36:32.940556+00:00",
       "t": "Silva Cracks Top 10 After UFC Flyweight Title Win",
@@ -6569,6 +6560,17 @@
         "pereira"
       ],
       "img": "wash"
+    },
+    {
+      "ts": "2026-12-12T04:01:20.286474+00:00",
+      "t": "Joshua Defeats Fury to Claim Third Heavyweight World Title",
+      "names": [
+        "joshua",
+        "fury",
+        "third",
+        "world"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
