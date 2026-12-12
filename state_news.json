@@ -1,5 +1,7 @@
 {
   "seen": {
+    "e76e17c39751bc5a": 1797046937.881295,
+    "776d26faa0129832": 1797046937.8637004,
     "06acf69444da18b6": 1797046869.805039,
     "a2152d268d839ac3": 1797046800.4368436,
     "20bcd440606f231f": 1797046800.417365,
@@ -2497,9 +2499,7 @@
     "79d62d1412319ad6": 1795789652.0313735,
     "1c19a2bd2c28c5a6": 1795789652.0299063,
     "738bf335ed3e5f9f": 1795789526.2410882,
-    "942172b1d1cfeb9d": 1795789337.4052653,
-    "89e0e9ffaa759196": 1795789337.4026408,
-    "f8c965a6734c0da2": 1795789337.4013076
+    "942172b1d1cfeb9d": 1795789337.4052653
   },
   "initialized": true,
   "v": 4,
@@ -2509,12 +2509,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-10T04:00:00+00:00",
       "cluster": "ce29c4eb844"
-    },
-    {
-      "t": "Whittaker analyses Oliveira vs Lopes: BMF showdown",
-      "source": "Adelaide Now",
-      "ts": "2026-12-10T03:42:00+00:00",
-      "cluster": "c41a1672bca"
     },
     {
       "t": "Park Jun-yong, Second South Korean With 10 UFC Wins: 'Aiming to Surpass Kim Dong-hyun in UFC Appearances'",
@@ -3619,6 +3613,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-11T22:10:19+00:00",
       "cluster": "ce350d6936b"
+    },
+    {
+      "t": "LIVE! Watch UFC 335 ceremonial weigh ins video stream &#124; Oliveira vs. Lopes",
+      "source": "MMA Mania",
+      "ts": "2026-12-11T21:02:48+00:00",
+      "cluster": "ce4f0d3bfae"
     }
   ],
   "digest_items": [],
