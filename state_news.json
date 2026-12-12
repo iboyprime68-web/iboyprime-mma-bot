@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3d2f0a60146e1691": 1797105016.6076467,
     "6a94d37817e6db7f": 1797104949.5133035,
     "66b4dc5a2fb0da9e": 1797104949.5090778,
     "c85275c6d963060b": 1797104949.5088794,
@@ -2498,8 +2499,7 @@
     "1ff74bdcee112eeb": 1795874838.3463588,
     "547d826ff392377e": 1795874772.2370667,
     "e8bd7d81b52aaad0": 1795874705.6092746,
-    "9883f596d6de1224": 1795874705.6028774,
-    "077e11013e8c6ccb": 1795874640.2664235
+    "9883f596d6de1224": 1795874705.6028774
   },
   "initialized": true,
   "v": 4,
@@ -3439,6 +3439,12 @@
       "source": "The Hollywood Reporter",
       "ts": "2026-12-12T19:19:21+00:00",
       "cluster": "cbc7bdd2cac"
+    },
+    {
+      "t": "Dricus du Plessis Reacts to Israel Adesanya’s Latest UFC Loss",
+      "source": "Heavy.com",
+      "ts": "2026-12-12T19:21:47+00:00",
+      "cluster": "cb4411dea90"
     }
   ],
   "digest_items": [],
