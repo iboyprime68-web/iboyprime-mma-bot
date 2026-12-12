@@ -1,5 +1,6 @@
 {
   "seen": {
+    "06acf69444da18b6": 1797046869.805039,
     "a2152d268d839ac3": 1797046800.4368436,
     "20bcd440606f231f": 1797046800.417365,
     "eb991036b447d777": 1797046733.078415,
@@ -2498,8 +2499,7 @@
     "738bf335ed3e5f9f": 1795789526.2410882,
     "942172b1d1cfeb9d": 1795789337.4052653,
     "89e0e9ffaa759196": 1795789337.4026408,
-    "f8c965a6734c0da2": 1795789337.4013076,
-    "ae8e9ec57dd3444f": 1795789270.8046
+    "f8c965a6734c0da2": 1795789337.4013076
   },
   "initialized": true,
   "v": 4,
@@ -3613,6 +3613,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-11T22:00:03+00:00",
       "cluster": "cff792610fd"
+    },
+    {
+      "t": "UFC legend breaks down keys to victory for Alex Pereira vs. Sergei Pavlovich",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-11T22:10:19+00:00",
+      "cluster": "ce350d6936b"
     }
   ],
   "digest_items": [],
