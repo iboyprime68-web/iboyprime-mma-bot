@@ -1,5 +1,6 @@
 {
   "seen": {
+    "799a8098de933e7b": 1797103501.4570267,
     "2d7b28510a2ab807": 1797103476.4753878,
     "b6d1f6aeaba25ab3": 1797103450.2793894,
     "5da0c13d063e1941": 1797103450.2660089,
@@ -2498,8 +2499,7 @@
     "04f7f8c24cc661d9": 1795821029.759143,
     "cfff33034bfc9c03": 1795820599.738531,
     "a092543992a590b1": 1795820472.6778035,
-    "8578cc7f010c4fbf": 1795820472.666334,
-    "06e2424b91772813": 1795820472.665119
+    "8578cc7f010c4fbf": 1795820472.666334
   },
   "initialized": true,
   "v": 4,
@@ -3331,6 +3331,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-12T04:31:51+00:00",
       "cluster": "cbd8df6569a"
+    },
+    {
+      "t": "Alex Pereira admits his ‘body is a little tired’ in worrying admission hours before UFC 335",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-12T11:00:00+00:00",
+      "cluster": "cfb19637c6f"
     }
   ],
   "digest_items": [],
