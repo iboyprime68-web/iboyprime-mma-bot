@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8de2925368f1a5c0": 1797105763.8950143,
     "5a78cccdfe40ccbf": 1797105697.127762,
     "aa174c55adaf999a": 1797105697.1160867,
     "e71064d887c599c3": 1797105670.7888982,
@@ -2498,8 +2499,7 @@
     "cf92a105d7d9930c": 1795875531.767548,
     "345158d3aace1ab7": 1795875406.127544,
     "08d41fdfc5c43240": 1795875406.1273625,
-    "da18635dc23a9d4c": 1795875281.623754,
-    "c3c8175018725693": 1795875281.6233077
+    "da18635dc23a9d4c": 1795875281.623754
   },
   "initialized": true,
   "v": 4,
@@ -3511,6 +3511,12 @@
       "source": "TWSN",
       "ts": "2026-12-12T19:36:59+00:00",
       "cluster": "c8d32fd1551"
+    },
+    {
+      "t": "Arman Tsarukyan thought his UFC career was over after late withdrawal against Islam Makhachev",
+      "source": "CBS Sports",
+      "ts": "2026-12-12T19:38:04+00:00",
+      "cluster": "c15a98c9041"
     }
   ],
   "digest_items": [],
