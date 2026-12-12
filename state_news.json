@@ -1,5 +1,7 @@
 {
   "seen": {
+    "9ed60d30cb7ad27a": 1797103703.7580936,
+    "b1c3cc7b5362e96f": 1797103703.7409546,
     "c5a47824e880b0cc": 1797103679.909834,
     "83e5bab4c60d71f4": 1797103679.90154,
     "afc7319aebc64e33": 1797103654.9577377,
@@ -2497,9 +2499,7 @@
     "97a960f897d474d8": 1795840766.6781917,
     "f8f4ea1c80a5e7dc": 1795840702.4220364,
     "a502740d84154542": 1795840636.425376,
-    "c79f36c7df3a72e1": 1795822087.5237896,
-    "4b215a1c62678064": 1795822087.5224237,
-    "12137762ac62c210": 1795821963.5317748
+    "c79f36c7df3a72e1": 1795822087.5237896
   },
   "initialized": true,
   "v": 4,
@@ -3373,6 +3373,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-12T17:00:00+00:00",
       "cluster": "c6cbadcd97b"
+    },
+    {
+      "t": "Disinterested Dana White spends entire Fury vs. Joshua fight playing on his phone, leaves early (and who can blame him)",
+      "source": "MMA Mania",
+      "ts": "2026-12-12T06:28:58+00:00",
+      "cluster": "ccc8d6a681f"
     }
   ],
   "digest_items": [],
