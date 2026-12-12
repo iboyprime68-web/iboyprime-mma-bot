@@ -1,5 +1,8 @@
 {
   "seen": {
+    "ff3bd34d9adcd55d": 1797104117.5321047,
+    "b83dfd7ee54e42a1": 1797104117.5283687,
+    "58ec89390587df92": 1797104117.525921,
     "d26d2953ff38a589": 1797104043.609067,
     "094eccd98cf60722": 1797104017.2740147,
     "d158ee8df23cc796": 1797103971.2036784,
@@ -2496,10 +2499,7 @@
     "590ccef410e83a66": 1795874424.0927277,
     "094bc3aaf5c59907": 1795874357.9197035,
     "2d12c02efc7d3349": 1795874292.1114893,
-    "226dcf68c8724f18": 1795842677.4206839,
-    "69e69acdbdd4a32a": 1795842203.1669145,
-    "e097ffda0455a08c": 1795842026.8839183,
-    "fb9f5beb90079640": 1795841255.0786102
+    "226dcf68c8724f18": 1795842677.4206839
   },
   "initialized": true,
   "v": 4,
@@ -2587,12 +2587,6 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-11T00:22:57+00:00",
       "cluster": "c849614ed63"
-    },
-    {
-      "t": "Jake Paul vs. Cedric Doumbe PPV price set at &#36;49.99 for US viewers",
-      "source": "Sherdog",
-      "ts": "2026-12-10T19:34:39+00:00",
-      "cluster": "cda3adc0841"
     },
     {
       "t": "Video replay: UFC 335 Q&A panel with Oliveira, Lopes, Pereira, Pavlovich",
@@ -3403,6 +3397,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-12T18:34:31+00:00",
       "cluster": "c5efa1a2317"
+    },
+    {
+      "t": "Charles Oliveira Honors Allan Nascimento at UFC 335 Weigh-Ins",
+      "source": "MMA Sucka",
+      "ts": "2026-12-12T18:42:34+00:00",
+      "cluster": "c5fd271a974"
     }
   ],
   "digest_items": [],
