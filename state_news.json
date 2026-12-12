@@ -1,5 +1,6 @@
 {
   "seen": {
+    "845375711ac3eeb2": 1797046323.6279747,
     "afa19fce7808bc34": 1797046298.4540708,
     "9b366fe9cf0dd8f9": 1797046252.4034362,
     "7cb2dae489b0744d": 1797046185.75665,
@@ -2498,8 +2499,7 @@
     "1f36b736bf8587f3": 1795788436.697816,
     "b775b5c7e313b81e": 1795788436.6964283,
     "aa6d3fdedf4f74e1": 1795788436.6951673,
-    "b9fe545da54b028e": 1795788436.6937218,
-    "a51950e4818578a7": 1795788436.6924174
+    "b9fe545da54b028e": 1795788436.6937218
   },
   "initialized": true,
   "v": 4,
@@ -3577,6 +3577,12 @@
       "source": "Sherdog",
       "ts": "2026-12-11T18:26:39+00:00",
       "cluster": "ce1b494da49"
+    },
+    {
+      "t": "UFC 335 Fighter Forfeits Massive Portion of Fight Purse for Missing Weight",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-11T19:00:26+00:00",
+      "cluster": "c9616d78fbe"
     }
   ],
   "digest_items": [],
