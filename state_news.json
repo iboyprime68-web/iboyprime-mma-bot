@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6eefa5599bdaa3f2": 1797150917.5287077,
     "d24d310591dd1469": 1797150872.9570606,
     "164da10bb72f15b8": 1797150872.9518344,
     "2ec291dce23da7f7": 1797150808.0839238,
@@ -2498,8 +2499,7 @@
     "dcd65d6c297466d3": 1795902421.8379943,
     "9195b76fd3107ed7": 1795902376.4578214,
     "3eff18097fb31d23": 1795902310.0272446,
-    "139c0976fdbe5ed9": 1795902310.0186977,
-    "e061359fdffbf694": 1795902310.0167527
+    "139c0976fdbe5ed9": 1795902310.0186977
   },
   "initialized": true,
   "v": 4,
@@ -3523,6 +3523,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-13T00:58:30+00:00",
       "cluster": "cbfaa0e3f38"
+    },
+    {
+      "t": "UFC 335 video: Damian Pinas scores another devastating knockout against Chris Ewert",
+      "source": "MMA Fighting",
+      "ts": "2026-12-13T02:55:36+00:00",
+      "cluster": "ca57adf32c2"
     }
   ],
   "digest_items": [],
