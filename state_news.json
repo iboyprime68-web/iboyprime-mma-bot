@@ -1,5 +1,6 @@
 {
   "seen": {
+    "55dbd48b6812efe5": 1797151542.1997323,
     "b389e6754a43050f": 1797151476.7566671,
     "3d6d6e75cc226f9e": 1797151411.989762,
     "89c5b76a2e88faea": 1797151347.4226332,
@@ -2498,8 +2499,7 @@
     "6f58ba9609bd1602": 1795902776.4123821,
     "3c201c8e79ca8ed7": 1795902776.4112563,
     "38fb9a16fb6ef70f": 1795902710.2158544,
-    "aac8d59c3d2b120d": 1795902644.5410929,
-    "ded8f00463533d38": 1795902644.5347576
+    "aac8d59c3d2b120d": 1795902644.5410929
   },
   "initialized": true,
   "v": 4,
@@ -3589,6 +3589,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-13T04:30:30+00:00",
       "cluster": "c6b47a53d36"
+    },
+    {
+      "t": "UFC 335: Alex Pereira knocks out Sergei Pavlovich cold in frightening first heavyweight win",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-13T04:32:07+00:00",
+      "cluster": "cb41aaaf14f"
     }
   ],
   "digest_items": [],
