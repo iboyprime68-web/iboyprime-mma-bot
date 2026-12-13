@@ -1,5 +1,6 @@
 {
   "seen": {
+    "00226c205978c107": 1797151137.6125183,
     "617e1b2fe98303e9": 1797151072.7718942,
     "c1f457c59076b9f0": 1797151007.3765004,
     "d2258b3a4f81cd55": 1797150942.0501654,
@@ -2498,8 +2499,7 @@
     "8078a41d89bd3620": 1795902578.4369392,
     "032aa950761ca4ea": 1795902512.419998,
     "4d72a8dc97c7d2af": 1795902512.4125657,
-    "b614de468a37dccb": 1795902446.5282779,
-    "45927cd6476000c6": 1795902421.846478
+    "b614de468a37dccb": 1795902446.5282779
   },
   "initialized": true,
   "v": 4,
@@ -3547,6 +3547,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-13T02:37:19+00:00",
       "cluster": "caf95dc65a0"
+    },
+    {
+      "t": "UFC 335: Rising star Damian Pinas continues ascent with bizarre delayed KO of Chris Ewert",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-13T02:53:23+00:00",
+      "cluster": "c1a5b6feab8"
     }
   ],
   "digest_items": [],
