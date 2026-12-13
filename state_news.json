@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ffb8a9836702b1fd": 1797150508.8130097,
     "12010d5d93ae72d8": 1797150472.9987967,
     "68c32625de6c0c7f": 1797150448.7814865,
     "c677c9fa8da3058b": 1797150409.1216018,
@@ -2498,8 +2499,7 @@
     "02cf806b0a2ff50c": 1795902088.7839398,
     "0084ebff84b65eb1": 1795902051.163382,
     "37e059c121e08e81": 1795902026.6834788,
-    "3afecf79a823ac91": 1795902000.9065251,
-    "cfbe6f1785e23d72": 1795902000.899004
+    "3afecf79a823ac91": 1795902000.9065251
   },
   "initialized": true,
   "v": 4,
@@ -3451,6 +3451,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-13T04:02:14+00:00",
       "cluster": "ca7434064ca"
+    },
+    {
+      "t": "Diego Lopes scores devastating knockout of Charles Oliveira in UFC 335 main event",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-12T23:57:08+00:00",
+      "cluster": "c1ff537989e"
     }
   ],
   "digest_items": [],
