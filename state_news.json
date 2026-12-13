@@ -1,5 +1,6 @@
 {
   "seen": {
+    "70e4e4e35005d47d": 1797150645.1028476,
     "f14483faae309e2e": 1797150621.1903162,
     "689a3799e63da011": 1797150596.6806524,
     "bfeacbc80d00f46f": 1797150596.6753206,
@@ -2498,8 +2499,7 @@
     "f3e71296f3d7dea4": 1795902235.9715111,
     "1fe7d9ed6dece108": 1795902211.0691955,
     "9daba81387943782": 1795902186.6413803,
-    "65ea490ae5708c27": 1795902162.4326098,
-    "56cd6b2ce531eb04": 1795902138.0884254
+    "65ea490ae5708c27": 1795902162.4326098
   },
   "initialized": true,
   "v": 4,
@@ -3481,6 +3481,12 @@
       "source": "Sherdog",
       "ts": "2026-12-12T22:12:08+00:00",
       "cluster": "cafa62de78d"
+    },
+    {
+      "t": "UFC 335 post-fight show: Reaction to Alex Pereira, Diego Lopes’ eye-opening knockouts",
+      "source": "MMA Fighting",
+      "ts": "2026-12-13T07:21:34+00:00",
+      "cluster": "c590e3e1b18"
     }
   ],
   "digest_items": [],
