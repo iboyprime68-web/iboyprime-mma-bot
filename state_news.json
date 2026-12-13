@@ -3568,7 +3568,6 @@
     0
   ],
   "yt_eval": [
-    "https://www.mmamania.com/?p=488647",
     "328a010e-1787-3518-be12-0aa12f1caf94",
     "CBMilAFBVV95cUxNNEVtR3BhbHg3Z09rcGNKcVVNOThINEJOeTdPVmV6ZUhGcW9HTVN6cm9HQ0xwVkF2a1lFclNUYUFxSmI2MXJSZUVwVU9EVzZfYk1uZk9jeU80Tld3Sks3Z2YtUV9Ia3VpVXo1QTFPVjltNUlEd0NUdDNWaV9waWpuV2ptN2N0VTUtbzVwRTB3NW1ock9t",
     "ff6bdb83-2eb6-3584-b727-76b758fb8c25",
@@ -5067,31 +5066,17 @@
     "https://www.sherdog.com/news/news/UFC-335-bonuses-Alex-Pereira-3-more-earn-36100000-203973",
     "391258f3-1e3a-35ba-9904-e11f019de99e",
     "7b06648a-b64f-3d77-b71d-a629ff4a67cc",
-    "666ae2a7-8dca-401c-8ad5-25bb524db70d"
+    "666ae2a7-8dca-401c-8ad5-25bb524db70d",
+    "68b959f5-ccf6-3201-85e0-d71e62cac4a4"
   ],
   "daily": {
     "d": "2026-12-13",
-    "ai": 28,
+    "ai": 30,
     "staged": 1,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-20T14:31:00.647641+00:00",
-      "t": "Eddie Hearn rips Dana White over Shakur Stevenson situation: ‘Awful. Disaster. Monstrosity. Embarrassment.’",
-      "names": [
-        "hearn",
-        "white",
-        "stevenson",
-        "awful",
-        "disaster",
-        "monstrosity",
-        "embarrassment",
-        "dana"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-20T17:59:34.009289+00:00",
       "t": "Dominick Reyes Says Jon Jones Avoided Fight with Retirement",
@@ -6436,6 +6421,15 @@
         "oliveira"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-12-13T08:40:04.265964+00:00",
+      "t": "Sean Strickland vs. Nassourdine Imavov title rematch headlines UFC 337",
+      "names": [
+        "strickland",
+        "imavov"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6585,14 +6579,16 @@
     "1726719236710748": 1796044684.1025503,
     "330f771f4a79585a": 1796416026.8160672,
     "227f480674f26240": 1796470840.2230747,
-    "57535d088ffba613": 1796933162.3494742
+    "57535d088ffba613": 1796933162.3494742,
+    "b93f031ed6a9397a": 1797151211.737911
   },
   "pinged_titles": [
     [
-      "James Krause Accused Of UFC Fight-Fixing In Federal Indictment",
-      1796933162.3494742,
+      "Sean Strickland vs. Nassourdine Imavov title rematch headlines UFC 337",
+      1797151211.737911,
       [
-        "indictment"
+        "imavov",
+        "strickland"
       ]
     ]
   ]
