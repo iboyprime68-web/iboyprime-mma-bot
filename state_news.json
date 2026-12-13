@@ -1,5 +1,6 @@
 {
   "seen": {
+    "f14483faae309e2e": 1797150621.1903162,
     "689a3799e63da011": 1797150596.6806524,
     "bfeacbc80d00f46f": 1797150596.6753206,
     "4498e6353ae80819": 1797150557.2262115,
@@ -2498,8 +2499,7 @@
     "1fe7d9ed6dece108": 1795902211.0691955,
     "9daba81387943782": 1795902186.6413803,
     "65ea490ae5708c27": 1795902162.4326098,
-    "56cd6b2ce531eb04": 1795902138.0884254,
-    "ee35f5e03b4a95eb": 1795902114.1003366
+    "56cd6b2ce531eb04": 1795902138.0884254
   },
   "initialized": true,
   "v": 4,
@@ -3475,6 +3475,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-13T00:14:35+00:00",
       "cluster": "c8d7d61f008"
+    },
+    {
+      "t": "David Samuel stops Shido Boris Esperanca in PFL Africa 4: 2026 Finals headliner",
+      "source": "Sherdog",
+      "ts": "2026-12-12T22:12:08+00:00",
+      "cluster": "cafa62de78d"
     }
   ],
   "digest_items": [],
