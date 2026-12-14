@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c7d26491d4e6a0bd": 1797261935.9850364,
     "02bfe909cf9d4df8": 1797261909.5698395,
     "25d72d24c708aeec": 1797261884.0988898,
     "6cf40ca7583b2e03": 1797261884.0838103,
@@ -2498,8 +2499,7 @@
     "5d5e3cf4f59a7017": 1795983323.3619542,
     "9fd05676dd6a2a45": 1795983276.049117,
     "049a064805e10088": 1795983250.3950884,
-    "98738413e93ecaaf": 1795983206.1075985,
-    "e309714b7bf06c61": 1795983206.0981314
+    "98738413e93ecaaf": 1795983206.1075985
   },
   "initialized": true,
   "v": 4,
@@ -3607,6 +3607,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-14T04:48:30+00:00",
       "cluster": "cfbb5995ea4"
+    },
+    {
+      "t": "Daniel Cormier details scary scenes after Alex Pereira’s knockout win at UFC 335",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-14T12:00:00+00:00",
+      "cluster": "c29b6bd5a2b"
     }
   ],
   "digest_items": [],
