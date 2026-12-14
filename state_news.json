@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3ed7486e5fc4420b": 1797209490.4421089,
     "c7e6e19bc6ed5f2b": 1797209465.523658,
     "33987dc3969de36f": 1797209441.196758,
     "b84065253fa5d67c": 1797209416.5053322,
@@ -2498,8 +2499,7 @@
     "e6489c8ee6ff8bc2": 1795923487.3854506,
     "288ba9407538da75": 1795923487.3835394,
     "2ddf489747b9e395": 1795923358.4796135,
-    "f6dfb96d7813746e": 1795923358.4652278,
-    "715900d73d690b50": 1795923311.7802203
+    "f6dfb96d7813746e": 1795923358.4652278
   },
   "initialized": true,
   "v": 4,
@@ -3445,6 +3445,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-13T14:02:01+00:00",
       "cluster": "ce98fab3e76"
+    },
+    {
+      "t": "Charles Oliveira releases first statement since BMF loss to Diego Lopes at UFC 335",
+      "source": "MMA Fighting",
+      "ts": "2026-12-13T18:48:32+00:00",
+      "cluster": "c59fe344c9e"
     }
   ],
   "digest_items": [],
