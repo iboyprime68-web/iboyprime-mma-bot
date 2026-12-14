@@ -1,14 +1,13 @@
 {
   "v": 2,
-  "cursor": 41,
+  "cursor": 42,
   "staged_at": [
-    "2026-12-10T00:12:22.221534+00:00",
     "2026-12-11T02:44:05.214360+00:00",
     "2026-12-12T02:36:14.331475+00:00",
-    "2026-12-13T01:18:58.516957+00:00"
+    "2026-12-13T01:18:58.516957+00:00",
+    "2026-12-14T01:06:18.876708+00:00"
   ],
   "asked": [
-    "Which farewell fight deserves the biggest send off in UFC history?",
     "What is the most out-of-nowhere fight the UFC could actually book right now?",
     "What is the most absurd non-fight job a UFC figure has been offered?",
     "Which prime version beats everyone on the roster today?",
@@ -47,33 +46,34 @@
     "Former champ says Alex Pereira does not belong at heavyweight. Is he right?",
     "What is the most shocking scandal in UFC history?",
     "Who is the greatest heavyweight in MMA history?",
-    "Who is the most overrated fighter in the UFC right now?"
+    "Who is the most overrated fighter in the UFC right now?",
+    "Who is the funniest fighter on the mic?"
   ],
   "last_entry": {
-    "q": "Who is the most overrated fighter in the UFC right now?",
+    "q": "Who is the funniest fighter on the mic?",
     "type": "poll",
     "options": [
       {
+        "label": "Merab Dvalishvili",
+        "emoji": "😂",
+        "art": ""
+      },
+      {
+        "label": "Dricus du Plessis",
+        "emoji": "🦁",
+        "art": ""
+      },
+      {
         "label": "Paddy Pimblett",
-        "emoji": "🍟",
+        "emoji": "🎤",
         "art": ""
       },
       {
-        "label": "Sean O'Malley",
-        "emoji": "🎨",
-        "art": ""
-      },
-      {
-        "label": "Bo Nickal",
-        "emoji": "🤼",
-        "art": ""
-      },
-      {
-        "label": "Other (comment below)",
-        "emoji": "🤔",
+        "label": "Max Holloway",
+        "emoji": "🤙",
         "art": ""
       }
     ],
-    "gag": "A peacock strutting on a weigh-in scale, feathers fully spread, nobody watching"
+    "gag": "a potato wearing a luxury fight robe making a dramatic walkout through smoke and spotlights"
   }
 }
