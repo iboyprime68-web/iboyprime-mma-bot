@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d142eda9050a365a": 1797212018.331798,
     "5697a482f3ebc744": 1797211952.8573244,
     "64fd2765ad108350": 1797211927.6409988,
     "f7f2abd1891f2a43": 1797211927.6121829,
@@ -2498,8 +2499,7 @@
     "b5d02d7e6dcfc86c": 1795983080.81246,
     "e3580745d4b61c23": 1795983055.3013716,
     "76e5c5bcd6c3eb2f": 1795983030.2374742,
-    "9cc1915f39cf7e3f": 1795983030.2225325,
-    "fcff9dd28dcb46d7": 1795983003.4925358
+    "9cc1915f39cf7e3f": 1795983030.2225325
   },
   "initialized": true,
   "v": 4,
@@ -3727,6 +3727,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-14T00:42:08+00:00",
       "cluster": "c3a84292ea3"
+    },
+    {
+      "t": "Charles Oliveira and Sergei Pavlovich Hospitalized After UFC 335 KOs",
+      "source": "MMA Sucka",
+      "ts": "2026-12-14T00:42:08+00:00",
+      "cluster": "cbf8484de8c"
     }
   ],
   "digest_items": [],
