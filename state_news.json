@@ -1,5 +1,6 @@
 {
   "seen": {
+    "02bfe909cf9d4df8": 1797261909.5698395,
     "25d72d24c708aeec": 1797261884.0988898,
     "6cf40ca7583b2e03": 1797261884.0838103,
     "5bcb9eb1e28afd27": 1797261857.3575397,
@@ -2498,8 +2499,7 @@
     "9fd05676dd6a2a45": 1795983276.049117,
     "049a064805e10088": 1795983250.3950884,
     "98738413e93ecaaf": 1795983206.1075985,
-    "e309714b7bf06c61": 1795983206.0981314,
-    "c12836330efa07cb": 1795983181.2235305
+    "e309714b7bf06c61": 1795983206.0981314
   },
   "initialized": true,
   "v": 4,
@@ -3601,6 +3601,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-14T00:48:40+00:00",
       "cluster": "c938c983d9e"
+    },
+    {
+      "t": "Morning Report &#124; Daniel Cormier calls Diego Lopes ‘the perfect BMF champion’ after UFC 335 win",
+      "source": "MMA Fighting",
+      "ts": "2026-12-14T04:48:30+00:00",
+      "cluster": "cfbb5995ea4"
     }
   ],
   "digest_items": [],
