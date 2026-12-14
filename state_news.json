@@ -1,5 +1,6 @@
 {
   "seen": {
+    "09a9e681568b8645": 1797210518.1291263,
     "65cf1bb5350ca546": 1797210452.6633692,
     "22ca1fbbb26a0ec9": 1797210386.2986767,
     "fe44d8fedc8dc6ae": 1797210386.2666082,
@@ -2498,8 +2499,7 @@
     "abbead2cee0e23de": 1795953022.5701632,
     "e4720b3bfbfac78a": 1795953022.5683177,
     "68f47c594cb678d5": 1795953022.5664327,
-    "c9202daef82100f3": 1795953022.5627391,
-    "282dc55214f864e8": 1795953022.562401
+    "c9202daef82100f3": 1795953022.5627391
   },
   "initialized": true,
   "v": 4,
@@ -3577,6 +3577,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-13T18:15:43+00:00",
       "cluster": "cac8bd3d34d"
+    },
+    {
+      "t": "At UFC 335, Diego Lopes finally became everything the UFC hoped he would be",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-13T18:27:41+00:00",
+      "cluster": "cbe2abd43aa"
     }
   ],
   "digest_items": [],
