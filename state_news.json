@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ffa59d7fd638b4ce": 1797264089.7581606,
     "dca6c866c78c1753": 1797264063.5000424,
     "231e1e5888578bad": 1797264063.4882772,
     "90fac7627f129b1b": 1797264063.487772,
@@ -2498,8 +2499,7 @@
     "a277b4cabb02f192": 1795986026.1395802,
     "fd29299fdddb78e7": 1795986026.139388,
     "c50feb44c30bf65f": 1795986026.1391516,
-    "5b43871e81751e80": 1795986026.138097,
-    "6af70a526457b731": 1795986026.13751
+    "5b43871e81751e80": 1795986026.138097
   },
   "initialized": true,
   "v": 4,
@@ -3823,6 +3823,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-14T15:28:48+00:00",
       "cluster": "c4bb77b1a15"
+    },
+    {
+      "t": "Chris Padilla gives update after nasty low blow ended his UFC 335 bout with Chase Hooper",
+      "source": "MMA Fighting",
+      "ts": "2026-12-14T13:27:03+00:00",
+      "cluster": "c766fd985df"
     }
   ],
   "digest_items": [],
