@@ -1,5 +1,6 @@
 {
   "seen": {
+    "a00d3cc6e2776b69": 1797261831.1149273,
     "0b5b519a2626a1f7": 1797261805.397567,
     "36f5ea01722eb603": 1797212083.833603,
     "d142eda9050a365a": 1797212018.331798,
@@ -2498,8 +2499,7 @@
     "666b8448e2f1263d": 1795983156.1075664,
     "a99187c8c471ebaf": 1795983129.9190195,
     "dad5c1f2431c3027": 1795983105.438819,
-    "b5d02d7e6dcfc86c": 1795983080.81246,
-    "e3580745d4b61c23": 1795983055.3013716
+    "b5d02d7e6dcfc86c": 1795983080.81246
   },
   "initialized": true,
   "v": 4,
@@ -3583,6 +3583,12 @@
       "source": "Sherdog",
       "ts": "2026-12-13T21:36:49+00:00",
       "cluster": "c3a563df6f8"
+    },
+    {
+      "t": "UFC 335 Report: Did Alex Pereira just punch his ticket to another heavyweight title shot?",
+      "source": "MMA Fighting",
+      "ts": "2026-12-14T01:29:28+00:00",
+      "cluster": "c0583edc73e"
     }
   ],
   "digest_items": [],
