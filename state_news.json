@@ -3328,7 +3328,6 @@
     0
   ],
   "yt_eval": [
-    "https://www.mmafighting.com/?p=523330",
     "7429b4c9-be97-33cf-8a20-701da0fb53c4",
     "https://www.mmafighting.com/?p=523641",
     "1f2d665b-481d-3e05-81bd-f2f451462918",
@@ -4827,25 +4826,17 @@
     "CBMilAFBVV95cUxNNG5HRXg0Nk45dlFfSDNNcVk2SVZzRUNqY1BHcnpDc09MNnRZNFhlWjJSVWYyeU1hSFJBRVYwcUQ4MEdZMzBpandyWHRRU0ZNbUM3aEtycmdoYlJyVFlvRmwwazVlSEptNl9nZ3N3RGRkQ0U1SzBkdEs2U3dyNFhwanFzM2N2clJtc1RCRGZpalZYRm9T",
     "CBMigAFBVV95cUxNMmpxQVBmUGhKWGFaZmN6cnpPN3EyT3pTbXlYclM2UUVUWkgyUVU0Zi1QUXRxNnN2aDBkS0ZQWm9MRVI5MFhfbE9HTGgwUk5FeWppeXpBRFlZTWtfZDY5MDktZ0hFbE4telB6Ynh6ajROZmRQY0c4ZTM5UWY0ZWF0dg",
     "https://bloodyelbow.com/?p=346117",
-    "https://bloodyelbow.com/?p=346096"
+    "https://bloodyelbow.com/?p=346096",
+    "https://bloodyelbow.com/?p=346121"
   ],
   "daily": {
     "d": "2026-12-14",
-    "ai": 2,
-    "staged": 0,
+    "ai": 4,
+    "staged": 1,
     "prio": 0,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-21T13:58:14.510407+00:00",
-      "t": "Volkanovski Calls Out Gaethje For Superfight",
-      "names": [
-        "volkanovski",
-        "gaethje"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-21T19:05:16.627613+00:00",
       "t": "Alexander Volkanovski to defend UFC title against undefeated Movsar Evloev in Abu Dhabi",
@@ -6189,6 +6180,15 @@
         "pavlovich"
       ],
       "img": "wash"
+    },
+    {
+      "ts": "2026-12-14T00:41:18.198196+00:00",
+      "t": "Dana White confirms UFC 335 beat Conor McGregor’s most famous win to break decade-long record",
+      "names": [
+        "white",
+        "conor"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
