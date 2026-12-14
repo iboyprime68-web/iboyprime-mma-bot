@@ -1,5 +1,6 @@
 {
   "seen": {
+    "343908ea203f4297": 1797262879.414401,
     "f3ff578210c3efa0": 1797262811.056515,
     "f1cd2ae15f0c2575": 1797262749.289431,
     "3ad4c0c64176bf3a": 1797262722.4966238,
@@ -2498,8 +2499,7 @@
     "25af8854a34b1e0c": 1795984287.9302866,
     "b1fd60c33d903e0d": 1795984287.9197717,
     "b68433fecc698a14": 1795984260.9581084,
-    "582a434802ffdf25": 1795984260.9539356,
-    "c9ad8ce29324b908": 1795984260.9443223
+    "582a434802ffdf25": 1795984260.9539356
   },
   "initialized": true,
   "v": 4,
@@ -3703,6 +3703,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-14T05:57:14+00:00",
       "cluster": "ca62c80a782"
+    },
+    {
+      "t": "Alex Pereira Makes UFC History as Fifth Fighter to Score KO/TKO Wins Across Three Weight Classes",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-14T06:05:44+00:00",
+      "cluster": "ce2f5da381c"
     }
   ],
   "digest_items": [],
