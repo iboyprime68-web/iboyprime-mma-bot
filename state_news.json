@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e3cee1a73dce5431": 1797262394.5534468,
     "863ec18b58773ae6": 1797262326.9641955,
     "bb7cf2124dc60505": 1797262258.3164673,
     "a3194fcc88ac3e4f": 1797262189.6403801,
@@ -2498,8 +2499,7 @@
     "eb8db18d8b4b4974": 1795984007.080904,
     "40f978c0f8d83727": 1795983940.0561235,
     "94f520be2b827d2e": 1795983872.3380487,
-    "b278de85ab89d88a": 1795983872.3284993,
-    "e371d56ca7a44b82": 1795983792.8204145
+    "b278de85ab89d88a": 1795983872.3284993
   },
   "initialized": true,
   "v": 4,
@@ -3655,6 +3655,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-14T02:34:30+00:00",
       "cluster": "c40f8c411d1"
+    },
+    {
+      "t": "Cain Velasquez Set to Face Ciryl Gane in Heavyweight Wrestling Match",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-14T02:35:37+00:00",
+      "cluster": "cf1db1d85dc"
     }
   ],
   "digest_items": [],
