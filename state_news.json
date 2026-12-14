@@ -1,5 +1,7 @@
 {
   "seen": {
+    "9edf1ec12dd3cdf3": 1797261990.9715972,
+    "8ed380feda13c669": 1797261990.9626713,
     "2a38ca4938d75c6c": 1797261963.5950973,
     "3983d04db8a35141": 1797261963.5784807,
     "c7d26491d4e6a0bd": 1797261935.9850364,
@@ -2497,9 +2499,7 @@
     "ee1b325dab8162cd": 1795983585.8070395,
     "f092b3af56614c9a": 1795983519.196063,
     "eed612f7e4dac328": 1795983451.421472,
-    "4efa62eef7beccaf": 1795983383.6585636,
-    "5d5e3cf4f59a7017": 1795983323.3619542,
-    "9fd05676dd6a2a45": 1795983276.049117
+    "4efa62eef7beccaf": 1795983383.6585636
   },
   "initialized": true,
   "v": 4,
@@ -3619,6 +3619,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-14T01:15:19+00:00",
       "cluster": "c5c2fbd0132"
+    },
+    {
+      "t": "Ciryl Gane draws ex-UFC champion Cain Velasquez in RAF debut",
+      "source": "MMA Fighting",
+      "ts": "2026-12-14T13:32:59+00:00",
+      "cluster": "c693b8bd12b"
     }
   ],
   "digest_items": [],
