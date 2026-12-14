@@ -1,5 +1,6 @@
 {
   "seen": {
+    "bb7cf2124dc60505": 1797262258.3164673,
     "a3194fcc88ac3e4f": 1797262189.6403801,
     "7479c0b086340cc1": 1797262121.0542166,
     "7930e418a5dae83f": 1797262072.5697877,
@@ -2498,8 +2499,7 @@
     "94f520be2b827d2e": 1795983872.3380487,
     "b278de85ab89d88a": 1795983872.3284993,
     "e371d56ca7a44b82": 1795983792.8204145,
-    "4b61a50ba6de5e5d": 1795983725.5482562,
-    "aa75c367e7084b87": 1795983658.50429
+    "4b61a50ba6de5e5d": 1795983725.5482562
   },
   "initialized": true,
   "v": 4,
@@ -2569,12 +2569,6 @@
       "source": "Combat Press",
       "ts": "2026-12-12T19:01:36+00:00",
       "cluster": "cd8719d320d"
-    },
-    {
-      "t": "UFC 335 MMA KO Predictions: Oliveira vs. Lopes, Pereira vs. Pavlovich Main Card Picks",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-12T15:30:01+00:00",
-      "cluster": "c8846693b95"
     },
     {
       "t": "UFC 337 locked in? Middleweight champion Sean Strickland announces he’s back in camp: ‘Time to cut 40 pounds’",
@@ -3649,6 +3643,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-14T02:20:17+00:00",
       "cluster": "ce5659541a1"
+    },
+    {
+      "t": "Alexander Volkov Says He Would Fight Alex Pereira Next",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-14T02:23:54+00:00",
+      "cluster": "c2bfd08e8f5"
     }
   ],
   "digest_items": [],
