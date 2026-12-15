@@ -1,5 +1,6 @@
 {
   "seen": {
+    "a0b24f8bd45ce394": 1797337835.7747152,
     "94c540efd41ba0d0": 1797337811.0025525,
     "b6052bf41f270ddd": 1797265004.9137936,
     "c5685d06b6649340": 1797264894.6801667,
@@ -2498,8 +2499,7 @@
     "cb3d0be03f68d58c": 1796006204.01342,
     "9f8f79b31a88b38f": 1796006134.902057,
     "b846e88157ced249": 1796006106.845554,
-    "87319d87208e8666": 1796006080.568455,
-    "1abf38b4947968a7": 1796006053.5062554
+    "87319d87208e8666": 1796006080.568455
   },
   "initialized": true,
   "v": 4,
@@ -3175,6 +3175,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-14T13:16:18+00:00",
       "cluster": "c015edb995d"
+    },
+    {
+      "t": "Mike Perry on his showdown against Jorge Masvidal at UFC 337: ‘We’re looking to spill some blood’",
+      "source": "MMA Fighting",
+      "ts": "2026-12-14T13:26:44+00:00",
+      "cluster": "cdc51fa6ef7"
     }
   ],
   "digest_items": [],
