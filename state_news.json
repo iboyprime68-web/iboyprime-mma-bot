@@ -1,5 +1,6 @@
 {
   "seen": {
+    "fe464d2dbb88cab2": 1797339673.99723,
     "d2898768a5984ac6": 1797339648.544088,
     "1edc9fc08cf5f3e1": 1797339623.9676104,
     "4b190dd68dd05e2f": 1797339557.5941832,
@@ -2498,8 +2499,7 @@
     "173ee3902a626d8d": 1796044220.1142726,
     "e63c2f9efc9f2243": 1796009182.4305782,
     "fe6f65c6ffe26691": 1796009113.8764825,
-    "e5c8d47f4a113e33": 1796009113.857907,
-    "f1dc1fbce5355c59": 1796009113.8550613
+    "e5c8d47f4a113e33": 1796009113.857907
   },
   "initialized": true,
   "v": 4,
@@ -2527,12 +2527,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-13T16:00:00+00:00",
       "cluster": "c0679345f4b"
-    },
-    {
-      "t": "UFC 335 Promotional Guidelines Compliance pay: 2026 total shy of $9.5 million",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-13T13:01:09+00:00",
-      "cluster": "c2e8d90e940"
     },
     {
       "t": "Diego Lopes’ follow-up punches after he KO’d Charles Oliveira at UFC 335 angered an ex-fighter",
@@ -3421,6 +3415,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-15T05:25:05+00:00",
       "cluster": "c1c53241f27"
+    },
+    {
+      "t": "Doctor breaks down Charles Oliveira, Sergei Pavlovich’s UFC 335 KO reactions",
+      "source": "Sherdog",
+      "ts": "2026-12-14T19:59:24+00:00",
+      "cluster": "cc51643991d"
     }
   ],
   "digest_items": [],
