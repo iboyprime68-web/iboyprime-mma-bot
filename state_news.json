@@ -1,5 +1,6 @@
 {
   "seen": {
+    "54c5cc80c1a04b56": 1797338141.2036111,
     "1d2b8c15ffe79f76": 1797338111.6443717,
     "52087aa54f604594": 1797338085.7931361,
     "fb449e9cdda90ec8": 1797338085.7817109,
@@ -2498,8 +2499,7 @@
     "3dc009695c26ac13": 1796006777.128508,
     "63c87ee27ed74df0": 1796006777.1130943,
     "bc0ec78126461fb4": 1796006777.1107974,
-    "c6d5413dde0d9dc1": 1796006777.109191,
-    "ea0716158f2395b6": 1796006709.6530101
+    "c6d5413dde0d9dc1": 1796006777.109191
   },
   "initialized": true,
   "v": 4,
@@ -3247,6 +3247,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-14T17:10:21+00:00",
       "cluster": "c9dea093e10"
+    },
+    {
+      "t": "Ex-UFC fighter and coach James Krause pleads not guilty to federal charges over fight fixing allegations",
+      "source": "MMA Fighting",
+      "ts": "2026-12-14T21:57:57+00:00",
+      "cluster": "c2bd62062df"
     }
   ],
   "digest_items": [],
