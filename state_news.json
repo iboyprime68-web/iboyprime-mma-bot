@@ -3448,7 +3448,6 @@
     0
   ],
   "yt_eval": [
-    "https://bloodyelbow.com/?p=344112",
     "bc2947f0-7a1f-3146-9a72-10619367a479",
     "https://bloodyelbow.com/?p=344119",
     "https://bloodyelbow.com/?p=344131",
@@ -4947,27 +4946,17 @@
     "https://www.mmafighting.com/526443/morning-report-template-dnp",
     "https://www.sherdog.com/news/news/Doctor-breaks-down-Charles-Oliveira-Sergei-Pavlovichs-UFC-335-KO-reactions-203999",
     "67032f33-cd9f-346f-bbb8-806a79d0f0ac",
-    "1bdbf0fb-bfc1-3839-8ce3-1b1466cb88a5"
+    "1bdbf0fb-bfc1-3839-8ce3-1b1466cb88a5",
+    "73fec1b1-8d32-330d-8c11-b5ee770e4e4a"
   ],
   "daily": {
     "d": "2026-12-15",
-    "ai": 50,
+    "ai": 52,
     "staged": 1,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-22T23:21:06.066828+00:00",
-      "t": "RAF 14 video: Arman Tsarukyan lunges at Dillon Danis, sparks brawl with Khamzat Chimaev",
-      "names": [
-        "tsarukyan",
-        "danis",
-        "khamzat",
-        "chimaev"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-23T17:26:19.149152+00:00",
       "t": "Islam Makhachev vs. Carlos Prates no longer the target to headline UFC 336",
@@ -6309,6 +6298,14 @@
         "harrison"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-12-15T13:03:54.998221+00:00",
+      "t": "Ex-UFC fighters plead not guilty to match-fixing",
+      "names": [
+        "krause"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6459,16 +6456,14 @@
     "330f771f4a79585a": 1796416026.8160672,
     "227f480674f26240": 1796470840.2230747,
     "57535d088ffba613": 1796933162.3494742,
-    "b93f031ed6a9397a": 1797151211.737911
+    "b93f031ed6a9397a": 1797151211.737911,
+    "77936d40c28d5ee8": 1797339840.3061032
   },
   "pinged_titles": [
     [
-      "Sean Strickland vs. Nassourdine Imavov title rematch headlines UFC 337",
-      1797151211.737911,
-      [
-        "imavov",
-        "strickland"
-      ]
+      "Ex-UFC fighters plead not guilty to match-fixing",
+      1797339840.3061032,
+      []
     ]
   ]
 }
