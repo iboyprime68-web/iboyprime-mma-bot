@@ -1,5 +1,6 @@
 {
   "seen": {
+    "eba34f54bcad6796": 1797338959.0002415,
     "8e6d336f3d35cf7e": 1797338893.148413,
     "4e074a93abf11812": 1797338827.559639,
     "0425f32ed6c2dfb4": 1797338784.9985478,
@@ -2498,8 +2499,7 @@
     "60eb02c068733b2d": 1796007836.1397448,
     "ef59d0cda636a688": 1796007836.1379073,
     "a6296239701ee5ce": 1796007767.8806274,
-    "91a730aa66c096b9": 1796007640.6472437,
-    "19ddab9da2fc6943": 1796007530.3927088
+    "91a730aa66c096b9": 1796007640.6472437
   },
   "initialized": true,
   "v": 4,
@@ -3355,6 +3355,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-14T23:51:01+00:00",
       "cluster": "cf1237860c1"
+    },
+    {
+      "t": "Chael Sonnen saw troubling signs in Alex Pereira's spectacular UFC 335 knockout win",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-15T00:52:20+00:00",
+      "cluster": "cc1e47200fb"
     }
   ],
   "digest_items": [],
