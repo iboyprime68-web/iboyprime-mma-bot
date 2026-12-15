@@ -1,5 +1,7 @@
 {
   "seen": {
+    "d6394652f838db11": 1797338170.741196,
+    "cf5039ae6386899f": 1797338170.7285295,
     "54c5cc80c1a04b56": 1797338141.2036111,
     "1d2b8c15ffe79f76": 1797338111.6443717,
     "52087aa54f604594": 1797338085.7931361,
@@ -2497,9 +2499,7 @@
     "4ec4e8b3fd86b627": 1796006904.8298433,
     "bfa46a07a3195e01": 1796006837.5815895,
     "3dc009695c26ac13": 1796006777.128508,
-    "63c87ee27ed74df0": 1796006777.1130943,
-    "bc0ec78126461fb4": 1796006777.1107974,
-    "c6d5413dde0d9dc1": 1796006777.109191
+    "63c87ee27ed74df0": 1796006777.1130943
   },
   "initialized": true,
   "v": 4,
@@ -3253,6 +3253,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-14T21:57:57+00:00",
       "cluster": "c2bd62062df"
+    },
+    {
+      "t": "Dustin Poirier joins Jon Jones-backed bare-knuckle promotion in broadcast role for ex-UFC foe’s fight",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-14T23:00:00+00:00",
+      "cluster": "c647dcae3cc"
     }
   ],
   "digest_items": [],
