@@ -1,5 +1,6 @@
 {
   "seen": {
+    "71fe17ed85df527a": 1797338221.1839347,
     "bb2b012ccd99324c": 1797338196.414128,
     "78b8cc75f2ab264b": 1797338196.3998356,
     "d6394652f838db11": 1797338170.741196,
@@ -2498,8 +2499,7 @@
     "f03838586470d48a": 1796007109.4366086,
     "3f1fca4d34d30155": 1796007041.0727775,
     "c6baa8f99194c3a4": 1796006973.6308565,
-    "4ec4e8b3fd86b627": 1796006904.8298433,
-    "bfa46a07a3195e01": 1796006837.5815895
+    "4ec4e8b3fd86b627": 1796006904.8298433
   },
   "initialized": true,
   "v": 4,
@@ -3265,6 +3265,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-14T18:50:17+00:00",
       "cluster": "c42812c32db"
+    },
+    {
+      "t": "Modified MMA rule set featuring knees to the head of a grounded opponent to debut in approved trial",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-14T23:37:56+00:00",
+      "cluster": "c208d936961"
     }
   ],
   "digest_items": [],
