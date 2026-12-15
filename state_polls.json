@@ -2,13 +2,12 @@
   "v": 2,
   "cursor": 42,
   "staged_at": [
-    "2026-12-11T02:44:05.214360+00:00",
     "2026-12-12T02:36:14.331475+00:00",
     "2026-12-13T01:18:58.516957+00:00",
-    "2026-12-14T01:06:18.876708+00:00"
+    "2026-12-14T01:06:18.876708+00:00",
+    "2026-12-15T06:49:11.529107+00:00"
   ],
   "asked": [
-    "What is the most out-of-nowhere fight the UFC could actually book right now?",
     "What is the most absurd non-fight job a UFC figure has been offered?",
     "Which prime version beats everyone on the roster today?",
     "Dana White running the White House press room is the funniest thing this sport has ever been offered, and honestly the briefings would be more honest than most. But the real question is whether a fight promoter belongs anywhere near that podium. Would you actually want Dana White as press secretary? Comment below.",
@@ -47,33 +46,34 @@
     "What is the most shocking scandal in UFC history?",
     "Who is the greatest heavyweight in MMA history?",
     "Who is the most overrated fighter in the UFC right now?",
-    "Who is the funniest fighter on the mic?"
+    "Who is the funniest fighter on the mic?",
+    "What is the most embarrassing moment in UFC history?"
   ],
   "last_entry": {
-    "q": "Who is the funniest fighter on the mic?",
+    "q": "What is the most embarrassing moment in UFC history?",
     "type": "poll",
     "options": [
       {
-        "label": "Merab Dvalishvili",
-        "emoji": "😂",
-        "art": ""
+        "label": "Oliveira KO'd",
+        "emoji": "😵",
+        "art": "A fighter flat on the canvas under bright arena lights, referee waving it off, crowd blurred in shock"
       },
       {
-        "label": "Dricus du Plessis",
-        "emoji": "🦁",
-        "art": ""
+        "label": "Cavalcanti arm",
+        "emoji": "🤕",
+        "art": "A fighter's arm twisted at a sickening angle in a submission, opponent's grip locked tight, dramatic lighting"
       },
       {
-        "label": "Paddy Pimblett",
-        "emoji": "🎤",
-        "art": ""
+        "label": "BMF title letdown",
+        "emoji": "🏅",
+        "art": "A gold belt lying unattended on an empty stool in a dark arena, spotlight on it, no one around"
       },
       {
-        "label": "Max Holloway",
-        "emoji": "🤙",
-        "art": ""
+        "label": "Other (comment below)",
+        "emoji": "🤦",
+        "art": "A referee counting a knocked-out fighter while a fan in the front row eats nachos, unbothered"
       }
     ],
-    "gag": "a potato wearing a luxury fight robe making a dramatic walkout through smoke and spotlights"
+    "gag": "A fighter dramatically tapping out to a sock on the mat while the referee looks confused"
   }
 }
