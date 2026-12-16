@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4a46682c4b4d65da": 1797403309.2447653,
     "13b1cf6a546ac66a": 1797403242.0924423,
     "651e183459d14ddc": 1797403242.079619,
     "00541a2620ac1663": 1797403180.6149237,
@@ -2498,8 +2499,7 @@
     "f56429ea8571a577": 1796099700.5882776,
     "9bbecf1afa474398": 1796099673.3631876,
     "550a1362f3f6459f": 1796099647.5464938,
-    "0a4e4d989bbf734b": 1796099622.2051852,
-    "8ce0922dd3bfa9bc": 1796099622.1847053
+    "0a4e4d989bbf734b": 1796099622.2051852
   },
   "initialized": true,
   "v": 4,
@@ -3211,6 +3211,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-15T22:10:18+00:00",
       "cluster": "cd9dce07376"
+    },
+    {
+      "t": "Diego Lopes crashes Lightweight, snags No. 1 spot in latest UFC rankings update",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-15T23:00:00+00:00",
+      "cluster": "ce941cce434"
     }
   ],
   "digest_items": [],
