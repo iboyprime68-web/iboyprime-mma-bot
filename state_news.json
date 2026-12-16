@@ -1,5 +1,6 @@
 {
   "seen": {
+    "286d6b0a501debfa": 1797404062.9754007,
     "b5fd3cc0dcc6dbd5": 1797403995.179706,
     "835f1432f198442d": 1797403927.25245,
     "32bae847208ff951": 1797403927.245799,
@@ -2498,8 +2499,7 @@
     "3b86037f7af7e19a": 1796100095.9553332,
     "d2eadd7e82057dbf": 1796100045.4200382,
     "140a08f046c47089": 1796100019.6123958,
-    "4e63daea881ac8d6": 1796099990.4298272,
-    "a861b26fbb05ac69": 1796099990.415692
+    "4e63daea881ac8d6": 1796099990.4298272
   },
   "initialized": true,
   "v": 4,
@@ -3283,6 +3283,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-16T04:37:39+00:00",
       "cluster": "c755daadd00"
+    },
+    {
+      "t": "Usman Nurmagomedov teases unspecified news amid UFC & PFL speculation",
+      "source": "Sherdog",
+      "ts": "2026-12-15T19:47:09+00:00",
+      "cluster": "c8b58954bb0"
     }
   ],
   "digest_items": [],
