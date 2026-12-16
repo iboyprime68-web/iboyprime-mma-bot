@@ -1,5 +1,6 @@
 {
   "seen": {
+    "08df43c39a40e3ad": 1797402566.8274095,
     "8e540ff850e8f77d": 1797402541.2587857,
     "b0e8a38c90e6abaf": 1797402515.454598,
     "59615b44a3374638": 1797402515.4488971,
@@ -2498,8 +2499,7 @@
     "d72ed455abb4253f": 1796047259.139441,
     "2ba150fecf2d7db1": 1796047208.5957305,
     "bc9de45516d160b9": 1796047159.6264248,
-    "aa1a9ad4d6a15017": 1796047030.8510978,
-    "86541009c92d66b8": 1796046904.79045
+    "aa1a9ad4d6a15017": 1796047030.8510978
   },
   "initialized": true,
   "v": 4,
@@ -3091,6 +3091,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-15T18:30:00+00:00",
       "cluster": "cb248147622"
+    },
+    {
+      "t": "Contender Series UFC contract winner receives 6-month suspension for failed drug test",
+      "source": "MMA Fighting",
+      "ts": "2026-12-15T19:26:15+00:00",
+      "cluster": "cb768e698e1"
     }
   ],
   "digest_items": [],
