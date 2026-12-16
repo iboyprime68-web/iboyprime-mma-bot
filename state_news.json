@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0d9a716239b27364": 1797443561.238248,
     "5e97d8dba14685c0": 1797443528.0764692,
     "772f4b27cbfbbf13": 1797443498.9824588,
     "8d0992668b91ffda": 1797443473.9445376,
@@ -2498,8 +2499,7 @@
     "f6fe6b91fbfc2201": 1796101823.572029,
     "483da1ad8e0a70af": 1796101823.5713155,
     "7c9529ae991814c8": 1796101755.8391225,
-    "44a6cff06efd0c86": 1796101708.2379599,
-    "8291cec161965ea2": 1796101682.7471917
+    "44a6cff06efd0c86": 1796101708.2379599
   },
   "initialized": true,
   "v": 4,
@@ -3223,6 +3223,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-16T09:28:07+00:00",
       "cluster": "c0b45ddd11e"
+    },
+    {
+      "t": "Morning Report: Bo Nickal accuses Yoel Romero of cheating on scale ahead of RAF weight miss",
+      "source": "MMA Fighting",
+      "ts": "2026-12-16T13:03:54+00:00",
+      "cluster": "ce63fb19ed0"
     }
   ],
   "digest_items": [],
