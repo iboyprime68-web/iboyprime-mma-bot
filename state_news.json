@@ -1,5 +1,6 @@
 {
   "seen": {
+    "f6796daf7ddfbd0b": 1797403444.6433225,
     "2183e8db43042ce4": 1797403377.402459,
     "4a46682c4b4d65da": 1797403309.2447653,
     "13b1cf6a546ac66a": 1797403242.0924423,
@@ -2498,8 +2499,7 @@
     "737af88dcbf4c247": 1796099725.8001375,
     "b274ab169edfa170": 1796099700.6109762,
     "f56429ea8571a577": 1796099700.5882776,
-    "9bbecf1afa474398": 1796099673.3631876,
-    "550a1362f3f6459f": 1796099647.5464938
+    "9bbecf1afa474398": 1796099673.3631876
   },
   "initialized": true,
   "v": 4,
@@ -3223,6 +3223,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-15T23:00:31+00:00",
       "cluster": "cc0437102ed"
+    },
+    {
+      "t": "‘Landlord’ Jake Paul mocks embarrassing viewership numbers for Fury-Joshua stream on Netflix",
+      "source": "MMA Mania",
+      "ts": "2026-12-15T15:24:11+00:00",
+      "cluster": "ca648a5d838"
     }
   ],
   "digest_items": [],
