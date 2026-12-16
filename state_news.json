@@ -1,5 +1,6 @@
 {
   "seen": {
+    "11b62a7a5a232bf7": 1797402720.8280494,
     "f2fa6e650569f5d6": 1797402695.351707,
     "e66677c75facc9d4": 1797402695.3408384,
     "848881f32b9603b7": 1797402669.4743443,
@@ -2498,8 +2499,7 @@
     "00201ad91c3c38aa": 1796047373.4526682,
     "d169c1b8e17e5296": 1796047305.4500942,
     "dc635038745a9b86": 1796047305.4296315,
-    "31fcf0d968c068ae": 1796047305.42795,
-    "309a1058299140be": 1796047305.4269652
+    "31fcf0d968c068ae": 1796047305.42795
   },
   "initialized": true,
   "v": 4,
@@ -3127,6 +3127,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-15T21:57:47+00:00",
       "cluster": "c65f6736bb2"
+    },
+    {
+      "t": "California approves rule change for knees to the head of a grounded opponent on trial basis",
+      "source": "MMA Fighting",
+      "ts": "2026-12-15T22:15:46+00:00",
+      "cluster": "ca4198941bd"
     }
   ],
   "digest_items": [],
