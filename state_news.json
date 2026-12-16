@@ -1,5 +1,6 @@
 {
   "seen": {
+    "25c0c59bd6c3eb31": 1797404130.6559277,
     "286d6b0a501debfa": 1797404062.9754007,
     "b5fd3cc0dcc6dbd5": 1797403995.179706,
     "835f1432f198442d": 1797403927.25245,
@@ -2498,8 +2499,7 @@
     "b57df6d60762878b": 1796100165.0262952,
     "3b86037f7af7e19a": 1796100095.9553332,
     "d2eadd7e82057dbf": 1796100045.4200382,
-    "140a08f046c47089": 1796100019.6123958,
-    "4e63daea881ac8d6": 1796099990.4298272
+    "140a08f046c47089": 1796100019.6123958
   },
   "initialized": true,
   "v": 4,
@@ -3289,6 +3289,12 @@
       "source": "Sherdog",
       "ts": "2026-12-15T19:47:09+00:00",
       "cluster": "c8b58954bb0"
+    },
+    {
+      "t": "Report Ties UFC’s Undisclosed Sponsor to Alleged Organized Crime Links",
+      "source": "EssentiallySports",
+      "ts": "2026-12-16T05:57:00+00:00",
+      "cluster": "c9e80338e89"
     }
   ],
   "digest_items": [],
