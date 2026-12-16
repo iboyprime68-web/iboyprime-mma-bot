@@ -1,5 +1,6 @@
 {
   "seen": {
+    "86e8aea4b8bfd847": 1797465306.3676984,
     "62fc1dcec3562241": 1797465280.564487,
     "9fa3129820aa4ccf": 1797465253.630095,
     "40b737a34ff95319": 1797465253.6217062,
@@ -2498,8 +2499,7 @@
     "7469b99ce2ae587a": 1796170086.2581296,
     "9d778fc1661c2380": 1796170086.2572422,
     "017fd06e3f48d9de": 1796170086.2564323,
-    "cca0fdfbca0e9c0a": 1796170086.2557564,
-    "8c155bf1376c2ce8": 1796170019.8056097
+    "cca0fdfbca0e9c0a": 1796170086.2557564
   },
   "initialized": true,
   "v": 4,
@@ -3373,6 +3373,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-16T19:26:46+00:00",
       "cluster": "c4a4111db81"
+    },
+    {
+      "t": "UFC 337 adds slew of new fights to Sean Strickland vs. Nassourdine Imavov 2 card",
+      "source": "MMA Fighting",
+      "ts": "2026-12-16T22:23:45+00:00",
+      "cluster": "cf062bd6bb1"
     }
   ],
   "digest_items": [],
