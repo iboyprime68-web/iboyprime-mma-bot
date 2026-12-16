@@ -1,5 +1,6 @@
 {
   "seen": {
+    "00f763530c6f6ded": 1797465354.6533554,
     "cd48296797ccfa90": 1797465331.6460857,
     "86e8aea4b8bfd847": 1797465306.3676984,
     "62fc1dcec3562241": 1797465280.564487,
@@ -2498,8 +2499,7 @@
     "a6edc8c79a6338b1": 1796170086.2622952,
     "7e8b7b20e817cf30": 1796170086.2591188,
     "7469b99ce2ae587a": 1796170086.2581296,
-    "9d778fc1661c2380": 1796170086.2572422,
-    "017fd06e3f48d9de": 1796170086.2564323
+    "9d778fc1661c2380": 1796170086.2572422
   },
   "initialized": true,
   "v": 4,
@@ -3379,6 +3379,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-16T22:23:45+00:00",
       "cluster": "cf062bd6bb1"
+    },
+    {
+      "t": "Video: Diego Lopes receives hero's welcome in Brazil after UFC 335 BMF title win",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-16T20:00:30+00:00",
+      "cluster": "c8ab3ff09c9"
     }
   ],
   "digest_items": [],
