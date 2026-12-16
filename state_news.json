@@ -1,5 +1,6 @@
 {
   "seen": {
+    "12806bb74e89e214": 1797402291.90964,
     "1724cf34685af5c1": 1797402266.0433257,
     "ddb0089fac3b55d3": 1797402240.789174,
     "ef1da6148ce743ab": 1797402214.728255,
@@ -2498,8 +2499,7 @@
     "3fa66277058de093": 1796045475.177211,
     "a5d56ffde466817c": 1796045447.5792744,
     "755f1aea14a66e8c": 1796045447.559711,
-    "dfb48b0f66601b75": 1796045379.3859158,
-    "7e21d5323bf81b92": 1796045379.3668077
+    "dfb48b0f66601b75": 1796045379.3859158
   },
   "initialized": true,
   "v": 4,
@@ -3031,6 +3031,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-15T14:00:00+00:00",
       "cluster": "c72ec7c89af"
+    },
+    {
+      "t": "UFC Cleveland Adds Huge Fight Featuring Former UFC Title Challengers",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-15T14:02:23+00:00",
+      "cluster": "c3ee6ae257b"
     }
   ],
   "digest_items": [],
