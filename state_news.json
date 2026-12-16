@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b5fd3cc0dcc6dbd5": 1797403995.179706,
     "835f1432f198442d": 1797403927.25245,
     "32bae847208ff951": 1797403927.245799,
     "7fd2e06f6066b5cd": 1797403859.0218933,
@@ -2498,8 +2499,7 @@
     "d2eadd7e82057dbf": 1796100045.4200382,
     "140a08f046c47089": 1796100019.6123958,
     "4e63daea881ac8d6": 1796099990.4298272,
-    "a861b26fbb05ac69": 1796099990.415692,
-    "d61854d8db584153": 1796099964.7601914
+    "a861b26fbb05ac69": 1796099990.415692
   },
   "initialized": true,
   "v": 4,
@@ -3277,6 +3277,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-16T03:15:16+00:00",
       "cluster": "cb116a2440b"
+    },
+    {
+      "t": "Jon Jones labels Alex Pereira a ‘class example’ for other UFC fighters",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-16T04:37:39+00:00",
+      "cluster": "c755daadd00"
     }
   ],
   "digest_items": [],
