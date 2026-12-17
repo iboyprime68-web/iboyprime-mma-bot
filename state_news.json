@@ -1,5 +1,6 @@
 {
   "seen": {
+    "f9005864f3e8dff1": 1797486855.7541137,
     "d73f4154067f2d86": 1797486606.8346357,
     "008681572a763e0e": 1797486606.8224292,
     "e7bfc7cc8f0ad0ba": 1797486564.1944716,
@@ -2498,8 +2499,7 @@
     "a6781ddb7deb00f1": 1796247161.5503845,
     "7b799a5a5cefcf9e": 1796247083.9060872,
     "9e9bc7ab5a325eb4": 1796247016.8955925,
-    "ac4dedfdcc39c129": 1796247016.8865666,
-    "3d7315c468c6c18a": 1796247016.8834794
+    "ac4dedfdcc39c129": 1796247016.8865666
   },
   "initialized": true,
   "v": 4,
@@ -3583,6 +3583,12 @@
       "source": "Sherdog",
       "ts": "2026-12-17T03:55:28+00:00",
       "cluster": "c810367a235"
+    },
+    {
+      "t": "Dana White Casts Doubt on Conor McGregor Completing His UFC Contract With 2027 Return",
+      "source": "Last Word On Sports",
+      "ts": "2026-12-17T05:51:26+00:00",
+      "cluster": "cfa661a98c6"
     }
   ],
   "digest_items": [],
