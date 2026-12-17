@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c20832f296f2e838": 1797512147.8780093,
     "9208c35816bc14e1": 1797512080.137319,
     "46ce49d1e1f2c475": 1797512080.1237955,
     "69dae3de9c4324da": 1797512080.1231534,
@@ -2498,8 +2499,7 @@
     "88d8df57605db574": 1796331612.565389,
     "81b4424324754208": 1796331587.4902062,
     "ca8fd45d24bb5566": 1796331556.1251802,
-    "dfa4daac43180a54": 1796331530.269851,
-    "0371448e77442a76": 1796331504.7279534
+    "dfa4daac43180a54": 1796331530.269851
   },
   "initialized": true,
   "v": 4,
@@ -3661,6 +3661,12 @@
       "source": "Telecompaper",
       "ts": "2026-12-17T12:41:45+00:00",
       "cluster": "c050abe6620"
+    },
+    {
+      "t": "Cain Velasquez was locked in a single cell for 21 hours a day for nine months, he is now returning to UFC",
+      "source": "The Economic Times",
+      "ts": "2026-12-17T12:43:11+00:00",
+      "cluster": "c40b8fb15ea"
     }
   ],
   "digest_items": [],
