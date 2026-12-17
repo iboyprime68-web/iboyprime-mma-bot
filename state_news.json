@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2810ce64b371156b": 1797511537.7063217,
     "522b56ce2e8bba2a": 1797511469.266918,
     "ef8f760019d2f89c": 1797511401.8997934,
     "f1090939ecb6fd06": 1797511401.8879304,
@@ -2498,8 +2499,7 @@
     "a96304734485206c": 1796247624.9190505,
     "9dce50b90ce731b7": 1796247624.9079351,
     "72cbe56cda1ee07a": 1796247557.944906,
-    "24c253f18e01e8f7": 1796247557.9345233,
-    "b5dac60cd1ed627c": 1796247490.6166523
+    "24c253f18e01e8f7": 1796247557.9345233
   },
   "initialized": true,
   "v": 4,
@@ -3607,6 +3607,12 @@
       "source": "Telecom Asia Sport",
       "ts": "2026-12-17T11:46:31+00:00",
       "cluster": "c821f6d1886"
+    },
+    {
+      "t": "Fall River MMA fighter to take 3 fight win streak against UFC vet who has fought for title",
+      "source": "Fall River Reporter",
+      "ts": "2026-12-17T11:50:20+00:00",
+      "cluster": "cee5c585b6f"
     }
   ],
   "digest_items": [],
