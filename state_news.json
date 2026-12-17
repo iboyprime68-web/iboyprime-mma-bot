@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4c0cacdcb2ee2c2a": 1797531654.3665574,
     "9d00ffab7ae1afac": 1797531588.310782,
     "85ef3f192d0c6003": 1797531563.0013201,
     "77730b37a3cf9d79": 1797531537.206674,
@@ -2498,8 +2499,7 @@
     "60d1260f95f36624": 1796333016.2338793,
     "a5ba8e49685dda1f": 1796332950.1804647,
     "f31272b137c35eb0": 1796332950.1708975,
-    "af061af11d29c3ac": 1796332903.7030346,
-    "1a8ec18fda02d1b1": 1796332878.1377568
+    "af061af11d29c3ac": 1796332903.7030346
   },
   "initialized": true,
   "v": 4,
@@ -3697,6 +3697,12 @@
       "source": "Sherdog",
       "ts": "2026-12-17T09:00:05+00:00",
       "cluster": "c40cf38e2a7"
+    },
+    {
+      "t": "UFC event schedule 2027: Joshua Van vs. Manel Kape, Sean Strickland vs. Nassourdine Imavov set to begin year",
+      "source": "CBS Sports",
+      "ts": "2026-12-17T17:21:03+00:00",
+      "cluster": "c2b8c836df1"
     }
   ],
   "digest_items": [],
