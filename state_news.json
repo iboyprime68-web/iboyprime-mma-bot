@@ -1,5 +1,6 @@
 {
   "seen": {
+    "912b9c4c26782421": 1797511261.6526499,
     "43ce45f4d37c56ca": 1797511214.083101,
     "a11a4ff17bf224a3": 1797511187.3663766,
     "c193b2b88270728b": 1797487626.433183,
@@ -2498,8 +2499,7 @@
     "3d3b343b90bff734": 1796247363.162545,
     "22eeccbb3936485c": 1796247302.0217087,
     "ed068dc33631f4d7": 1796247302.0113347,
-    "743fe3a9efab56a0": 1796247302.00993,
-    "727ce1669a1358a7": 1796247302.0070114
+    "743fe3a9efab56a0": 1796247302.00993
   },
   "initialized": true,
   "v": 4,
@@ -3589,6 +3589,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-17T12:00:00+00:00",
       "cluster": "cbcc2220484"
+    },
+    {
+      "t": "Jon Jones Weighs In on Alex Pereira’s Knockout Victory Over Sergei Pavlovich at UFC 335",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-17T06:28:07+00:00",
+      "cluster": "c90ecfecb42"
     }
   ],
   "digest_items": [],
