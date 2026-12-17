@@ -1,5 +1,7 @@
 {
   "seen": {
+    "75fc30b3aea7fdee": 1797511329.598759,
+    "59f91552bf1fc08a": 1797511329.585441,
     "912b9c4c26782421": 1797511261.6526499,
     "43ce45f4d37c56ca": 1797511214.083101,
     "a11a4ff17bf224a3": 1797511187.3663766,
@@ -2497,9 +2499,7 @@
     "b5dac60cd1ed627c": 1796247490.6166523,
     "f11a33e4dd2f9f78": 1796247430.2121677,
     "3d3b343b90bff734": 1796247363.162545,
-    "22eeccbb3936485c": 1796247302.0217087,
-    "ed068dc33631f4d7": 1796247302.0113347,
-    "743fe3a9efab56a0": 1796247302.00993
+    "22eeccbb3936485c": 1796247302.0217087
   },
   "initialized": true,
   "v": 4,
@@ -3595,6 +3595,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-17T06:28:07+00:00",
       "cluster": "c90ecfecb42"
+    },
+    {
+      "t": "‘The dumbest, shortsighted, small-minded’: Dana White rips UFC fight-fixing indictments",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-17T11:00:00+00:00",
+      "cluster": "c19b58aac69"
     }
   ],
   "digest_items": [],
