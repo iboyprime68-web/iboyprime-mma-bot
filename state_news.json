@@ -1,5 +1,6 @@
 {
   "seen": {
+    "85ef3f192d0c6003": 1797531563.0013201,
     "77730b37a3cf9d79": 1797531537.206674,
     "fad3af25ebe1a5b1": 1797531512.65235,
     "f58f1d61c88cde4f": 1797531487.8666728,
@@ -2498,8 +2499,7 @@
     "f31272b137c35eb0": 1796332950.1708975,
     "af061af11d29c3ac": 1796332903.7030346,
     "1a8ec18fda02d1b1": 1796332878.1377568,
-    "c902c5c721e575dd": 1796332815.6952827,
-    "1054c8214da44972": 1796332754.3373954
+    "c902c5c721e575dd": 1796332815.6952827
   },
   "initialized": true,
   "v": 4,
@@ -3685,6 +3685,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-17T16:22:09+00:00",
       "cluster": "c32b6c2e82c"
+    },
+    {
+      "t": "Predicting every UFC champion by the end of 2027 – only four champions to retain their titles",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-17T18:00:00+00:00",
+      "cluster": "c47f3f39dff"
     }
   ],
   "digest_items": [],
