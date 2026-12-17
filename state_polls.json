@@ -2,13 +2,12 @@
   "v": 2,
   "cursor": 43,
   "staged_at": [
-    "2026-12-15T06:49:11.529107+00:00",
     "2026-12-16T04:24:54.003582+00:00",
     "2026-12-16T19:30:54.908680+00:00",
-    "2026-12-17T15:53:06.679349+00:00"
+    "2026-12-17T15:53:06.679349+00:00",
+    "2026-12-17T20:38:25.955427+00:00"
   ],
   "asked": [
-    "What is the biggest fumble in MMA history?",
     "Who is the biggest threat to Ciryl Gane in the heavyweight division right now?",
     "What is the most cowardly act in UFC history?",
     "What is the most out-of-line thing a fighter has ever done outside the cage?",
@@ -47,33 +46,34 @@
     "What is the most embarrassing moment in UFC history?",
     "Which fighter do you trust to babysit your kids?",
     "Who is the most deserving of the next lightweight title shot right now?",
-    "What is the most devastating loss of a legend's prime in UFC history?"
+    "What is the most devastating loss of a legend's prime in UFC history?",
+    "Jon Jones calls eye pokes his superpower. What is the most infuriating foul in UFC history?"
   ],
   "last_entry": {
-    "q": "What is the most devastating loss of a legend's prime in UFC history?",
+    "q": "Jon Jones calls eye pokes his superpower. What is the most infuriating foul in UFC history?",
     "type": "poll",
     "options": [
       {
-        "label": "Anderson Silva",
-        "emoji": "🕸️",
-        "art": ""
+        "label": "Jones eye pokes",
+        "emoji": "👁️",
+        "art": "A referee's open hand raised between two fighters, one finger extended toward a blinking eye, cage lights glaring"
       },
       {
-        "label": "Jose Aldo",
+        "label": "Palhares holds",
         "emoji": "🦵",
-        "art": ""
+        "art": "A fighter's leg locked in a tight heel hook on the mat, referee diving in, arena lights overhead"
       },
       {
-        "label": "Cain Velasquez",
-        "emoji": "🩹",
-        "art": ""
+        "label": "Groin shots",
+        "emoji": "🥊",
+        "art": "A low kick landing square between two fighters' shorts, both doubled over, spotlight on the canvas"
       },
       {
         "label": "Other (comment below)",
-        "emoji": "💬",
+        "emoji": "🚨",
         "art": ""
       }
     ],
-    "gag": "A legendary fighter's prime years in a tiny glass jar with a cracked lid and dust inside"
+    "gag": "A cage-side referee with a giant cartoon bandage on one eye, waving a tiny flag labeled foul"
   }
 }
