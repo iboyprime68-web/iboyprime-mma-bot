@@ -1,5 +1,6 @@
 {
   "seen": {
+    "df7e2f8d0f89b155": 1797547348.2560055,
     "16f4e38540f2fa30": 1797547322.8625374,
     "9a47df983935e693": 1797547322.8544605,
     "086303f3f801389b": 1797547296.863826,
@@ -2498,8 +2499,7 @@
     "7437b08da5b6bf26": 1796380732.0055194,
     "5b0644fcbca11e3d": 1796380703.7326522,
     "e1d29232d25b0157": 1796380678.674495,
-    "409feaa3dccb9c81": 1796380653.9721262,
-    "92d900125baaa0f3": 1796380653.9632888
+    "409feaa3dccb9c81": 1796380653.9721262
   },
   "initialized": true,
   "v": 4,
@@ -3835,6 +3835,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-17T20:00:00+00:00",
       "cluster": "cbe966ee883"
+    },
+    {
+      "t": "Diego Lopes moves down in UFC lightweight rankings after META technical error",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-17T20:13:42+00:00",
+      "cluster": "cfc5a78ef82"
     }
   ],
   "digest_items": [],
