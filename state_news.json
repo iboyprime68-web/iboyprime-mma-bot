@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9d00ffab7ae1afac": 1797531588.310782,
     "85ef3f192d0c6003": 1797531563.0013201,
     "77730b37a3cf9d79": 1797531537.206674,
     "fad3af25ebe1a5b1": 1797531512.65235,
@@ -2498,8 +2499,7 @@
     "a5ba8e49685dda1f": 1796332950.1804647,
     "f31272b137c35eb0": 1796332950.1708975,
     "af061af11d29c3ac": 1796332903.7030346,
-    "1a8ec18fda02d1b1": 1796332878.1377568,
-    "c902c5c721e575dd": 1796332815.6952827
+    "1a8ec18fda02d1b1": 1796332878.1377568
   },
   "initialized": true,
   "v": 4,
@@ -3691,6 +3691,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-17T18:00:00+00:00",
       "cluster": "c47f3f39dff"
+    },
+    {
+      "t": "BKB announces Julian Fernandez vs. Fernando Galvan title fight for Mexico return",
+      "source": "Sherdog",
+      "ts": "2026-12-17T09:00:05+00:00",
+      "cluster": "c40cf38e2a7"
     }
   ],
   "digest_items": [],
