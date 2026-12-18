@@ -1,14 +1,13 @@
 {
   "v": 2,
-  "cursor": 44,
+  "cursor": 45,
   "staged_at": [
-    "2026-12-16T19:30:54.908680+00:00",
     "2026-12-17T15:53:06.679349+00:00",
     "2026-12-17T20:38:25.955427+00:00",
-    "2026-12-18T15:51:04.898506+00:00"
+    "2026-12-18T15:51:04.898506+00:00",
+    "2026-12-18T20:37:35.450830+00:00"
   ],
   "asked": [
-    "What is the most cowardly act in UFC history?",
     "What is the most out-of-line thing a fighter has ever done outside the cage?",
     "What is the most out of line thing a fighter has done outside the cage?",
     "What is the most absurd side job a UFC figure has actually taken?",
@@ -47,33 +46,34 @@
     "Who is the most deserving of the next lightweight title shot right now?",
     "What is the most devastating loss of a legend's prime in UFC history?",
     "Jon Jones calls eye pokes his superpower. What is the most infuriating foul in UFC history?",
-    "What is the greatest trilogy the sport has seen?"
+    "What is the greatest trilogy the sport has seen?",
+    "Who is the coldest finisher under the brightest lights?"
   ],
   "last_entry": {
-    "q": "What is the greatest trilogy the sport has seen?",
+    "q": "Who is the coldest finisher under the brightest lights?",
     "type": "poll",
     "options": [
       {
-        "label": "Cormier Miocic",
-        "emoji": "🏆",
+        "label": "Ilia Topuria",
+        "emoji": "🥶",
         "art": ""
       },
       {
-        "label": "Volkanovski Holloway",
-        "emoji": "⚔️",
+        "label": "Alex Pereira",
+        "emoji": "🗿",
         "art": ""
       },
       {
-        "label": "Edgar Maynard",
-        "emoji": "🔁",
+        "label": "Shavkat Rakhmonov",
+        "emoji": "🐴",
         "art": ""
       },
       {
-        "label": "Poirier McGregor",
-        "emoji": "💎",
+        "label": "Kayla Harrison",
+        "emoji": "💪",
         "art": ""
       }
     ],
-    "gag": "a grandmother in a sparkly fight robe shadowboxing in her living room while the kettle boils"
+    "gag": "a hamster on a tiny weigh-in scale, sweating nervously under press lights"
   }
 }
