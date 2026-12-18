@@ -1,5 +1,6 @@
 {
   "seen": {
+    "495b7fe083310eeb": 1797622602.7754464,
     "de3c8868d7eab8bd": 1797622578.4682379,
     "63b4c7194682bf33": 1797622552.913824,
     "b1114c5139a80e7d": 1797622527.8626235,
@@ -2498,8 +2499,7 @@
     "5fdab81376ac2963": 1796471470.1555293,
     "c5ebcd1a99f7de1d": 1796471470.1445107,
     "f43166815da84a7c": 1796471403.388847,
-    "1c4b7d2897e5e440": 1796471403.3847992,
-    "c216ea7c57397fc5": 1796471403.3843582
+    "1c4b7d2897e5e440": 1796471403.3847992
   },
   "initialized": true,
   "v": 4,
@@ -4033,6 +4033,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-18T13:38:40+00:00",
       "cluster": "c54803b59f4"
+    },
+    {
+      "t": "Dana White says ‘the door is always open’ for Jon Jones to return to UFC despite arthritis admission",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-18T17:00:00+00:00",
+      "cluster": "ceba27884ea"
     }
   ],
   "digest_items": [],
