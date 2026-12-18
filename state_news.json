@@ -1,5 +1,8 @@
 {
   "seen": {
+    "056aee6389b41cf4": 1797559156.4781976,
+    "5c41f1afd87f5b4f": 1797559156.4508364,
+    "cf1158b77304c624": 1797559156.4482794,
     "6946fc1d158c9c13": 1797550489.1366131,
     "4a7bb78fd05acb0f": 1797550299.0509393,
     "ce0f1528b5edf8c9": 1797550299.0246732,
@@ -2496,10 +2499,7 @@
     "d3870e6b56ec5a9a": 1796383693.2136333,
     "c71bfbfdf11c9e75": 1796383586.1209142,
     "41f618d2f531278f": 1796383560.7696536,
-    "5074452fb48f7b72": 1796383496.8538258,
-    "7dc3a820a1cb535c": 1796383496.8533227,
-    "6206eb6e913eee65": 1796383371.2525177,
-    "9f850c3b926f0cd3": 1796383262.70859
+    "5074452fb48f7b72": 1796383496.8538258
   },
   "initialized": true,
   "v": 4,
@@ -2521,30 +2521,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-16T06:00:00+00:00",
       "cluster": "cce198fb6a3"
-    },
-    {
-      "t": "Ex-champ sees path to BMF Diego Lopes winning UFC lightweight title",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-15T23:50:19+00:00",
-      "cluster": "c4b7286e484"
-    },
-    {
-      "t": "UFC bound? Usman Nurmagomedov teases ‘good news’ following Merab attack – ‘Never wanted you to like me’",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-16T00:00:00+00:00",
-      "cluster": "cc9827e112e"
-    },
-    {
-      "t": "Huh? Junior Tafa insists he didn’t miss weight at UFC 335 despite weighing 15.5 pounds over original limit",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-16T01:21:22+00:00",
-      "cluster": "cafb72899c2"
-    },
-    {
-      "t": "Roque Conceicao bummed with no finish in debut at UFC 335, but ready for flyweight impact",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-16T01:30:23+00:00",
-      "cluster": "ce0589cba5d"
     },
     {
       "t": "Bo Nickal thinks beating Joe Pyfer would lead to Khamzat Chimaev or UFC title shot",
@@ -2647,12 +2623,6 @@
       "source": "Sportskeeda",
       "ts": "2026-12-16T07:12:00+00:00",
       "cluster": "c3e77aaa67a"
-    },
-    {
-      "t": "GFL 1 fight card, start time, how to watch &#124; Miami Monsters vs. Buenos Aires Gauchos",
-      "source": "MMA Mania",
-      "ts": "2026-12-16T01:42:14+00:00",
-      "cluster": "ce435b53b78"
     },
     {
       "t": "Dana White questions why Conor McGregor would want to fight again when asked about UFC return",
@@ -4045,12 +4015,18 @@
       "source": "MMA Sucka",
       "ts": "2026-12-17T23:33:22+00:00",
       "cluster": "c73b9cfcfff"
+    },
+    {
+      "t": "Merab Dvalishvili says ‘it’s gonna go down’ if he runs into Usman Nurmagomedov after rival’s prison release",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-18T00:00:00+00:00",
+      "cluster": "ccd65ac3674"
     }
   ],
   "digest_items": [],
   "digest_last": "2026-09-02 21:30",
   "hour": [
-    "2026-12-17T23",
+    "2026-12-18T01",
     0
   ],
   "yt_eval": [
