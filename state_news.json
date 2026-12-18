@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2b10c3cf60cd1951": 1797605365.5391176,
     "367688a522c5cb81": 1797605340.9800537,
     "899c63f9153e15e8": 1797605304.8877676,
     "f23038c427845711": 1797605280.279539,
@@ -2498,8 +2499,7 @@
     "5890bb0e5b88c53f": 1796437903.7389503,
     "ae25cd99412d637c": 1796437837.8896499,
     "bc78a6edb14b4196": 1796437837.8733826,
-    "18bd9b819dbe6ab3": 1796437812.3965337,
-    "117c8126073cd787": 1796437812.3805597
+    "18bd9b819dbe6ab3": 1796437812.3965337
   },
   "initialized": true,
   "v": 4,
@@ -4111,6 +4111,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-18T13:01:31+00:00",
       "cluster": "c9e06bd8cb9"
+    },
+    {
+      "t": "Morning Report: Henry Cejudo argues Diego Lopes now front-runner for UFC lightweight title fight",
+      "source": "MMA Fighting",
+      "ts": "2026-12-18T13:16:41+00:00",
+      "cluster": "c7d96de2188"
     }
   ],
   "digest_items": [],
