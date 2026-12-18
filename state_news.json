@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1da39204d6813d76": 1797559368.1336997,
     "ecfd2a58b56af231": 1797559301.7355137,
     "10cbc61573cf91c0": 1797559273.7598355,
     "3575f5c116b13f95": 1797559249.1341507,
@@ -2498,8 +2499,7 @@
     "d69b40f7103b55b6": 1796413225.4080591,
     "e277dfeeef6cf720": 1796413199.983462,
     "371e399c8775f847": 1796413173.5818825,
-    "4852f0f40eae76d2": 1796413148.0646114,
-    "2c2be00c70aecd63": 1796413121.8567772
+    "4852f0f40eae76d2": 1796413148.0646114
   },
   "initialized": true,
   "v": 4,
@@ -4045,6 +4045,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-18T00:40:43+00:00",
       "cluster": "cff295f6a83"
+    },
+    {
+      "t": "MMA Junkie Radio #3728: White comments on McGregor's future, Adesanya's backstage footage, more",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-18T01:00:41+00:00",
+      "cluster": "c433787373f"
     }
   ],
   "digest_items": [],
