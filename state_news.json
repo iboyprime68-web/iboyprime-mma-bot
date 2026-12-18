@@ -1,5 +1,7 @@
 {
   "seen": {
+    "af1a86fb4f399ff6": 1797560448.4738374,
+    "ff5c43b8bb34c8e2": 1797560448.4503624,
     "3ca2797623fc1662": 1797560402.2902763,
     "2210631bb2307299": 1797560402.2817352,
     "4868e27dbef50ac6": 1797560377.2840407,
@@ -2497,9 +2499,7 @@
     "f13fd5e51fae274c": 1796414588.2764113,
     "45273f62c9296943": 1796414520.630895,
     "442c26c0d0ec81bf": 1796414520.6126683,
-    "f323d336e8e023a0": 1796414520.611977,
-    "9cf3fb026cd79cb7": 1796414474.0640814,
-    "e0422eabbfa52146": 1796414448.0914857
+    "f323d336e8e023a0": 1796414520.611977
   },
   "initialized": true,
   "v": 4,
@@ -2515,12 +2515,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-16T06:00:00+00:00",
       "cluster": "cce198fb6a3"
-    },
-    {
-      "t": "Bo Nickal thinks beating Joe Pyfer would lead to Khamzat Chimaev or UFC title shot",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-16T02:20:20+00:00",
-      "cluster": "c4ce3e5f230"
     },
     {
       "t": "MMA Junkie rankings, Dec. 15: BMF champ Diego Lopes makes lightweight splash",
@@ -4159,6 +4153,12 @@
       "source": "Sherdog",
       "ts": "2026-12-18T00:15:19+00:00",
       "cluster": "c89433cd6f6"
+    },
+    {
+      "t": "Joe Rogan Praises Israel Adesanya’s Fight Against Roman Kopylov",
+      "source": "Heavy.com",
+      "ts": "2026-12-18T02:11:00+00:00",
+      "cluster": "c692a0306c4"
     }
   ],
   "digest_items": [],
