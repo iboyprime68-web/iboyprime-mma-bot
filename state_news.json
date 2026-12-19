@@ -4156,7 +4156,6 @@
     0
   ],
   "yt_eval": [
-    "https://bloodyelbow.com/?p=344754",
     "955c7a4f-9e68-30df-9138-da5abb5136bc",
     "https://bloodyelbow.com/?p=344791",
     "408ddeb6-f494-3d1c-94d9-c2a8d474555a",
@@ -5655,26 +5654,17 @@
     "CBMijwFBVV95cUxPbG1qQVQ3VGFpalpBOElnVVNfcXVIOG0tZHZZdW80dzEzMWxSNmtTUDJ0NTRyRkMwVUdFTnpTS3dMTHl1RGRpZGZaMDVkOXRRUGl5djd2ZWw4TW53NUlYRU9la29LX2dxellaX095X3llLVYySGxCX2JfWEFxMFQzWC1qVnlFWWdLZVEtX09oaw",
     "CBMidkFVX3lxTFBxbTAzcmYtLWhvNWJGcmFmVDFYTUNFZEhYSm5FRHc3SXZXRTBLWldqXzFjSmwyMFpaOG43cTR3T2V6MTVpWlc0dHROaWlmNDN0MUxwUG9TN19WYV9QZmh5N1AxVEpQWlhSOV9nd3BGV0JtbTB6QUE",
     "CBMiuAFBVV95cUxOVk5LdE04UXZjclUwd0R0NllscGhVYVRhS3VKN3pGc01Ocm9BVnR3cUdwS0sxWnBYRnAwMkVRXy1fTmlTall6SEJYSXh0Z2NTTGt3aTJkZVBiMXJNdjd2RlZfbnZTZHhqVmd1MmU3RUZQV1Z4b0NBZHF1RHI0cEZpSzRTS2lDSVVqTHdoVWZsc2NSRzVoMGRfdFBWVTJFaUlQSjAxS3BONUs5OVpHeVNhNjc1cVIxR1lH",
-    "CBMifEFVX3lxTE0tR1FiU25FZmE0d01BR040MHlNMEl4a21pcDBkNEhoMlpBc0lLREJrUzY2QUF4Y215aS04bEpzcU1QM1A2QW9VYllreWpjUDhlcy1nY29Wd1BHcXV3REpUNG9FZTVRWEctRE5kTDNsa1ZOSG9oZFRDdDdCMjA"
+    "CBMifEFVX3lxTE0tR1FiU25FZmE0d01BR040MHlNMEl4a21pcDBkNEhoMlpBc0lLREJrUzY2QUF4Y215aS04bEpzcU1QM1A2QW9VYllreWpjUDhlcy1nY29Wd1BHcXV3REpUNG9FZTVRWEctRE5kTDNsa1ZOSG9oZFRDdDdCMjA",
+    "CBMi5AFBVV95cUxOSWttMXMyenF3VjJJM3pmWGRfZXdsa25UQk9aNVNmQzROV25mR29YOEJ2eUdXZUxrdjBuZDJmeHpOaHJZVWJKLWhTZFBKMkxGb01Fa3JwX3NGTmhuUl9OTE9FWnRZeGlaQnp2MmlDeVVKYmN1MDFQcGhva0Q5NGs2N1oyRElnX2pXb0dCeG1SUkFKQnFEbUpiR3R4VnVoekpxeGQ4ZVZDSEMxeU1KVG9NdTB2T0lFSmhHSGtKTmRURFJ3SVJraUdJREJTQ255ZUxtTUpOZXdqaW1xT1F3VFFqU0NkamQ"
   ],
   "daily": {
     "d": "2026-12-19",
-    "ai": 38,
+    "ai": 40,
     "staged": 0,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-25T21:25:02.457773+00:00",
-      "t": "Islam Makhachev reveals why he rejected Carlos Prates fight after Dana White said he gave no reason",
-      "names": [
-        "makhachev",
-        "prates",
-        "white"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-26T03:47:20.327846+00:00",
       "t": "Sean O'Malley says he'll fight Petr Yan next even if UFC books Yadong Song",
@@ -7012,6 +7002,14 @@
         "sterling"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-12-19T10:52:41.415340+00:00",
+      "t": "Khamzat Chimaev Goes Off on RAF Heavyweight Champion and Throws Fight Offer After Verbal Confrontation",
+      "names": [
+        "chimaev"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -7163,13 +7161,17 @@
     "227f480674f26240": 1796470840.2230747,
     "57535d088ffba613": 1796933162.3494742,
     "b93f031ed6a9397a": 1797151211.737911,
-    "77936d40c28d5ee8": 1797339840.3061032
+    "77936d40c28d5ee8": 1797339840.3061032,
+    "d32d792420ddc999": 1797677563.8478575
   },
   "pinged_titles": [
     [
-      "Ex-UFC fighters plead not guilty to match-fixing",
-      1797339840.3061032,
-      []
+      "Khamzat Chimaev Goes Off on RAF Heavyweight Champion and Throws Fight Offer After Verbal Confrontation",
+      1797677563.8478575,
+      [
+        "chimaev",
+        "confrontation"
+      ]
     ]
   ]
 }
