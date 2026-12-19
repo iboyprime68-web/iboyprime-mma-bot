@@ -1,5 +1,7 @@
 {
   "seen": {
+    "bc4648867ca6c34c": 1797695451.9666615,
+    "1aafbd99bf1be016": 1797695451.9453783,
     "6eb783374ddfcaf3": 1797695373.0583725,
     "095ef9d790fd231b": 1797695373.045736,
     "eb28c743fac1dc3d": 1797695373.045595,
@@ -2497,9 +2499,7 @@
     "50db386feb006ba7": 1796560159.6380026,
     "12660fbd8915182d": 1796560094.1418264,
     "38b25479dac2ca7f": 1796560094.1164734,
-    "7d880d40d532fa9c": 1796559781.7958355,
-    "145e7f625a72b87e": 1796559657.0814145,
-    "fed030aa8c4568f2": 1796559532.3987994
+    "7d880d40d532fa9c": 1796559781.7958355
   },
   "initialized": true,
   "v": 4,
@@ -4015,6 +4015,12 @@
       "source": "MiddleEasy",
       "ts": "2026-12-19T14:57:02+00:00",
       "cluster": "cd988ec5f29"
+    },
+    {
+      "t": "Colby Covington called out by promotion for not showing up with main event scrapped",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-19T15:00:00+00:00",
+      "cluster": "c98b334be2a"
     }
   ],
   "digest_items": [],
