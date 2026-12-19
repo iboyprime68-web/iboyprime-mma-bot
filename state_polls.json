@@ -2,13 +2,12 @@
   "v": 2,
   "cursor": 46,
   "staged_at": [
-    "2026-12-17T20:38:25.955427+00:00",
     "2026-12-18T15:51:04.898506+00:00",
     "2026-12-18T20:37:35.450830+00:00",
-    "2026-12-19T15:03:38.074372+00:00"
+    "2026-12-19T15:03:38.074372+00:00",
+    "2026-12-19T19:53:08.825895+00:00"
   ],
   "asked": [
-    "What is the most out of line thing a fighter has done outside the cage?",
     "What is the most absurd side job a UFC figure has actually taken?",
     "Who has the nastiest submissions in the game today?",
     "Kayla Harrison says she is the greatest female fighter of all time. Is she right?",
@@ -47,33 +46,34 @@
     "Jon Jones calls eye pokes his superpower. What is the most infuriating foul in UFC history?",
     "What is the greatest trilogy the sport has seen?",
     "Who is the coldest finisher under the brightest lights?",
-    "Which UFC record never gets broken?"
+    "Which UFC record never gets broken?",
+    "Colby Covington has pulled out of another main event. Who is the most unreliable fighter in the UFC right now?"
   ],
   "last_entry": {
-    "q": "Which UFC record never gets broken?",
+    "q": "Colby Covington has pulled out of another main event. Who is the most unreliable fighter in the UFC right now?",
     "type": "poll",
     "options": [
       {
-        "label": "Silva 16 straight",
-        "emoji": "🕷️",
+        "label": "Colby Covington",
+        "emoji": "🚪",
         "art": ""
       },
       {
-        "label": "Holloway volume",
-        "emoji": "📈",
+        "label": "Conor McGregor",
+        "emoji": "🥃",
         "art": ""
       },
       {
-        "label": "Jorge 5 seconds",
-        "emoji": "⚡",
+        "label": "Brock Lesnar",
+        "emoji": "🤼",
         "art": ""
       },
       {
-        "label": "Khabib undefeated",
-        "emoji": "🦅",
+        "label": "Other (comment below)",
+        "emoji": "🛎️",
         "art": ""
       }
     ],
-    "gag": "a banana in a mouthguard flexing on a podium, lit like a hero"
+    "gag": "A fighter's empty stool at weigh-ins, a tumbleweed rolling past the scale, dramatic spotlight"
   }
 }
