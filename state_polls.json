@@ -1,14 +1,13 @@
 {
   "v": 2,
-  "cursor": 45,
+  "cursor": 46,
   "staged_at": [
-    "2026-12-17T15:53:06.679349+00:00",
     "2026-12-17T20:38:25.955427+00:00",
     "2026-12-18T15:51:04.898506+00:00",
-    "2026-12-18T20:37:35.450830+00:00"
+    "2026-12-18T20:37:35.450830+00:00",
+    "2026-12-19T15:03:38.074372+00:00"
   ],
   "asked": [
-    "What is the most out-of-line thing a fighter has ever done outside the cage?",
     "What is the most out of line thing a fighter has done outside the cage?",
     "What is the most absurd side job a UFC figure has actually taken?",
     "Who has the nastiest submissions in the game today?",
@@ -47,33 +46,34 @@
     "What is the most devastating loss of a legend's prime in UFC history?",
     "Jon Jones calls eye pokes his superpower. What is the most infuriating foul in UFC history?",
     "What is the greatest trilogy the sport has seen?",
-    "Who is the coldest finisher under the brightest lights?"
+    "Who is the coldest finisher under the brightest lights?",
+    "Which UFC record never gets broken?"
   ],
   "last_entry": {
-    "q": "Who is the coldest finisher under the brightest lights?",
+    "q": "Which UFC record never gets broken?",
     "type": "poll",
     "options": [
       {
-        "label": "Ilia Topuria",
-        "emoji": "🥶",
+        "label": "Silva 16 straight",
+        "emoji": "🕷️",
         "art": ""
       },
       {
-        "label": "Alex Pereira",
-        "emoji": "🗿",
+        "label": "Holloway volume",
+        "emoji": "📈",
         "art": ""
       },
       {
-        "label": "Shavkat Rakhmonov",
-        "emoji": "🐴",
+        "label": "Jorge 5 seconds",
+        "emoji": "⚡",
         "art": ""
       },
       {
-        "label": "Kayla Harrison",
-        "emoji": "💪",
+        "label": "Khabib undefeated",
+        "emoji": "🦅",
         "art": ""
       }
     ],
-    "gag": "a hamster on a tiny weigh-in scale, sweating nervously under press lights"
+    "gag": "a banana in a mouthguard flexing on a podium, lit like a hero"
   }
 }
