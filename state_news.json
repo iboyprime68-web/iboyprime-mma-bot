@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0b0ccce116bee339": 1797775888.753769,
     "aa58f2080f6d8c34": 1797775862.8208537,
     "f45df6684883e6b0": 1797775862.7919984,
     "514b528bd60cb5c2": 1797775862.782703,
@@ -2498,8 +2499,7 @@
     "a98805d13b15613b": 1796700659.9179156,
     "f280e334f631ca30": 1796700589.9979854,
     "8406645ba506f208": 1796700522.0770483,
-    "deb66ebc2ba1e54c": 1796700453.5088272,
-    "ca33d5006d6a684d": 1796700385.0098166
+    "deb66ebc2ba1e54c": 1796700453.5088272
   },
   "initialized": true,
   "v": 4,
@@ -3817,6 +3817,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-20T06:07:36+00:00",
       "cluster": "ced8b1471e7"
+    },
+    {
+      "t": "Georges St-Pierre on the possibility of competing in RAF against Khabib Nurmagomedov",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-20T12:00:00+00:00",
+      "cluster": "cd4f912a083"
     }
   ],
   "digest_items": [],
