@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8bfa99f33c717997": 1797752790.1436884,
     "2e40816a51c24c6b": 1797752765.8017266,
     "5bb533251ab58f94": 1797752765.7793198,
     "a754593491723875": 1797734335.5832834,
@@ -2498,8 +2499,7 @@
     "4f8d9d8a7fd2cdc2": 1796698567.9192097,
     "f3b96f7a46357535": 1796698539.633472,
     "fa6784f86800f537": 1796698513.5608695,
-    "cff81ead68b64c58": 1796698487.7562907,
-    "d273ec77f6427a2d": 1796698487.737007
+    "cff81ead68b64c58": 1796698487.7562907
   },
   "initialized": true,
   "v": 4,
@@ -3853,6 +3853,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-20T00:30:30+00:00",
       "cluster": "ccb3ddcb2a9"
+    },
+    {
+      "t": "RAF 16 results: Sean O’Malley pulls off last-second victory over Marlon Moraes in wrestling debut",
+      "source": "MMA Fighting",
+      "ts": "2026-12-20T03:34:10+00:00",
+      "cluster": "c6edb27a2cf"
     }
   ],
   "digest_items": [],
