@@ -2,13 +2,12 @@
   "v": 2,
   "cursor": 46,
   "staged_at": [
-    "2026-12-18T15:51:04.898506+00:00",
     "2026-12-18T20:37:35.450830+00:00",
     "2026-12-19T15:03:38.074372+00:00",
-    "2026-12-19T19:53:08.825895+00:00"
+    "2026-12-19T19:53:08.825895+00:00",
+    "2026-12-20T15:19:28.878532+00:00"
   ],
   "asked": [
-    "What is the most absurd side job a UFC figure has actually taken?",
     "Who has the nastiest submissions in the game today?",
     "Kayla Harrison says she is the greatest female fighter of all time. Is she right?",
     "What is the funniest meltdown in UFC history?",
@@ -47,33 +46,34 @@
     "What is the greatest trilogy the sport has seen?",
     "Who is the coldest finisher under the brightest lights?",
     "Which UFC record never gets broken?",
-    "Colby Covington has pulled out of another main event. Who is the most unreliable fighter in the UFC right now?"
+    "Colby Covington has pulled out of another main event. Who is the most unreliable fighter in the UFC right now?",
+    "Khamzat Chimaev and Bo Nickal want active UFC fighters cleared to compete in grappling matches. Is that a good idea?"
   ],
   "last_entry": {
-    "q": "Colby Covington has pulled out of another main event. Who is the most unreliable fighter in the UFC right now?",
+    "q": "Khamzat Chimaev and Bo Nickal want active UFC fighters cleared to compete in grappling matches. Is that a good idea?",
     "type": "poll",
     "options": [
       {
-        "label": "Colby Covington",
-        "emoji": "🚪",
-        "art": ""
-      },
-      {
-        "label": "Conor McGregor",
-        "emoji": "🥃",
-        "art": ""
-      },
-      {
-        "label": "Brock Lesnar",
+        "label": "Yes, let them grapple",
         "emoji": "🤼",
-        "art": ""
+        "art": "Two grapplers locked up on a mat under a single spotlight, empty arena behind them"
+      },
+      {
+        "label": "No, too risky",
+        "emoji": "🚫",
+        "art": "A fighter's signed bout agreement torn in half on a dark table, spotlight on the tear"
+      },
+      {
+        "label": "Only for title contenders",
+        "emoji": "🏆",
+        "art": "A title belt resting on a grappling mat beside a stopwatch, dramatic side lighting"
       },
       {
         "label": "Other (comment below)",
-        "emoji": "🛎️",
-        "art": ""
+        "emoji": "🤔",
+        "art": "A confused octopus in a tiny singlet trying to tap out on a wrestling mat"
       }
     ],
-    "gag": "A fighter's empty stool at weigh-ins, a tumbleweed rolling past the scale, dramatic spotlight"
+    "gag": "A confused octopus in a tiny singlet trying to tap out on a wrestling mat"
   }
 }
