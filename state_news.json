@@ -3940,7 +3940,6 @@
     0
   ],
   "yt_eval": [
-    "106c0323-442b-39e5-8c05-056d4254e3ef",
     "067a85e7-b1e8-3c59-8b70-992be60f27c3",
     "e6cd9dea-5475-3e26-af60-69861e63b665",
     "CBMizAFBVV95cUxPUldTSF84MkhlaFdVdVl1ZmNpZFIxUkxfeTJRYzJMSURpUFQxbXJDYnUxS3RuWGFwTWUwaThtMmdIMEFvQzE3V2NMZlN6T2ZoSDZTRTdFcXQzNkhwY3Y4bk5naEJEXzJHbFFYSV8wM05xYllRdTdLbkZ3bndKTnJMWEdQdzI0dDhkNkRvc1VienJSQ2dUcUUtbGNFZlFHVVNRRXA2VU9UZTBGQzQzVURrcGdwTzBhVkNscVhtM0IxVUlTbmZoZmFoeV9mR0k",
@@ -5439,26 +5438,17 @@
     "CBMihgFBVV95cUxOZ2o3eEFscGNjSm9TY041akxXbWpSaG82TkJHY1ZsVmtmbk1WNmpXaGM0c05NY244TEROLXdrSFFDT0wxSUlWVFR3MFR5aTZIUUFlT0d5dXhtT2c0NU9iREhjMkhERDdnUHV6UXczLXJRcHlTejhhUFNhMEFHN2xnUUQ4R3NNUQ",
     "CBMiiwFBVV95cUxPNEFaTkZ0S21NaGtxTDNEN2ZQR1BLSFVlaC1RSFlVSGhNMVZYUjNrVG50Z3o5Y1JKWnpvQjVwYzN0R0ZtTzQyMmFXRHB4SGdrRzgwTy04S3ZwVlN0YUxJNzVETE5WWTN1OTB0ZnAzNTl2V0NaaXdnTUtOYWxUdGp6NUhodENBb1BTNlhR",
     "CBMioAFBVV95cUxNR2R4ZU1aWk0yUE4wYjZTQmRUOVI2RjJuT2RyREtWS3ZsNG1mVUZ4eUhwQ0ZvanRzVFp3RUZaUzllRFdjTWV5YU1kbmN0UFVQeU5pSWMtUC1KTjllY01LbEhSMURaU01GUlVYc0Z3LWVDamlLN0ttMXU2clZsdnhNSHl3bnJKa01iTTZqdDlNUjUwMi0tRXlnYWZXYzUxeUxC",
-    "CBMiakFVX3lxTE0wbWZIdEtrTjctTUFIa1locWdTSmg2VG1UZjVmTFZFZi1vNElwaTNSeXRPT1VORWlWbGVteFlIa21WblAweHliazRLcDZBSEUxOTZ1aEFaOFd6RVZRaGtkSkUwMV9TZmRLMWc"
+    "CBMiakFVX3lxTE0wbWZIdEtrTjctTUFIa1locWdTSmg2VG1UZjVmTFZFZi1vNElwaTNSeXRPT1VORWlWbGVteFlIa21WblAweHliazRLcDZBSEUxOTZ1aEFaOFd6RVZRaGtkSkUwMV9TZmRLMWc",
+    "CBMiyAFBVV95cUxPSVNna2xfV2FWblpsbXhwTXNkaWpQNGJQODZvdzU4Wk9CbWRRVnVJU1F4aHJoWEstTDE4ZThxNEp6U0lCd0VpTjVucVdzbzU4OG1Qd0lrZjZaWTUxVHZvMS1oZUFUR1lfRTA4WHdXWThTMHhRWXA5U2c5X09CaEdncFRpdWxadE81NHlNRWVWcHV2MkM3ZVgzQzdWeExxQ194dUpWOVN3RUlZU1E1eWhSWmRhV2xZRjZ1Y0Y3Zm1UeXNEZ2NWN05pbA"
   ],
   "daily": {
     "d": "2026-12-20",
-    "ai": 84,
-    "staged": 1,
+    "ai": 86,
+    "staged": 2,
     "prio": 0,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-26T18:35:09.421331+00:00",
-      "t": "MMA pound-for-pound rankings (Oct. 2026): Alexander Volkanovski, Petr Yan leave voters with an impossible choice",
-      "names": [
-        "oct",
-        "volkanovski",
-        "yan"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-27T04:00:36.237996+00:00",
       "t": "Khamzat Chimaev says he will chase Sean Strickland across weight divisions: ‘Wherever he goes’",
@@ -6792,6 +6782,15 @@
         "albazi"
       ],
       "img": "wash"
+    },
+    {
+      "ts": "2026-12-20T19:26:59.916517+00:00",
+      "t": "‘He's old, bro’: Jean Silva takes a cheeky shot at Alexander Volkanovski while calling for title fight",
+      "names": [
+        "silva",
+        "volkanovski"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
