@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7dcd72e5e13a17ac": 1797776147.3608139,
     "b89bbfddcf68a9f1": 1797776121.6949303,
     "6a6a62dd1fdd142b": 1797776121.6738422,
     "d3c2147c3c2537d7": 1797776121.6735582,
@@ -2498,8 +2499,7 @@
     "4262f0adc85c9d53": 1796701077.4162512,
     "d4d437faaf6ca1ad": 1796701008.7996905,
     "38d36a4b58c07545": 1796701008.783097,
-    "57ca2aa61abb0b7c": 1796701008.7813432,
-    "a8865de94fb7d80f": 1796700940.633967
+    "57ca2aa61abb0b7c": 1796701008.7813432
   },
   "initialized": true,
   "v": 4,
@@ -3859,6 +3859,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-20T13:49:17+00:00",
       "cluster": "c68170e02d4"
+    },
+    {
+      "t": "ACBJJ 24 fight card, start time, date and location &#124; Volkov vs. Malykhin",
+      "source": "MMA Mania",
+      "ts": "2026-12-20T05:36:10+00:00",
+      "cluster": "c9a62a90ae1"
     }
   ],
   "digest_items": [],
