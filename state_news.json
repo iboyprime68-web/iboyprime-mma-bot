@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ebcba475781c6e31": 1797830297.313713,
     "0500523bbe2783e7": 1797830233.648074,
     "ffbabb2735e3dd40": 1797830233.646612,
     "8576cf42b54a4ed5": 1797830102.8029387,
@@ -2498,8 +2499,7 @@
     "f6c0c86391453ce8": 1796820341.56628,
     "d2efe80762ec1fa7": 1796820341.5595436,
     "ff940ee0682a417b": 1796820274.042742,
-    "e47fbc4fdec3733d": 1796820206.6743333,
-    "4c0e253e6bc89036": 1796820206.6666543
+    "e47fbc4fdec3733d": 1796820206.6743333
   },
   "initialized": true,
   "v": 4,
@@ -3841,6 +3841,12 @@
       "source": "MiddleEasy",
       "ts": "2026-12-21T05:11:14+00:00",
       "cluster": "cf25ba65858"
+    },
+    {
+      "t": "Merab Dvalishvili says Sean O’Malley asked him for advice before RAF 16",
+      "source": "Sherdog",
+      "ts": "2026-12-21T02:18:33+00:00",
+      "cluster": "c723ca6f06d"
     }
   ],
   "digest_items": [],
