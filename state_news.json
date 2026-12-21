@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0fa5da0e9bbf6b14": 1797858199.5630782,
     "faeab510348a775b": 1797858074.6352394,
     "f07873082c3526dd": 1797858074.6348517,
     "19d811eca0e9cb23": 1797858074.6333246,
@@ -2498,8 +2499,7 @@
     "debab0fe3edb9aac": 1796875181.6344686,
     "9eda886dc94d46db": 1796875156.1468775,
     "41658c49fd3d210f": 1796875130.2257009,
-    "2a7e0421921e880e": 1796875130.2029338,
-    "ad6b8df103edc1ce": 1796822499.6376998
+    "2a7e0421921e880e": 1796875130.2029338
   },
   "initialized": true,
   "v": 4,
@@ -2545,12 +2545,6 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-19T15:00:58+00:00",
       "cluster": "c91253a7815"
-    },
-    {
-      "t": "Devin Haney vs. Liam Paro start time, full fight card details on DAZN PPV",
-      "source": "MMA Mania",
-      "ts": "2026-12-19T13:02:14+00:00",
-      "cluster": "c0851b7654d"
     },
     {
       "t": "Luciano Pereira vs Mauricio Partida Prediction | UFC",
@@ -3847,6 +3841,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-21T05:30:22+00:00",
       "cluster": "cc6342d9ee3"
+    },
+    {
+      "t": "Dana White reacts after being named as promoter and producer for Naoya Inoue's Netflix card",
+      "source": "www.hitc.com",
+      "ts": "2026-12-21T12:58:33+00:00",
+      "cluster": "cc6d0b20633"
     }
   ],
   "digest_items": [],
