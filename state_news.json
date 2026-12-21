@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e8fcd68c99905e58": 1797889355.341136,
     "a65ee389e5591393": 1797889288.2547774,
     "f92c7513df762e71": 1797889210.9068718,
     "7fba2dad9d871f49": 1797889142.9735343,
@@ -2498,8 +2499,7 @@
     "10f58e6ceef8024b": 1796876403.421809,
     "f081ed9635a3d4e5": 1796876403.4043138,
     "066ce181afcd1bf6": 1796876356.9436295,
-    "5ba3279b0d831a9b": 1796876286.504829,
-    "01fba428fa8c53da": 1796876219.5080054
+    "5ba3279b0d831a9b": 1796876286.504829
   },
   "initialized": true,
   "v": 4,
@@ -3685,6 +3685,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-21T20:17:29+00:00",
       "cluster": "c5fd189bbc5"
+    },
+    {
+      "t": "Aljamain Sterling Plans MRI After Injury in RAF 16 Loss to Juan Archuleta",
+      "source": "FightBook MMA",
+      "ts": "2026-12-21T20:45:49+00:00",
+      "cluster": "cbd7a87728e"
     }
   ],
   "digest_items": [],
