@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4fba2e476b69c317": 1797888812.941365,
     "c717ae5df1850717": 1797888787.3083076,
     "b4e0d63726c1c0af": 1797888761.4239757,
     "cdf91767045f6c80": 1797888761.4061043,
@@ -2498,8 +2499,7 @@
     "6c86e4039e55cbe4": 1796875798.058407,
     "9d8c0b08df6c527a": 1796875772.1458187,
     "fe7af143f223d2e7": 1796875731.0763748,
-    "63fcdda3275a4873": 1796875706.0472898,
-    "88ad92f6c590e57c": 1796875706.0314815
+    "63fcdda3275a4873": 1796875706.0472898
   },
   "initialized": true,
   "v": 4,
@@ -3601,6 +3601,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-21T14:00:00+00:00",
       "cluster": "cf203904742"
+    },
+    {
+      "t": "Alexander Volkov disputes decision defeat to Anatoly Malykhin in grappling title match",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-21T15:00:00+00:00",
+      "cluster": "ca5a3d3ec9f"
     }
   ],
   "digest_items": [],
