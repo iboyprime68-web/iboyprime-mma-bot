@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5ea44740a25b84bc": 1797889381.1521947,
     "e8fcd68c99905e58": 1797889355.341136,
     "a65ee389e5591393": 1797889288.2547774,
     "f92c7513df762e71": 1797889210.9068718,
@@ -2498,8 +2499,7 @@
     "7c2efa661d9e501d": 1796876403.4384108,
     "10f58e6ceef8024b": 1796876403.421809,
     "f081ed9635a3d4e5": 1796876403.4043138,
-    "066ce181afcd1bf6": 1796876356.9436295,
-    "5ba3279b0d831a9b": 1796876286.504829
+    "066ce181afcd1bf6": 1796876356.9436295
   },
   "initialized": true,
   "v": 4,
@@ -3691,6 +3691,12 @@
       "source": "FightBook MMA",
       "ts": "2026-12-21T20:45:49+00:00",
       "cluster": "cbd7a87728e"
+    },
+    {
+      "t": "‘Can't stop this!‘ Floyd Mayweather announces January Bangkok fight amidst legal issues",
+      "source": "MMA Mania",
+      "ts": "2026-12-21T13:38:24+00:00",
+      "cluster": "c25082ec318"
     }
   ],
   "digest_items": [],
