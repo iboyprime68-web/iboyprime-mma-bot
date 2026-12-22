@@ -1,5 +1,7 @@
 {
   "seen": {
+    "dcc346fc44fe5510": 1797966843.28048,
+    "25df978ff8d060dc": 1797966843.26466,
     "65fe1fbbdb02c105": 1797966797.1285224,
     "c0584b2c9a73b5ef": 1797966772.521173,
     "d102395295102fc5": 1797966772.5055194,
@@ -2497,9 +2499,7 @@
     "ad8be9f9c4796487": 1796984745.5380335,
     "8c386d021ed3ec9f": 1796984745.5333655,
     "5ba977f70e87de80": 1796984679.678302,
-    "3be59f7d44d2240b": 1796984614.431939,
-    "666bfb6f66d51573": 1796984568.9183998,
-    "c2f8aaa50adac0a1": 1796984568.9016292
+    "3be59f7d44d2240b": 1796984614.431939
   },
   "initialized": true,
   "v": 4,
@@ -2509,18 +2509,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-20T19:18:53+00:00",
       "cluster": "c9809b950ec"
-    },
-    {
-      "t": "Georges St-Pierre Says No to Khabib Fight in MMA at 45",
-      "source": "MMA Sucka",
-      "ts": "2026-12-20T19:13:48+00:00",
-      "cluster": "c94b877308d"
-    },
-    {
-      "t": "'GSP' Says Islam Makhachev is Already in the GOAT Discussion",
-      "source": "MMA Sucka",
-      "ts": "2026-12-20T19:13:53+00:00",
-      "cluster": "ccead5bc5fa"
     },
     {
       "t": "Chimaev Beats Rashad Evans in 42 Seconds at RAF 16",
@@ -3607,6 +3595,12 @@
       "source": "MMA Mania",
       "ts": "2026-12-22T13:45:14+00:00",
       "cluster": "c4b6aed31b3"
+    },
+    {
+      "t": "Manel Kape Shares Who He'd Face Next if he Wins at 336",
+      "source": "MMA Sucka",
+      "ts": "2026-12-22T18:23:54+00:00",
+      "cluster": "c4bb6e9bf50"
     }
   ],
   "digest_items": [],
