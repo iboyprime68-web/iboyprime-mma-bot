@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1832cfe4d17949da": 1797909006.842325,
     "2359ce328c4bed52": 1797908981.3862238,
     "a03a2cec6bc6c3ea": 1797908981.3801649,
     "cdb7be45aae98eba": 1797908956.453222,
@@ -2498,8 +2499,7 @@
     "c35cbe11607fcc8c": 1796930735.6204262,
     "cc4c8a2851b941d2": 1796930711.095573,
     "785e1ebb4e54439d": 1796930686.432868,
-    "7f2781e4d3cab794": 1796930660.3802545,
-    "ddeb325431bbfa5c": 1796930635.3856282
+    "7f2781e4d3cab794": 1796930660.3802545
   },
   "initialized": true,
   "v": 4,
@@ -3571,6 +3571,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-21T23:00:55+00:00",
       "cluster": "c37d118b2ea"
+    },
+    {
+      "t": "Dana White reveals Fedor Emelianenko turned down massive eight-figure Brock Lesnar fight deal",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-22T02:30:00+00:00",
+      "cluster": "c41d869eaf1"
     }
   ],
   "digest_items": [],
