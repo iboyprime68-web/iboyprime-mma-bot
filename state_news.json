@@ -1,5 +1,6 @@
 {
   "seen": {
+    "57afa3ac0d9539a6": 1797966370.2749846,
     "fdaabf36baba7835": 1797966303.5775065,
     "2915682ec87cefcb": 1797966236.3585134,
     "3af9e65978ce9e4e": 1797966170.459963,
@@ -2498,8 +2499,7 @@
     "e49c5938a155a62a": 1796984337.1552246,
     "2154907be1ee32f3": 1796984271.894722,
     "8d80df32eb412e0f": 1796984246.4740937,
-    "93759a81dce3b875": 1796984201.4993541,
-    "7cb52f4962204dfe": 1796984135.2867992
+    "93759a81dce3b875": 1796984201.4993541
   },
   "initialized": true,
   "v": 4,
@@ -3565,6 +3565,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-22T14:43:27+00:00",
       "cluster": "c3dc90a228e"
+    },
+    {
+      "t": "UFC legend: If Justin Gaethje doesn't retire, he should fight Conor McGregor",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-22T15:01:19+00:00",
+      "cluster": "c2047abfc66"
     }
   ],
   "digest_items": [],
