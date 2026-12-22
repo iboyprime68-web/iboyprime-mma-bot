@@ -1,5 +1,7 @@
 {
   "seen": {
+    "7614f3d0982c0e2f": 1797968045.438259,
+    "f42dacc9f6967dbf": 1797968045.4186778,
     "c4ab35331ccfe775": 1797967978.577784,
     "e89c9ea74d6247b6": 1797967912.1854966,
     "ba81e135513031af": 1797967912.1667197,
@@ -2497,9 +2499,7 @@
     "7af6e17e3273649a": 1796986142.3038073,
     "46172cab7e872637": 1796986109.7761176,
     "cedeb018f0f2ae40": 1796986043.9990163,
-    "fb7a8f38d6c11ada": 1796985977.854556,
-    "bff759c583c8b9ef": 1796985912.5180945,
-    "421d57ad558faf4b": 1796985847.048842
+    "fb7a8f38d6c11ada": 1796985977.854556
   },
   "initialized": true,
   "v": 4,
@@ -3673,6 +3673,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-22T19:14:38+00:00",
       "cluster": "c9111dc5087"
+    },
+    {
+      "t": "Dana White Shares 'Goofy Movie' Detail From Infamous Khabib Nurmagomedov-Conor McGregor Brawl",
+      "source": "NY Fights",
+      "ts": "2026-12-22T19:16:51+00:00",
+      "cluster": "c5d6cd8c5a6"
     }
   ],
   "digest_items": [],
