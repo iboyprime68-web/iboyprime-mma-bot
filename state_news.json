@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e72a94ca477c7178": 1797967386.425333,
     "52e7eafefb16de3d": 1797967320.4158056,
     "31b955368c4756a7": 1797967253.536468,
     "2d6165c0428f2f74": 1797967253.529118,
@@ -2498,8 +2499,7 @@
     "85eb3cc5a146b6ae": 1796985293.735092,
     "57f4c5d959525439": 1796985228.6426213,
     "b17fe28716d79ba6": 1796985195.597931,
-    "a414f85fe971cb13": 1796985195.578633,
-    "a3c4fbe1d8083793": 1796985151.2589364
+    "a414f85fe971cb13": 1796985195.578633
   },
   "initialized": true,
   "v": 4,
@@ -3619,6 +3619,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-22T18:38:05+00:00",
       "cluster": "ce25ae9e084"
+    },
+    {
+      "t": "UFC Referee Marc Goddard Reacts to Brendan Schaub's Viral Rant about In-Cage Officials",
+      "source": "MMA Sucka",
+      "ts": "2026-12-22T18:38:58+00:00",
+      "cluster": "cdddf63f4c5"
     }
   ],
   "digest_items": [],
