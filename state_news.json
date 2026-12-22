@@ -1,5 +1,6 @@
 {
   "seen": {
+    "fdaabf36baba7835": 1797966303.5775065,
     "2915682ec87cefcb": 1797966236.3585134,
     "3af9e65978ce9e4e": 1797966170.459963,
     "b2f868a64fb5906b": 1797966142.1197968,
@@ -2498,8 +2499,7 @@
     "2154907be1ee32f3": 1796984271.894722,
     "8d80df32eb412e0f": 1796984246.4740937,
     "93759a81dce3b875": 1796984201.4993541,
-    "7cb52f4962204dfe": 1796984135.2867992,
-    "fd069f16434bec7c": 1796984135.2745733
+    "7cb52f4962204dfe": 1796984135.2867992
   },
   "initialized": true,
   "v": 4,
@@ -3559,6 +3559,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-22T14:00:47+00:00",
       "cluster": "c57dec72bd7"
+    },
+    {
+      "t": "UFC Star Set for Grappling Match Weeks After Withdrawing From UFC Main Event Fight",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-22T14:43:27+00:00",
+      "cluster": "c3dc90a228e"
     }
   ],
   "digest_items": [],
