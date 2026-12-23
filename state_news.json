@@ -1,5 +1,6 @@
 {
   "seen": {
+    "33c189d177bc0708": 1798005574.4686372,
     "f223551f8de0602d": 1798005506.8916543,
     "4b598c0ed2f30194": 1798004877.5449076,
     "69131bdea9546b0c": 1798004877.5260677,
@@ -2498,8 +2499,7 @@
     "6cb7124644d88173": 1797047885.4317546,
     "e31fb78d40343b00": 1797047885.4281116,
     "891a9435148afc52": 1797047885.4266953,
-    "7a81e2c73901edc1": 1797047885.4265134,
-    "89c9f368ebe038fa": 1797047885.4250293
+    "7a81e2c73901edc1": 1797047885.4265134
   },
   "initialized": true,
   "v": 4,
@@ -3757,6 +3757,12 @@
       "source": "NDTV Sports",
       "ts": "2026-12-23T05:49:53+00:00",
       "cluster": "cfe3639193e"
+    },
+    {
+      "t": "UFC Vets Derek Brunson and Anthony Smith Scheduled for Bare Knuckle Fight in Conor McGregor’s Promotion",
+      "source": "EssentiallySports",
+      "ts": "2026-12-23T05:53:00+00:00",
+      "cluster": "c9eea110043"
     }
   ],
   "digest_items": [],
