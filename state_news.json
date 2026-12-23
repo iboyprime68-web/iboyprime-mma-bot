@@ -1,5 +1,6 @@
 {
   "seen": {
+    "535e761b177c7e04": 1798003613.7067552,
     "d5c3ab6c1e69987e": 1798003587.0771718,
     "8e92e68819447010": 1798003587.0588715,
     "b0d6eedffe72a9fb": 1798003560.7036622,
@@ -2498,8 +2499,7 @@
     "b441984fa1d55cb7": 1797047252.5550733,
     "dda4fb170a3a263b": 1797047206.6627843,
     "e851e865aacb4e90": 1797047206.6556158,
-    "e2d66d53867c27ca": 1797047140.0217874,
-    "f1d72de772bb145c": 1797047140.0052178
+    "e2d66d53867c27ca": 1797047140.0217874
   },
   "initialized": true,
   "v": 4,
@@ -3661,6 +3661,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-23T01:00:30+00:00",
       "cluster": "cb37de141ae"
+    },
+    {
+      "t": "Sean Strickland’s former foe backs him to retain UFC title after incorrectly predicting his decline",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-23T04:00:00+00:00",
+      "cluster": "c8b3f92c5d0"
     }
   ],
   "digest_items": [],
