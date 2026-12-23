@@ -3958,7 +3958,6 @@
     0
   ],
   "yt_eval": [
-    "https://bloodyelbow.com/?p=345375",
     "https://bloodyelbow.com/?p=345440",
     "d819707b-1774-307c-b81a-616536a4a3da",
     "https://bloodyelbow.com/?p=345445",
@@ -5457,29 +5456,17 @@
     "CBMiyAFBVV95cUxOa203R2xKREhyajRwV195T3J0Z2RLX1MzZWlVQTYxVmlWZnVrdWxsekw3a2JUdkxqTW9aTWxOUllzREU5d1ZvXy0yUi1aRXJOWFNLNVR4ZUFYcDl2amtocnZwOVFrdVlybUdsRXlRdlVsTGI0NmFvbUUxdHpEU2s5Qks4YlVxYWh1SXlWXzZyQkpLb0c1bE1YaEE3cUZ3UE90MkVnOGcxNGdPM2hFQUd1a3F1UW1FaUNid3lNaVN0blEySGFwM1RRcA",
     "CBMipwFBVV95cUxQVXZTNDJaX1lqR1Z6MmRCMG96UGROaXdBSzh0QmRqOHM4b2NiQVRYenFiWVdjSUJaalczR1FIdnBtYlB4TGFlNF82UmFlczdBMF8wNmdkaXdHbWtZWkxtTy1tSGJPalZjZUR0SU9laVQxenRDQnRPdWFMTjJlRk9aM2dnRERwSVNwSGFNbU81TnRCcHNOZ3BkREphNDVHQWdnR2hhcTdoZw",
     "CBMixgFBVV95cUxNTG8zUEduQlJFUGYzZHlqY05CdmxNMURnaDVPSGJrZHpWOUoyZExtX3pfQ1dnWlIzQzROV3pBWGtoWHlFUFZrd2FuX25YclBudUZ3cC1FZ0tnT1Eydmk5d3JHZHFmdFV0dlo2ZTNQNHYzdEI3QXVROHpsM2R0UGpJTTF3MVlzZEUzOTA4Mm1oZ3J0anpQRHlhcFE0WnBXM0dsVGxVWkREbmdkaS15ejFFU3M1Y1dEa2JwTFJiaFFNQm4tMVd1eXc",
-    "CBMifkFVX3lxTE1UcjZrbGtfUEYtdkNFbjdWSzdiM0hpWE1zRXJGMlpDd0s1blNvc2ZwRDRqX0VZX2dlbml4UHFtZV9RYi1YWjM4LUd3Z09tVFhPQTN4MnBnVTRBREVORXNuVmEzSy11eDBLeHhoYlgyY3F4WmFJcVh0bkdjRDJuZw"
+    "CBMifkFVX3lxTE1UcjZrbGtfUEYtdkNFbjdWSzdiM0hpWE1zRXJGMlpDd0s1blNvc2ZwRDRqX0VZX2dlbml4UHFtZV9RYi1YWjM4LUd3Z09tVFhPQTN4MnBnVTRBREVORXNuVmEzSy11eDBLeHhoYlgyY3F4WmFJcVh0bkdjRDJuZw",
+    "CBMixwFBVV95cUxQSUFrTUItWjRCYXRCdXdTa3kwNWhJY25uNGJvc2FLRlRuanBsY2dkekNxazItaDFYMkdZY1ZKY2xfNk1uZmZ1Y2VRbVMxMDVQMk5HMjU2bXdINlNEcEZmb3pwQi1ZUnB0dzg2V05sbDZ1T0NfYmp4ZkxpeHljd25QQ1VpUzlSdXBTYjJxS1JJSXlmbFcwUDREZUxCaVVQQ05lVDY5RzBhSmpJUENIdEJPRmRicDAyNF9DT2hIWHNLbUt1TnBRWVQw"
   ],
   "daily": {
     "d": "2026-12-23",
-    "ai": 113,
+    "ai": 115,
     "staged": 1,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-28T14:01:19.912264+00:00",
-      "t": "Amanda Serrano retirement fight set for Jan. 9 boxing event in San Juan",
-      "names": [
-        "serrano",
-        "jan",
-        "san",
-        "juan",
-        "walk",
-        "january"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-28T20:50:23.922853+00:00",
       "t": "Ex-UFC Champion Israel Adesanya Teases Rumored Return Fight for UFC Saudi Arabia",
@@ -6804,6 +6791,14 @@
         "silva"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-12-23T20:26:12.224071+00:00",
+      "t": "Sean Strickland admits he’s unmotivated to train for UFC 337 title defense due to pay dispute",
+      "names": [
+        "strickland"
+      ],
+      "img": "wash"
     }
   ],
   "seed_pending": [],
@@ -6956,15 +6951,15 @@
     "57535d088ffba613": 1796933162.3494742,
     "b93f031ed6a9397a": 1797151211.737911,
     "77936d40c28d5ee8": 1797339840.3061032,
-    "d32d792420ddc999": 1797677563.8478575
+    "d32d792420ddc999": 1797677563.8478575,
+    "3e6d6f569fba2d93": 1798057581.8608832
   },
   "pinged_titles": [
     [
-      "Khamzat Chimaev Goes Off on RAF Heavyweight Champion and Throws Fight Offer After Verbal Confrontation",
-      1797677563.8478575,
+      "Sean Strickland admits he’s unmotivated to train for UFC 337 title defense due to pay dispute",
+      1798057581.8608832,
       [
-        "chimaev",
-        "confrontation"
+        "strickland"
       ]
     ]
   ]
