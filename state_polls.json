@@ -1,14 +1,13 @@
 {
   "v": 2,
-  "cursor": 46,
+  "cursor": 47,
   "staged_at": [
-    "2026-12-20T15:19:28.878532+00:00",
     "2026-12-20T20:10:33.296346+00:00",
     "2026-12-21T19:13:12.636775+00:00",
-    "2026-12-22T16:57:53.827324+00:00"
+    "2026-12-22T16:57:53.827324+00:00",
+    "2026-12-23T16:43:43.494415+00:00"
   ],
   "asked": [
-    "What is the biggest judging robbery in UFC history?",
     "Kevin Holland admits he intentionally fouled an opponent. What is the most cowardly act in UFC history?",
     "Kayla Harrison just took the pound for pound top spot. Who is the most dangerous fighter in the UFC right now?",
     "What is the worst commentary bias moment in UFC history?",
@@ -47,33 +46,34 @@
     "Khamzat Chimaev and Bo Nickal want active UFC fighters cleared to compete in grappling matches. Is that a good idea?",
     "Khamzat Chimaev says he doesn't understand why active UFC fighters can't compete in grappling events like RAF. I don't see the problem either. Grappling takes less damage than a hard sparring round, and the UFC could control the matchups and the pay. Do you want to see active UFC fighters cleared to grapple between camps, or should the UFC keep saying no? Comment below.",
     "GSP says Islam Makhachev is already in the GOAT discussion. Who is the greatest lightweight in UFC history?",
-    "Who is the greatest lightweight in UFC history?"
+    "Who is the greatest lightweight in UFC history?",
+    "Whose fans are the most delusional?"
   ],
   "last_entry": {
-    "q": "Who is the greatest lightweight in UFC history?",
+    "q": "Whose fans are the most delusional?",
     "type": "poll",
     "options": [
       {
-        "label": "Khabib Nurmagomedov",
+        "label": "Conor fans",
+        "emoji": "🍀",
+        "art": ""
+      },
+      {
+        "label": "Izzy fans",
+        "emoji": "🎭",
+        "art": ""
+      },
+      {
+        "label": "Khabib fans",
         "emoji": "🦅",
         "art": ""
       },
       {
-        "label": "Islam Makhachev",
-        "emoji": "👑",
-        "art": ""
-      },
-      {
-        "label": "BJ Penn",
-        "emoji": "🥊",
-        "art": ""
-      },
-      {
-        "label": "Other (comment below)",
-        "emoji": "🤔",
+        "label": "Jones fans",
+        "emoji": "🐐",
         "art": ""
       }
     ],
-    "gag": "A giant octagon-shaped birthday cake with 1,000 candles and one very tired eagle blowing them out"
+    "gag": "a hamster on a tiny weigh-in scale, sweating nervously under press lights"
   }
 }
