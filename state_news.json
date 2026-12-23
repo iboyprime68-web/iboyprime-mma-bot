@@ -1,5 +1,7 @@
 {
   "seen": {
+    "d5c3ab6c1e69987e": 1798003587.0771718,
+    "8e92e68819447010": 1798003587.0588715,
     "b0d6eedffe72a9fb": 1798003560.7036622,
     "fb1c8716051b1d7f": 1798003525.4846842,
     "dbf00caecf0c23e3": 1798003525.4597309,
@@ -2497,9 +2499,7 @@
     "dda4fb170a3a263b": 1797047206.6627843,
     "e851e865aacb4e90": 1797047206.6556158,
     "e2d66d53867c27ca": 1797047140.0217874,
-    "f1d72de772bb145c": 1797047140.0052178,
-    "b115c92fb4e3ebeb": 1797047072.3321629,
-    "f30c497dd1006a76": 1797047005.3792439
+    "f1d72de772bb145c": 1797047140.0052178
   },
   "initialized": true,
   "v": 4,
@@ -3655,6 +3655,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-23T02:00:00+00:00",
       "cluster": "c0fe316df2b"
+    },
+    {
+      "t": "Analysts break down 'nasty and violent' Jorge Masvidal vs. Mike Perry fight at UFC 337",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-23T01:00:30+00:00",
+      "cluster": "cb37de141ae"
     }
   ],
   "digest_items": [],
