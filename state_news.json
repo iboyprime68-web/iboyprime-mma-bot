@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b0d6eedffe72a9fb": 1798003560.7036622,
     "fb1c8716051b1d7f": 1798003525.4846842,
     "dbf00caecf0c23e3": 1798003525.4597309,
     "5dbaca1d5a8f7753": 1797986281.9878302,
@@ -2498,8 +2499,7 @@
     "e2d66d53867c27ca": 1797047140.0217874,
     "f1d72de772bb145c": 1797047140.0052178,
     "b115c92fb4e3ebeb": 1797047072.3321629,
-    "f30c497dd1006a76": 1797047005.3792439,
-    "cbccde8e695ed211": 1797047005.3623128
+    "f30c497dd1006a76": 1797047005.3792439
   },
   "initialized": true,
   "v": 4,
@@ -3649,6 +3649,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-23T00:10:08+00:00",
       "cluster": "ccd40fdb24a"
+    },
+    {
+      "t": "Conor McGregor beats up former PFL star in newly-released training footage",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-23T02:00:00+00:00",
+      "cluster": "c0fe316df2b"
     }
   ],
   "digest_items": [],
