@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3a38374a509dcd95": 1798056037.8688471,
     "0f7505ba63a37fd3": 1798055993.7877488,
     "f678fc8b7a5bc66f": 1798055927.7127206,
     "136c7f2281cdd794": 1798055862.4265485,
@@ -2498,8 +2499,7 @@
     "8de2925368f1a5c0": 1797105763.8950143,
     "5a78cccdfe40ccbf": 1797105697.127762,
     "aa174c55adaf999a": 1797105697.1160867,
-    "e71064d887c599c3": 1797105670.7888982,
-    "318ebd2ae3e270b3": 1797105645.490114
+    "e71064d887c599c3": 1797105670.7888982
   },
   "initialized": true,
   "v": 4,
@@ -2647,12 +2647,6 @@
       "source": "BJPenn.com",
       "ts": "2026-12-21T22:19:37+00:00",
       "cluster": "c01be1ca8e8"
-    },
-    {
-      "t": "UFC Champion Alexander Volkanovski Gets Harsh Ultimatum for UFC Future",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-21T20:00:03+00:00",
-      "cluster": "ca816e26700"
     },
     {
       "t": "UFC star Ailin Perez twerks after opponent suffers sudden match-ending injury",
@@ -3841,12 +3835,18 @@
       "source": "Sports Illustrated",
       "ts": "2026-12-23T19:05:50+00:00",
       "cluster": "cd905ac7a61"
+    },
+    {
+      "t": "Ex-UFC signee Ahmad Hassanzada convicted on child sexual assault charges in California",
+      "source": "MMA Fighting",
+      "ts": "2026-12-23T18:31:52+00:00",
+      "cluster": "c5e960043f7"
     }
   ],
   "digest_items": [],
   "digest_last": "2026-09-02 21:30",
   "hour": [
-    "2026-12-23T19",
+    "2026-12-23T20",
     0
   ],
   "yt_eval": [
