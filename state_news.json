@@ -1,5 +1,8 @@
 {
   "seen": {
+    "b0cad37c5e54d04f": 1798057061.1207438,
+    "c27705b21bbc97df": 1798057061.1066773,
+    "a2abff2505750d14": 1798057061.1044946,
     "8d45b95311a33aa0": 1798056995.6529396,
     "c77404f9d13d7705": 1798056930.0045798,
     "0ac8f4a992c6ebb0": 1798056929.9891603,
@@ -2496,10 +2499,7 @@
     "c677c9fa8da3058b": 1797150409.1216018,
     "29bd240e1878f499": 1797150409.1161091,
     "66596bff54a59624": 1797150384.639959,
-    "c8cd4d08bc081d4c": 1797150384.6289842,
-    "baac8cb76c46422b": 1797150384.6266625,
-    "671e9be96ec12b0a": 1797150384.624362,
-    "e197167859045573": 1797150359.8811686
+    "c8cd4d08bc081d4c": 1797150384.6289842
   },
   "initialized": true,
   "v": 4,
@@ -2509,12 +2509,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-21T21:00:00+00:00",
       "cluster": "c03bae71386"
-    },
-    {
-      "t": "Islam Makhachev Praised by Georges St-Pierre",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-21T20:17:29+00:00",
-      "cluster": "c5fd189bbc5"
     },
     {
       "t": "Aljamain Sterling Plans MRI After Injury in RAF 16 Loss to Juan Archuleta",
@@ -3931,6 +3925,12 @@
       "source": "MMA Junkie",
       "ts": "2026-12-23T20:00:00+00:00",
       "cluster": "c85302e9921"
+    },
+    {
+      "t": "UFC vet sees Sean O'Malley nearing Alex Pereira's stardom",
+      "source": "MMA Sucka",
+      "ts": "2026-12-23T20:04:01+00:00",
+      "cluster": "c9c16ae8d9e"
     }
   ],
   "digest_items": [],
