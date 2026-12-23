@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c193db013c931ffb": 1798033844.939304,
     "793134d2f536d39a": 1798033651.0437875,
     "703973a4f57745e0": 1798033583.527372,
     "866fa68d5f9d7b0c": 1798033515.9882884,
@@ -2498,8 +2499,7 @@
     "1536b6287f8ffcc0": 1797104385.9962678,
     "d5e92ddab402f003": 1797104385.99305,
     "35889c96ff559638": 1797104385.9917927,
-    "8baa6990a5e714ba": 1797104319.3618703,
-    "af418f56edb11ffb": 1797104251.919269
+    "8baa6990a5e714ba": 1797104319.3618703
   },
   "initialized": true,
   "v": 4,
@@ -2617,12 +2617,6 @@
       "source": "Heavy.com",
       "ts": "2026-12-21T21:05:34+00:00",
       "cluster": "cc5586c02cb"
-    },
-    {
-      "t": "The Daily Mania: Monday",
-      "source": "MMA Mania",
-      "ts": "2026-12-21T13:48:30+00:00",
-      "cluster": "c84574be6d1"
     },
     {
       "t": "UFC’s White: ‘Congress shouldn’t even waste their time with me’",
@@ -3835,6 +3829,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-23T13:44:29+00:00",
       "cluster": "cfb1bbeb21d"
+    },
+    {
+      "t": "Dricus du Plessis declares the era of ‘blanket’ fighters is ending: ‘They’re gonna be in trouble’",
+      "source": "MMA Mania",
+      "ts": "2026-12-23T13:45:48+00:00",
+      "cluster": "cf7b97b8582"
     }
   ],
   "digest_items": [],
