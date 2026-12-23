@@ -1,5 +1,6 @@
 {
   "seen": {
+    "fba570e2c93e655c": 1798004349.0072167,
     "11af2c9265070376": 1798004282.5704083,
     "5e0c0e29fd7189a5": 1798004214.864712,
     "4cb278e4b25ce908": 1798004214.8474483,
@@ -2498,8 +2499,7 @@
     "5393a54096d888af": 1797047885.38618,
     "a045cd4b6a91118f": 1797047885.3832428,
     "7c1e77e80e2a8881": 1797047885.381947,
-    "bf36573e6b3b930d": 1797047817.7741861,
-    "1abcf49d92fb5534": 1797047817.7579126
+    "bf36573e6b3b930d": 1797047817.7741861
   },
   "initialized": true,
   "v": 4,
@@ -2509,12 +2509,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-21T09:46:08+00:00",
       "cluster": "c95bf4b2a03"
-    },
-    {
-      "t": "Daniel Cormier Explains UFC’s Stance on Islam Makhachev vs. Khamzat Chimaev in RAF",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-21T05:38:04+00:00",
-      "cluster": "c59c2b081c5"
     },
     {
       "t": "Watch Paddy Pimblett struggle to escape from underneath 450lb strongman Hafthor Bjornsson",
@@ -3727,6 +3721,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-23T05:18:58+00:00",
       "cluster": "c17798e830d"
+    },
+    {
+      "t": "Chael Sonnen On Exact Moment He Realized Jon Jones Was Done",
+      "source": "MMA Sucka",
+      "ts": "2026-12-23T05:24:37+00:00",
+      "cluster": "c1958230d75"
     }
   ],
   "digest_items": [],
