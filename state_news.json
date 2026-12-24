@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9faa8f90c3614ca5": 1798142584.2613993,
     "cf935089fb9d1891": 1798142517.7596269,
     "afa01c6f3ad25f3d": 1798142451.3948562,
     "f13d21909df8ea1a": 1798142376.4119546,
@@ -2498,8 +2499,7 @@
     "c7d26491d4e6a0bd": 1797261935.9850364,
     "02bfe909cf9d4df8": 1797261909.5698395,
     "25d72d24c708aeec": 1797261884.0988898,
-    "6cf40ca7583b2e03": 1797261884.0838103,
-    "5bcb9eb1e28afd27": 1797261857.3575397
+    "6cf40ca7583b2e03": 1797261884.0838103
   },
   "initialized": true,
   "v": 4,
@@ -3853,6 +3853,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-24T18:54:50+00:00",
       "cluster": "c47de505597"
+    },
+    {
+      "t": "‘Dana White right’: Joe Rogan delivers blunt verdict on Francis Ngannou after UFC split",
+      "source": "Boxing Social",
+      "ts": "2026-12-24T19:03:02+00:00",
+      "cluster": "cd8743801da"
     }
   ],
   "digest_items": [],
