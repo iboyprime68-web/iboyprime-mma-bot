@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0b00ae36ec344f03": 1798142157.265248,
     "ef2c6777e73fdfc2": 1798142091.4269824,
     "d412a892d98eb58e": 1798142026.4037833,
     "cb04cb395e6a712c": 1798142026.3780563,
@@ -2498,8 +2499,7 @@
     "36f5ea01722eb603": 1797212083.833603,
     "d142eda9050a365a": 1797212018.331798,
     "5697a482f3ebc744": 1797211952.8573244,
-    "64fd2765ad108350": 1797211927.6409988,
-    "f7f2abd1891f2a43": 1797211927.6121829
+    "64fd2765ad108350": 1797211927.6409988
   },
   "initialized": true,
   "v": 4,
@@ -3811,6 +3811,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-24T14:53:21+00:00",
       "cluster": "cba6dfea73d"
+    },
+    {
+      "t": "Face off! Watch Khamzat make weight, stare down Michael Page for Alf League showdown on Christmas",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-24T15:15:30+00:00",
+      "cluster": "c568683de30"
     }
   ],
   "digest_items": [],
