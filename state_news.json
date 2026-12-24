@@ -1,5 +1,6 @@
 {
   "seen": {
+    "bcf156f7e43babeb": 1798142781.2726192,
     "0ad02bdc99239a27": 1798142715.8037832,
     "1ee7ade68c76fe41": 1798142650.3107202,
     "9faa8f90c3614ca5": 1798142584.2613993,
@@ -2498,8 +2499,7 @@
     "8ed380feda13c669": 1797261990.9626713,
     "2a38ca4938d75c6c": 1797261963.5950973,
     "3983d04db8a35141": 1797261963.5784807,
-    "c7d26491d4e6a0bd": 1797261935.9850364,
-    "02bfe909cf9d4df8": 1797261909.5698395
+    "c7d26491d4e6a0bd": 1797261935.9850364
   },
   "initialized": true,
   "v": 4,
@@ -3871,6 +3871,12 @@
       "source": "MMANews.com",
       "ts": "2026-12-24T19:04:35+00:00",
       "cluster": "c44e08bc204"
+    },
+    {
+      "t": "Conor McGregor Makes His Stance on UFC Retirement Crystal Clear",
+      "source": "Sports Illustrated",
+      "ts": "2026-12-24T19:15:18+00:00",
+      "cluster": "cbb16099a31"
     }
   ],
   "digest_items": [],
