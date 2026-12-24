@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b27bba43d559d794": 1798142848.0695899,
     "bcf156f7e43babeb": 1798142781.2726192,
     "0ad02bdc99239a27": 1798142715.8037832,
     "1ee7ade68c76fe41": 1798142650.3107202,
@@ -2498,8 +2499,7 @@
     "9edf1ec12dd3cdf3": 1797261990.9715972,
     "8ed380feda13c669": 1797261990.9626713,
     "2a38ca4938d75c6c": 1797261963.5950973,
-    "3983d04db8a35141": 1797261963.5784807,
-    "c7d26491d4e6a0bd": 1797261935.9850364
+    "3983d04db8a35141": 1797261963.5784807
   },
   "initialized": true,
   "v": 4,
@@ -3877,6 +3877,12 @@
       "source": "Sports Illustrated",
       "ts": "2026-12-24T19:15:18+00:00",
       "cluster": "cbb16099a31"
+    },
+    {
+      "t": "Joe Rogan: If Michael Morales takes Carlos Prates down, 'it could be a real problem'",
+      "source": "MMA Junkie",
+      "ts": "2026-12-24T19:25:00+00:00",
+      "cluster": "cd72c70d16a"
     }
   ],
   "digest_items": [],
