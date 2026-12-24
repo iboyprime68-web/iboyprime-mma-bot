@@ -3964,7 +3964,6 @@
     0
   ],
   "yt_eval": [
-    "f30fd2cb-4abe-3395-8f72-1b6e6377073a",
     "240b30ac-e244-3d8d-aa24-e936cefc06e1",
     "3dbe44cf-c42d-38e6-8106-94126927e4dc",
     "399dd731-6804-352e-a6fe-1c42d74d29dc",
@@ -5463,25 +5462,17 @@
     "CBMikwFBVV95cUxNMkNBSWRLUV9yMGxsa0RLUlJ4M0ltQTFlQ0t5VHlXcmtYU1Rtdng3eDB4RHYtM1d5aUR0WUNFWGpoTVlHbExRNjdmSXl4ZEFtbWNSMnVqS29Xb1U1ekpCTTRrcGJVdHpJVURqZE1OaElJRHlOTllrVlQ2RE51QXVKS050UVlMdHk2Mk1KdnJjdmhQWVU",
     "CBMigwFBVV95cUxOeThoN3lqam9yYzV1T0hDS1JMd0lOYWlNeFpjOHVWcjVpLVQtSUZvanM5VGdMVGwtNEpoeEJmTzJ1WTlYbnA4NWpjbnpzajNKa3VEZl9CTFFzZzZDZFhQM21ZdzQ5UTlhcE9Qb042bDl5NFpMc00yODJ5VVRBMkFPdmhEZw",
     "CBMipAFBVV95cUxPb2VGcXMwWlllTHZ2eEU4cXFDTWtQeWdYZWJtUFdFT3VpYUJfb2xfQnJPWkFOQ1RHNWNDdmNCaXFUYjdIeGZua1pSMUFiTGJrZFJGYU5Na0xtbnNzZS1PTHdjc0lyanhLMm1wNnN5di1KaVlwTWgtVG1oOUlUZ3RBajYxS1loSWVGVnBfbEhHdUVXRVNZdnBkYndsM2k2Ry1mbnBpVA",
-    "CBMixgFBVV95cUxOVTZmd1ZCa0tZbWxEWVViQ1dxeUprUVk1RzhCcXE2VmZPdjU2cTBGZXdOaDdKVlNIU0pydUVRM3I3a2dsS2NEdnkwS3VUTnAzVmhQYTdyVGFLaTltZmhpZlozV25mdGVBZmtOTjNlbTRhblpiNXlSekdLbTRyQkNmWi1ldnFYeEluTzJsV0N0eGF4SkNlbVdkQXJjbEtMNEJxNzZzMDRHcGpta2otWHJaVDV0NVpLbjltdmlHVl9qcEljNjY5Q2c"
+    "CBMixgFBVV95cUxOVTZmd1ZCa0tZbWxEWVViQ1dxeUprUVk1RzhCcXE2VmZPdjU2cTBGZXdOaDdKVlNIU0pydUVRM3I3a2dsS2NEdnkwS3VUTnAzVmhQYTdyVGFLaTltZmhpZlozV25mdGVBZmtOTjNlbTRhblpiNXlSekdLbTRyQkNmWi1ldnFYeEluTzJsV0N0eGF4SkNlbVdkQXJjbEtMNEJxNzZzMDRHcGpta2otWHJaVDV0NVpLbjltdmlHVl9qcEljNjY5Q2c",
+    "CBMitgFBVV95cUxQX1psdzZmNjh5cU5GT1kwRU8tYVI1R0h4VTRVdGQ5RlNCU0pyNkZKazdBQ3l4ZHFFS1hBZFNKcC03YnhDLUl0RHBqckFkUmlwT1U1TEF6eFBfUl9tVTdEV1NWR2pQSXVOOHpfZDNKRGs2cmFrUndhMDlJdVdoZC1IRzk5ZlF2d0lua1RLRFg0THpZZ29DcDZ4TDRfcHZacE1fTkJiWjJabkJ5NjlUR2duWThXM3diZw"
   ],
   "daily": {
     "d": "2026-12-24",
-    "ai": 121,
+    "ai": 123,
     "staged": 1,
-    "prio": 1,
+    "prio": 2,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-29T02:59:26.086205+00:00",
-      "t": "Nunes Returns As Underdog Against Harrison At UFC 334",
-      "names": [
-        "nunes",
-        "harrison"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-29T12:07:36.263114+00:00",
       "t": "Jake Paul announces Dec. 24 return in Dubai – opponent TBA",
@@ -6806,6 +6797,15 @@
         "i'm"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-12-24T20:35:09.162937+00:00",
+      "t": "‘Nobody else really interests me’: Islam Makhachev pushes for Sean Brady showdown next",
+      "names": [
+        "makhachev",
+        "brady"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6960,7 +6960,8 @@
     "77936d40c28d5ee8": 1797339840.3061032,
     "d32d792420ddc999": 1797677563.8478575,
     "3e6d6f569fba2d93": 1798057581.8608832,
-    "f13d21909df8ea1a": 1798142384.9614086
+    "f13d21909df8ea1a": 1798142384.9614086,
+    "2c2b0233737a9ceb": 1798144515.0752406
   },
   "pinged_titles": [
     [
@@ -6970,6 +6971,14 @@
         "i'm",
         "paul",
         "strickland"
+      ]
+    ],
+    [
+      "‘Nobody else really interests me’: Islam Makhachev pushes for Sean Brady showdown next",
+      1798144515.0752406,
+      [
+        "brady",
+        "makhachev"
       ]
     ]
   ]
