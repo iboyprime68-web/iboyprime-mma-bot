@@ -3850,7 +3850,6 @@
     0
   ],
   "yt_eval": [
-    "CBMickFVX3lxTE82NXJWQUhZZ2pGV0VSaTlpSS1kVE1IUm5pSUlLcWpEQzdWX2ZabmJxTHlwa2VjMk4wNjVoTDV0MEh0Qzg2ejJOMllDV2tJSEhSMzJia0JFd0RpSDdCdWJDVjFmdXVERGcxaXV0b2hXNlI1dw",
     "https://www.mmamania.com/?p=491017",
     "CBMixgFBVV95cUxPa3dtbUhaV3ZEdHNpMnRIVkxGOTJrMGhmWW15ZGpyek42SjdkbUo1S1F3cmhMQ1lhSUJfQWJKMWpDZkU2SmZHbzFFM09IZkwzT25aelpZd19wWVFSdUtYdndxeHBxTW56amhGbXl3SWlVME1ESEtjTW9LbTd6U0N1WjdicEkzOXhiMmlUQ0xBYkFGVlFMWnZzTnc2VjRiZ21qcnlVc01wdi1UbUdyN01tajU4andWZEhhSi1zSDdtMVJfeEppMGc",
     "CBMiuwFBVV95cUxOVWd4TDh0cmoyMmtUZFNvZWRhV2xwUzJwU19GNEV2WkNScVBBWGVjRFdqSU5hS2tXZXVyd050X0UxMzZpajcza3hJSU92SXRjSlRBZDd1M2Jfay15TzgtYkV2SWh5c19xcTFxMF95VUVkZmQ1d24weFlRbnBpQ2JnM1dLWlNpb3ZPa29tVkw3aERRQzNvb0RRRU03dFY2VE83a3BrZzdyVElVWjY1NmJQR0NFSXpHZ1gtcjlr",
@@ -5349,26 +5348,17 @@
     "24739528-cd9f-3641-9b92-de025a89147f",
     "https://www.mmamania.com/?p=493857",
     "d031afad-d34d-3252-a321-d60f944155bf",
-    "f8a14066-4ed0-3636-a1d2-ff33f3f603da"
+    "f8a14066-4ed0-3636-a1d2-ff33f3f603da",
+    "e728ae2d-93e8-3765-999e-67c65ed0ee7b"
   ],
   "daily": {
     "d": "2026-12-24",
-    "ai": 100,
+    "ai": 102,
     "staged": 1,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-28T21:02:51.979326+00:00",
-      "t": "[News]Volk is increasingly interested in fighting Arman for the lightweight title and would be willing to vacate his featherweight belt to make it ha…",
-      "names": [
-        "volk",
-        "arman",
-        "volkanovski"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-29T02:59:26.086205+00:00",
       "t": "Nunes Returns As Underdog Against Harrison At UFC 334",
@@ -6692,6 +6682,16 @@
         "dubai"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-12-24T19:59:37.747804+00:00",
+      "t": "Sean Strickland: Jake Paul agreed to fight me, but I can't until I'm out of my contract",
+      "names": [
+        "strickland",
+        "paul",
+        "i'm"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6845,13 +6845,16 @@
     "b93f031ed6a9397a": 1797151211.737911,
     "77936d40c28d5ee8": 1797339840.3061032,
     "d32d792420ddc999": 1797677563.8478575,
-    "3e6d6f569fba2d93": 1798057581.8608832
+    "3e6d6f569fba2d93": 1798057581.8608832,
+    "f13d21909df8ea1a": 1798142384.9614086
   },
   "pinged_titles": [
     [
-      "Sean Strickland admits he’s unmotivated to train for UFC 337 title defense due to pay dispute",
-      1798057581.8608832,
+      "Sean Strickland: Jake Paul agreed to fight me, but I can't until I'm out of my contract",
+      1798142384.9614086,
       [
+        "i'm",
+        "paul",
         "strickland"
       ]
     ]
