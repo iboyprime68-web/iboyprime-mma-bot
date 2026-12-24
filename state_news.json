@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6de0013587d52aca": 1798070737.0734336,
     "fdcaeee54ab5d47b": 1798070671.6552954,
     "95fd89fd82c5eadf": 1798070671.642475,
     "12996a05080e3952": 1798070671.6300328,
@@ -2498,8 +2499,7 @@
     "3d6d6e75cc226f9e": 1797151411.989762,
     "89c5b76a2e88faea": 1797151347.4226332,
     "756e718c8599a597": 1797151347.400851,
-    "e02d8c23a93bed02": 1797151282.1779242,
-    "e00958af374eba3f": 1797151257.564832
+    "e02d8c23a93bed02": 1797151282.1779242
   },
   "initialized": true,
   "v": 4,
@@ -3871,6 +3871,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-23T21:49:04+00:00",
       "cluster": "cdcb7f1856d"
+    },
+    {
+      "t": "After four UFC fights, Brandon Moreno and Deiveson Figueiredo book UFC BJJ pentalogy",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-23T22:01:17+00:00",
+      "cluster": "c4beb3cb155"
     }
   ],
   "digest_items": [],
