@@ -1,5 +1,7 @@
 {
   "seen": {
+    "8ab3f3307f23ec49": 1798243095.4321601,
+    "f4252a92279f4fb3": 1798243095.4208925,
     "691f7dc1e4ecf96b": 1798242844.6417022,
     "265731236667b6f3": 1798242844.640447,
     "1e94d15b7b77bc61": 1798242774.0390794,
@@ -2497,9 +2499,7 @@
     "70842da687beccc5": 1797405349.4594545,
     "e9bd30b07ad31bac": 1797405349.4573555,
     "6d66ade465eff102": 1797405281.131929,
-    "11ac0d6de3e38537": 1797405281.1112633,
-    "9414d60c142f87fd": 1797405212.9130154,
-    "cee7cb5ed91723c0": 1797405212.8987112
+    "11ac0d6de3e38537": 1797405281.1112633
   },
   "initialized": true,
   "v": 4,
@@ -2509,12 +2509,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-24T00:00:00+00:00",
       "cluster": "cad84accd66"
-    },
-    {
-      "t": "SUPER RIZIN.6: Super RIZIN.6: Shiwasu No Owari Nagoya Gekokujo Matsuri",
-      "source": "Verdict MMA",
-      "ts": "2026-12-23T23:54:17+00:00",
-      "cluster": "c12b71a5b8c"
     },
     {
       "t": "Joshua Van Reflects on the Alexander Pantoja Fight Ahead of UFC 336",
@@ -3679,6 +3673,12 @@
       "source": "LowKickMMA.com",
       "ts": "2026-12-25T23:40:54+00:00",
       "cluster": "c701d9df398"
+    },
+    {
+      "t": "Ali Abdelaziz disagrees with Joe Rogan's take on RAF",
+      "source": "MMA Sucka",
+      "ts": "2026-12-25T23:56:40+00:00",
+      "cluster": "ceb9051b195"
     }
   ],
   "digest_items": [],
