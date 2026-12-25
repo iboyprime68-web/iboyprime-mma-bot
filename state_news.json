@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8f6d19435c4d6ec0": 1798158639.4706688,
     "64b87911cab47dcc": 1798158511.82707,
     "0f12fd94b5b75d83": 1798158321.6659284,
     "3ef1a6cbd5000066": 1798158321.6563702,
@@ -2498,8 +2499,7 @@
     "0dc9ea33ccbdb065": 1797337961.2693,
     "256bb291f92a9c23": 1797337961.2679927,
     "e4b3d439c439bfe1": 1797337935.1365812,
-    "9eb5045034e78e5a": 1797337910.3194323,
-    "9ba0e216a042f21b": 1797337886.1550732
+    "9eb5045034e78e5a": 1797337910.3194323
   },
   "initialized": true,
   "v": 4,
@@ -3979,6 +3979,12 @@
       "source": "Operation Sports",
       "ts": "2026-12-25T00:00:00+00:00",
       "cluster": "c8b30d137a0"
+    },
+    {
+      "t": "Russian Media Reports Khabib Nurmagomedov’s Wife Has Filed for Divorce",
+      "source": "MMA Sucka",
+      "ts": "2026-12-25T00:29:10+00:00",
+      "cluster": "cf1963c1e41"
     }
   ],
   "digest_items": [],
