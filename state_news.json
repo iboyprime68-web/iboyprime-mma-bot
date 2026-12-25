@@ -1,5 +1,7 @@
 {
   "seen": {
+    "cdc1eedf701b5c8e": 1798156819.4476619,
+    "72c12ee674829bc6": 1798156819.4272559,
     "5fc08245d4b43024": 1798156793.4910514,
     "8da28f345b1235bd": 1798156793.467852,
     "6a8defd9de0837c1": 1798156759.7918522,
@@ -2497,19 +2499,11 @@
     "3dc257ca0dbec241": 1797263373.3713512,
     "b6c144becb1aab05": 1797263347.2237518,
     "648ba3477a38e241": 1797263298.7763798,
-    "600a68b1fa798fd8": 1797263230.7783532,
-    "8c9d16fb3e0c9912": 1797263230.7690356,
-    "8cb20f24c93e08cc": 1797263161.1295838
+    "600a68b1fa798fd8": 1797263230.7783532
   },
   "initialized": true,
   "v": 4,
   "recent": [
-    {
-      "t": "Khamzat Chimaev’s ex-teammate urges him to remove distractions following pre-UFC loss observations",
-      "source": "Bloody Elbow",
-      "ts": "2026-12-23T00:00:00+00:00",
-      "cluster": "c47f1cec225"
-    },
     {
       "t": "Dvalishvili Reveals UFC Booked Song Yadong Fight",
       "source": "boxingnews.com",
@@ -3841,12 +3835,18 @@
       "source": "MMA Fighting",
       "ts": "2026-12-24T22:00:59+00:00",
       "cluster": "ceb964b9b70"
+    },
+    {
+      "t": "Jake Paul KNOCKED OUT: Cedric Doumbe puts Paul to sleep in dramatic Dubai bout",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-24T22:45:45+00:00",
+      "cluster": "cb17e3fd7b3"
     }
   ],
   "digest_items": [],
   "digest_last": "2026-09-02 21:30",
   "hour": [
-    "2026-12-24T23",
+    "2026-12-25T00",
     0
   ],
   "yt_eval": [
