@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e5c8faffa6bb3ffd": 1798230033.7652771,
     "e52c207fcac6fb2f": 1798229903.5174184,
     "589bb4a6f56dc323": 1798229903.5084662,
     "f799ccbda5b45bb2": 1798229771.4291916,
@@ -2498,8 +2499,7 @@
     "25c0c59bd6c3eb31": 1797404130.6559277,
     "286d6b0a501debfa": 1797404062.9754007,
     "b5fd3cc0dcc6dbd5": 1797403995.179706,
-    "835f1432f198442d": 1797403927.25245,
-    "32bae847208ff951": 1797403927.245799
+    "835f1432f198442d": 1797403927.25245
   },
   "initialized": true,
   "v": 4,
@@ -3697,6 +3697,12 @@
       "source": "MMANews.com",
       "ts": "2026-12-25T20:17:16+00:00",
       "cluster": "cdc3ae685c1"
+    },
+    {
+      "t": "Daniel Cormier Explains why Arman Tsarukyan is One of the Most Dangerous Fighters in the World",
+      "source": "MMA Sucka",
+      "ts": "2026-12-25T20:19:20+00:00",
+      "cluster": "c3c97b5b240"
     }
   ],
   "digest_items": [],
