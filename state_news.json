@@ -3724,7 +3724,6 @@
     0
   ],
   "yt_eval": [
-    "https://www.sherdog.com/news/news/PFL-Africa-4-weighin-results-3-title-fights-set-1-fighter-heavy-203962",
     "21b98cfa-beca-3903-ad98-c74b1fbe0988",
     "77c77669-c97f-3177-82b2-9391d3cbe2b0",
     "f92c2c0e-8cda-31a7-b598-428c6793d410",
@@ -5223,26 +5222,17 @@
     "CBMi0wFBVV95cUxOZWRPNzQ3M1Z6M3hmSzZEaGJDd1ZpZHZra2djRVZHeXNnZkxKQnN3TXhYcEpaXy1ZMmFpM1dPR3RTSlFvOEtrbG5RTUZ2cXpUcDBWZmUxbVVKMnU2WVJSNTQteXQ0ZHhxYTdqdGllcEVXdGh1VWhBNU9nWFV1X2xpWm9tWl9Fb25oVFF1NE04N094VFRaVU1FNmc1dlNpcHVpREFEYndiSTM1VW9VZ1FRU3NGVVRSc3VXc3Y2Zm83eGJKQjNieElCSl9ad0RzNHhMUGtV",
     "CBMikAFBVV95cUxNbVBKajUwd1BqQTZMSTdqSEs0bU1Qb2dfTWdHMVIwNFdqaWJNTVpqSFNweTFjdWJZVDc0LU53VWdMaGZfSmdJR3Rfa05JWDNBdGdvUjJMd2p0UUpCWmxOOVlRQjVRckZXVjdKZFNuZEhualpFRmxueHV2RWtxMGgwVDAwakdNZC1tM2Y1ZTU3T0o",
     "CBMiXkFVX3lxTE9HRDdELTNkZUJIR0FydGtxMi1aUWl4V3RoZlZSZUJ3ZG5MckJuY1RMT1dfTTQxNTFYQmlsb2pDSlltZ0JidmpMeW83UE45WThxeXk5dGF4elBuQVZzc2c",
-    "CBMifEFVX3lxTFBYOXJ1SHBySjFRWFZmNUkxd2ZrVUh5T1I2Wm1qQThHckJsaVBPZUM0aFBNTFFBazdpc1RqVmhCYU9UeTF4akszazI4bHVDeHNjR1RiTFFuT0RzRFozY3ExTk1XVWZuNEFJOGZUUVJzRGVUbUJiN2tJSFJWeVc"
+    "CBMifEFVX3lxTFBYOXJ1SHBySjFRWFZmNUkxd2ZrVUh5T1I2Wm1qQThHckJsaVBPZUM0aFBNTFFBazdpc1RqVmhCYU9UeTF4akszazI4bHVDeHNjR1RiTFFuT0RzRFozY3ExTk1XVWZuNEFJOGZUUVJzRGVUbUJiN2tJSFJWeVc",
+    "CBMigwFBVV95cUxNMXVVaXlQSXRvVDJFVzhFLUlPRnZIcXlvS3VFQlUxOGtzREUtb3J5WWVnRzFibWg2VnpJSTg1SFRMQjRPTlhVWGVISjRVOUtpWFpsVlBSMXBBRVp0b0JtMHdZWWRhVVhtbGRvMG51VS11TFJkWFV6MkpkQm5BODE5ekJKSQ"
   ],
   "daily": {
     "d": "2026-12-25",
-    "ai": 83,
-    "staged": 0,
+    "ai": 85,
+    "staged": 1,
     "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-30T12:56:18.692899+00:00",
-      "t": "MMA rankings October 2026: Alexander Volkanovski is special; Movsar Evloev just isn’t",
-      "names": [
-        "october",
-        "volkanovski",
-        "evloev"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-30T16:14:24.607122+00:00",
       "t": "MMA schedule and results 2027",
@@ -6564,6 +6554,14 @@
         "paul",
         "doumbe",
         "dubai"
+      ],
+      "img": "photo"
+    },
+    {
+      "ts": "2026-12-25T19:54:24.814541+00:00",
+      "t": "Joshua Van Tops UFC.com’s 2026 Fighter Of The Year Vote",
+      "names": [
+        "van"
       ],
       "img": "photo"
     }
