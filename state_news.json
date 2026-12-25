@@ -3712,7 +3712,6 @@
     0
   ],
   "yt_eval": [
-    "77c77669-c97f-3177-82b2-9391d3cbe2b0",
     "f92c2c0e-8cda-31a7-b598-428c6793d410",
     "a69445dd-3a88-376c-9bf7-caccac8b7468",
     "https://www.sherdog.com/news/news/Diani-upends-Zouad-captures-170pound-title-in-PFL-MENA-12-headliner-203965",
@@ -5211,25 +5210,17 @@
     "CBMiXkFVX3lxTE9HRDdELTNkZUJIR0FydGtxMi1aUWl4V3RoZlZSZUJ3ZG5MckJuY1RMT1dfTTQxNTFYQmlsb2pDSlltZ0JidmpMeW83UE45WThxeXk5dGF4elBuQVZzc2c",
     "CBMifEFVX3lxTFBYOXJ1SHBySjFRWFZmNUkxd2ZrVUh5T1I2Wm1qQThHckJsaVBPZUM0aFBNTFFBazdpc1RqVmhCYU9UeTF4akszazI4bHVDeHNjR1RiTFFuT0RzRFozY3ExTk1XVWZuNEFJOGZUUVJzRGVUbUJiN2tJSFJWeVc",
     "CBMigwFBVV95cUxNMXVVaXlQSXRvVDJFVzhFLUlPRnZIcXlvS3VFQlUxOGtzREUtb3J5WWVnRzFibWg2VnpJSTg1SFRMQjRPTlhVWGVISjRVOUtpWFpsVlBSMXBBRVp0b0JtMHdZWWRhVVhtbGRvMG51VS11TFJkWFV6MkpkQm5BODE5ekJKSQ",
-    "CBMixAFBVV95cUxQSDVrengxLVlaUzUyaFI3Y3B5d3ltR2VfZzFuNHB4c1RUd3o4aXJMdXJNczBFVzE1WUZEVVNwTk05U1lUOTM0M1ZJZmJuWnpyaWx1RFZRelRzV1BpUlVYV3lXeGxXQkZQbndlRW5hR3prOGdORkZFX016clpEbWE2TXZMVEVyZUtNOUhGOVFJQXVaNUllODNURjhDNnVERmhKWnJBalg1aEFVdjZZNFRrdll5Sy1Td1JUdl9nTWlXZVZ5cFBl"
+    "CBMixAFBVV95cUxQSDVrengxLVlaUzUyaFI3Y3B5d3ltR2VfZzFuNHB4c1RUd3o4aXJMdXJNczBFVzE1WUZEVVNwTk05U1lUOTM0M1ZJZmJuWnpyaWx1RFZRelRzV1BpUlVYV3lXeGxXQkZQbndlRW5hR3prOGdORkZFX016clpEbWE2TXZMVEVyZUtNOUhGOVFJQXVaNUllODNURjhDNnVERmhKWnJBalg1aEFVdjZZNFRrdll5Sy1Td1JUdl9nTWlXZVZ5cFBl",
+    "CBMitwFBVV95cUxOQUN4Q2FnZzdlMFp6S2JBalZJUjkwV3NkM2dfeUgwOEpDODhtSmhaQnplUEJna1dONFRabXVFdzdidi1tb3NZSFZfVkRHX3N5VXNIWUJBcnAzTnEyTUZOVGZzSVctRjZjTjVBdXhua2VKbER2SWFmcFhPVlh5ZDB4Xy1qYmNaUE9GOGlzWEo3VV93Q3NvSlhwVktLYl9jY2lOMWpVbmN5R2YtQ2FPakE1cU9DQXFwYjA"
   ],
   "daily": {
     "d": "2026-12-25",
-    "ai": 86,
+    "ai": 88,
     "staged": 1,
-    "prio": 1,
+    "prio": 2,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-30T16:14:24.607122+00:00",
-      "t": "MMA schedule and results 2027",
-      "names": [
-        "prates",
-        "morales"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-10-30T19:44:37.381515+00:00",
       "t": "Islam Makhachev on X My next fight is one of the last in my career",
@@ -6552,6 +6543,14 @@
         "van"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-12-25T20:10:30.290884+00:00",
+      "t": "Khabib Nurmagomedov publicly denies his divorce rumours",
+      "names": [
+        "nurmagomedov"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6707,24 +6706,15 @@
     "d32d792420ddc999": 1797677563.8478575,
     "3e6d6f569fba2d93": 1798057581.8608832,
     "f13d21909df8ea1a": 1798142384.9614086,
-    "2c2b0233737a9ceb": 1798144515.0752406
+    "2c2b0233737a9ceb": 1798144515.0752406,
+    "39351c910077d1b8": 1798229437.5215871
   },
   "pinged_titles": [
     [
-      "Sean Strickland: Jake Paul agreed to fight me, but I can't until I'm out of my contract",
-      1798142384.9614086,
+      "Khabib Nurmagomedov publicly denies his divorce rumours",
+      1798229437.5215871,
       [
-        "i'm",
-        "paul",
-        "strickland"
-      ]
-    ],
-    [
-      "‘Nobody else really interests me’: Islam Makhachev pushes for Sean Brady showdown next",
-      1798144515.0752406,
-      [
-        "brady",
-        "makhachev"
+        "nurmagomedov"
       ]
     ]
   ]
