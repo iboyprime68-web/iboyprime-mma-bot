@@ -3850,7 +3850,6 @@
     0
   ],
   "yt_eval": [
-    "c322bdb5-5281-3f67-bdb3-d0a2187d9048",
     "4092307f-2c87-3e5b-8a7a-cdfab138227d",
     "cdc6a70b-3854-3e53-89fc-2c27f9a728a3",
     "CBMijAFBVV95cUxNeXZrSFZqTHVJMlBnVnU2OTdiZXoyZjc2dk5ldE5ITTBnb3ZuaW1RRHFMUk05ajZrckhhSXFIRDRkRDdrSk1WcnFZRXJybTVpWHZfMDMwN01YMkZSNzNkSXdSal9mTV9TUDBMZTBRbllfZldoc0FDVmREUTRseUJWd0tKNUpoQklZaUZuaQ",
@@ -5349,26 +5348,17 @@
     "CBMif0FVX3lxTE1BZjBDeGVueGltREppQXR4a0NHejRpaXVYU2YzVk1FbGZmTFVFWXY5UHpZVHZFdnJxYi1TQ28tekRQYUxOU08yY3dZT1dLRkR1QkRybVRIZ3NLZ05GYV9mWXM5RDZpam1FX0pWNDZuTTdRMVE2VTI3LWJiVWtFNXM",
     "https://www.mmamania.com/?p=493615",
     "https://www.mmafighting.com/?p=527988",
-    "https://www.mmafighting.com/?p=528023"
+    "https://www.mmafighting.com/?p=528023",
+    "https://bloodyelbow.com/?p=347235"
   ],
   "daily": {
-    "d": "2026-12-24",
-    "ai": 128,
-    "staged": 1,
-    "prio": 2,
+    "d": "2026-12-25",
+    "ai": 2,
+    "staged": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-10-29T12:07:36.263114+00:00",
-      "t": "Jake Paul announces Dec. 24 return in Dubai – opponent TBA",
-      "names": [
-        "paul",
-        "dec",
-        "dubai"
-      ],
-      "img": "wash"
-    },
     {
       "ts": "2026-10-30T12:56:18.692899+00:00",
       "t": "MMA rankings October 2026: Alexander Volkanovski is special; Movsar Evloev just isn’t",
@@ -6690,6 +6680,16 @@
       "names": [
         "makhachev",
         "brady"
+      ],
+      "img": "photo"
+    },
+    {
+      "ts": "2026-12-25T00:00:21.144311+00:00",
+      "t": "Jake Paul KNOCKED OUT: Cedric Doumbe puts Paul to sleep in dramatic Dubai bout",
+      "names": [
+        "paul",
+        "doumbe",
+        "dubai"
       ],
       "img": "photo"
     }
