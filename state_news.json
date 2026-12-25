@@ -1,5 +1,6 @@
 {
   "seen": {
+    "47ae0bbc32df0e36": 1798157450.107162,
     "67fe393b1de65834": 1798157382.6753929,
     "20f69fcdf5b7a699": 1798157357.3464847,
     "ea0880d41eba0f22": 1798157311.775942,
@@ -2498,8 +2499,7 @@
     "596ef57e1f1631d5": 1797264136.6058857,
     "716e8ffcf204a9bd": 1797264136.6053698,
     "3109eddb03d035ea": 1797264136.6048615,
-    "fe177dee462f15c4": 1797264136.6042871,
-    "ffa59d7fd638b4ce": 1797264089.7581606
+    "fe177dee462f15c4": 1797264136.6042871
   },
   "initialized": true,
   "v": 4,
@@ -2521,12 +2521,6 @@
       "source": "Operation Sports",
       "ts": "2026-12-23T00:15:00+00:00",
       "cluster": "c532329e10a"
-    },
-    {
-      "t": "Sherdog’s 2026 Female Fighter of the Year",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-23T00:10:08+00:00",
-      "cluster": "ccd40fdb24a"
     },
     {
       "t": "Conor McGregor beats up former PFL star in newly-released training footage",
@@ -3907,6 +3901,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-24T23:29:13+00:00",
       "cluster": "cd50f479c24"
+    },
+    {
+      "t": "Joe Rogan wants to see a Jon Jones vs. Alex Pereira fight",
+      "source": "MMA Sucka",
+      "ts": "2026-12-24T23:34:08+00:00",
+      "cluster": "c006b97ce40"
     }
   ],
   "digest_items": [],
