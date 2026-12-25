@@ -1,5 +1,6 @@
 {
   "seen": {
+    "600188911c59ee85": 1798227617.5957217,
     "964dbf4445ed8778": 1798227592.616791,
     "f9bea58e03273c7b": 1798227560.7459967,
     "6e1e47389cf66547": 1798227536.0629668,
@@ -2498,8 +2499,7 @@
     "b0e8a38c90e6abaf": 1797402515.454598,
     "59615b44a3374638": 1797402515.4488971,
     "48797dfe224d752b": 1797402515.44709,
-    "83742a5f8314fc96": 1797402515.4295735,
-    "7cba992ce1292f98": 1797402515.4282258
+    "83742a5f8314fc96": 1797402515.4295735
   },
   "initialized": true,
   "v": 4,
@@ -3685,6 +3685,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-25T15:15:00+00:00",
       "cluster": "c840c02c9be"
+    },
+    {
+      "t": "Jake Paul releases defiant statement after 2nd straight knockout loss: ‘I didn’t come this far to let one night define me’",
+      "source": "MMA Fighting",
+      "ts": "2026-12-25T15:36:27+00:00",
+      "cluster": "c9d76044ae8"
     }
   ],
   "digest_items": [],
