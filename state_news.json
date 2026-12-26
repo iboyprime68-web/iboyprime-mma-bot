@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7efa24570bca2fc7": 1798308684.5967784,
     "75ee0464da6ef3e7": 1798308619.6463432,
     "6a20b0a6ae5f6652": 1798308553.6059105,
     "41e23be87b83dd16": 1798308488.5294535,
@@ -2498,8 +2499,7 @@
     "8b8c8047b01e019b": 1797466452.3529153,
     "61c0b5696c6593b2": 1797466452.3335335,
     "89d52c35a22a7514": 1797466386.0727673,
-    "bd7a50bf30c33f79": 1797466259.9612045,
-    "f308f16b2d1a1cb9": 1797466193.8246846
+    "bd7a50bf30c33f79": 1797466259.9612045
   },
   "initialized": true,
   "v": 4,
@@ -3021,12 +3021,6 @@
       "cluster": "c81c6f0baa3"
     },
     {
-      "t": "UFC/MMA best ‘Fights of the Year’ 2026 &#8211; Top 5 List",
-      "source": "MMA Mania",
-      "ts": "2026-12-24T18:10:20+00:00",
-      "cluster": "c961bf85779"
-    },
-    {
       "t": "Dustin Poirier details how he beat ‘God’s gift’ Conor McGregor in rematch, DM drama with wife",
       "source": "MMA Fighting",
       "ts": "2026-12-25T00:40:29+00:00",
@@ -3523,6 +3517,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-26T17:29:26+00:00",
       "cluster": "cdb64ff5954"
+    },
+    {
+      "t": "Jake Paul Goes After Fan's Family With Vicious Rant",
+      "source": "MMA Sucka",
+      "ts": "2026-12-26T17:29:27+00:00",
+      "cluster": "ce83531524d"
     }
   ],
   "digest_items": [],
