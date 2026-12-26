@@ -1,5 +1,7 @@
 {
   "seen": {
+    "6cc66d8d127bde09": 1798320815.4797165,
+    "0e01c8ed2cf846a8": 1798320815.4661844,
     "9b92a5bf0b96a1b6": 1798320790.9610062,
     "1c859ac2ab9bb080": 1798320790.9473684,
     "fe299bf1074c2e93": 1798320790.9432917,
@@ -2497,9 +2499,7 @@
     "397e0b54d3313c1c": 1797484923.0986328,
     "ef9a75a71eaec537": 1797484856.495707,
     "8adf8c67868a4811": 1797484784.2035575,
-    "366d18db8aec1db1": 1797484718.657322,
-    "77efddef112abb3a": 1797484718.645917,
-    "88a63b1353b3bbf1": 1797484718.6454213
+    "366d18db8aec1db1": 1797484718.657322
   },
   "initialized": true,
   "v": 4,
@@ -3487,6 +3487,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-26T19:00:00+00:00",
       "cluster": "ca6c49b25bf"
+    },
+    {
+      "t": "Anything but fighting: Chase Hooper loves building Guns, reading 'Blood Meridian'",
+      "source": "MMA Fighting",
+      "ts": "2026-12-26T19:39:46+00:00",
+      "cluster": "cc8636646af"
     }
   ],
   "digest_items": [],
