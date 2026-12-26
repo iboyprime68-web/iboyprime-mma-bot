@@ -2,13 +2,12 @@
   "v": 2,
   "cursor": 47,
   "staged_at": [
-    "2026-12-22T16:57:53.827324+00:00",
     "2026-12-23T16:43:43.494415+00:00",
     "2026-12-24T16:37:48.101167+00:00",
-    "2026-12-25T16:41:25.116107+00:00"
+    "2026-12-25T16:41:25.116107+00:00",
+    "2026-12-26T15:45:33.455103+00:00"
   ],
   "asked": [
-    "What is the worst commentary bias moment in UFC history?",
     "UFC Qatar had no ring girls. What is the most overrated part of a UFC broadcast?",
     "What is the most brutal injury stoppage in UFC history?",
     "Makhachev says his team did nothing wrong in the Merab hotel brawl. Who is most in the wrong here?",
@@ -47,25 +46,26 @@
     "Who is the greatest lightweight in UFC history?",
     "Whose fans are the most delusional?",
     "Joe Rogan says Paddy Pimblett should fight for the UFC title next. Who should get the next lightweight title shot?",
-    "What is the greatest UFC fight of 2026 so far?"
+    "What is the greatest UFC fight of 2026 so far?",
+    "Which UFC exit hurt the most to watch?"
   ],
   "last_entry": {
-    "q": "What is the greatest UFC fight of 2026 so far?",
+    "q": "Which UFC exit hurt the most to watch?",
     "type": "poll",
     "options": [
       {
-        "label": "Topuria vs Gaethje",
-        "emoji": "🔥",
+        "label": "Ngannou",
+        "emoji": "👑",
         "art": ""
       },
       {
-        "label": "Grasso vs Barber",
-        "emoji": "💥",
+        "label": "Rousey",
+        "emoji": "🥋",
         "art": ""
       },
       {
-        "label": "Dern vs Jandiroba",
-        "emoji": "🤼",
+        "label": "Aldo",
+        "emoji": "🦅",
         "art": ""
       },
       {
@@ -74,6 +74,6 @@
         "art": ""
       }
     ],
-    "gag": "A cage made of birthday candles, one corner still lit, a ref blowing out a clipboard"
+    "gag": "A fighter lugging a giant duffel bag out of an arena while a title belt waves goodbye from behind glass"
   }
 }
