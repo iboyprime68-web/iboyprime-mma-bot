@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d68ab8097eb6e7c1": 1798262426.0038078,
     "dd6640b09b0076e4": 1798262358.3745086,
     "3db302e383402a21": 1798262358.3623593,
     "a5fc6e6713667e3a": 1798262358.361094,
@@ -2498,8 +2499,7 @@
     "bc34590626a8d6e2": 1797444677.8566523,
     "b77be19807b5f4e7": 1797444652.0574906,
     "431946c672345663": 1797444652.0424092,
-    "2d1e64ddf7f03554": 1797444582.6591744,
-    "3270dedfdfdaac75": 1797444515.296331
+    "2d1e64ddf7f03554": 1797444582.6591744
   },
   "initialized": true,
   "v": 4,
@@ -3619,6 +3619,12 @@
       "source": "NDTV Sports",
       "ts": "2026-12-26T05:02:16+00:00",
       "cluster": "c247afcb6ca"
+    },
+    {
+      "t": "\"One night doesn't define a fighter!\" - Valentina Shevchenko sends Jake Paul a message after recent loss",
+      "source": "Sportskeeda",
+      "ts": "2026-12-26T05:09:00+00:00",
+      "cluster": "c78478968f1"
     }
   ],
   "digest_items": [],
