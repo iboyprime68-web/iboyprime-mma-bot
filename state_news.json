@@ -3568,7 +3568,6 @@
     0
   ],
   "yt_eval": [
-    "https://bloodyelbow.com/?p=345957",
     "CBMijgFBVV95cUxOQlZhSzlJTGhRZ19vcW4xNVpmZUJRaHppb1FsRk5EWmZpT3RUTXZ2MU5ZdVd0cTZGR3RUVlozT1ZZMFZtYmQ4T2h2SXJTRFlGaEVaOXlqQTZKMWZjblFtM1ZVcGlvZU1OWkczRGhCT2QyckxlTlp5eVhiQUJqeVBlWGtqZjU0QmthVl9oeHpB",
     "CBMipgFBVV95cUxOVVlKT2tLLU1XWnpnYTFabWpPWTAydTZGWUFHeXp1eHp3SW93a052ckJvcW9KVWc3eEJjTUU2eWtXNEhpMW9lQnJuMVZqREVYd1JDZFdiWjIxOTdzX05NZ1lacmxneHJwWE5ueTRmejhMUURKeWJGTVdXNDluS2VkMnVTYXp3YmZUeTlwLXBoYm9UM1BCQkUwOXlHS2Njb3JIbmtmdzBn",
     "CBMiW0FVX3lxTE9tVktpa1VSY1B1MTdJV0hZczJyNTEwenZwQkN6MlpkdlNjaWpUeFRMQUFCbFlBcUllSjZqRXdnQ3RxeUVZRUJKQmtTbS10cmxhTHYxTnowLWpHa1k",
@@ -5067,22 +5066,17 @@
     "CBMimwFBVV95cUxOemRNVmRaRWhpMEJVYmxGbnRlUU9QajBOakl5WFdiY2lKdGFaNEZ3U3FkS3FlbTlLdkF2VkN1MlljcXVmT0dVb2NqaUV4RFY5TEtxZElhTWljU3JhQTQwYVhSMlNOVEMyTjJZNlVXZ2xLUmlQVWY5ajdyc1hGS0lXQkkwejdzMVczbkllRm1EbmplUDNFNy11d1Zzdw",
     "CBMiugFBVV95cUxNcllDeXFHQlRaVmxIQWdvdzI0akNmaGhyUmVoXzNac0tfZWtsMVhfSWVqMENzc05tMGVfeENTRXlQQTlzNlgzaUxYb0ZpNmxLRUdIYmtxbG1zcVBUREhFSTBZZjVNV1ZhdjJmUUdYeFpydjNpTTlVOU5tcmhBNnVWRGFXSTR1Y0R0Um14WlhNUElZeW1mX1BjQUJGTVVpTTVjcmJWSmdFYngzWnRMQnpWV0sxTW9uT1JGbFE",
     "CBMijgFBVV95cUxPVU1vZFdkSFoyZG9IT3NjQWJ5YmtITmExb095YXM5N2s4TUpXYXVTR3pnUzhnMmtWb0lyTkdQRnkyTGkzc2J2ek1lb2Q2Qk5ZVHVmUmFoRC1YNDE0cFN1UzR5YWJJVUFHUGs3T0wyYzE2b3ltRUd1bEVpU2lyS1RhNFAzRlI2MzFORUhwTnd3",
-    "CBMidkFVX3lxTE5GaTJiY0xYTmR2SVpWVHgxVUV3WWVKWVJVVm5FczFqeVBSOGFOU2tBM1I5d2pjNG9ERWtKb0UtRmVtSDNPN1BmaTFqYXNUOUFzeVgyTXBFck0yaUQ5YjFwY2JPVUYyR0gzbFdqTGNHNGhFZERCeGc"
+    "CBMidkFVX3lxTE5GaTJiY0xYTmR2SVpWVHgxVUV3WWVKWVJVVm5FczFqeVBSOGFOU2tBM1I5d2pjNG9ERWtKb0UtRmVtSDNPN1BmaTFqYXNUOUFzeVgyTXBFck0yaUQ5YjFwY2JPVUYyR0gzbFdqTGNHNGhFZERCeGc",
+    "CBMiuwFBVV95cUxQSWNERUctckhXbWtLT1U3Y1l0Mm9BcF82MlVNUnhCbDV5V3VrekxNZElmcFpkQlZlb05PUVlVdjI0bHpCanEzRS1PTDVUZ3Z6QWFNei11SmJJS1I4ZDRJUkY1cFFqN2xmTEp3QnR4VWdhOVBTdHpoY2VURjhlZUM1TWhiN3JZZWk3QTIxNUQ2MTJmNDV0Q0VpRkxrTVVsLUM1SHJDSFFialIySDF0X2Y1Q3FhTTFUS3dJaXBj"
   ],
   "daily": {
     "d": "2026-12-26",
-    "ai": 56,
-    "staged": 1,
+    "ai": 58,
+    "staged": 2,
     "prio": 0,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-11-02T05:25:36.284131+00:00",
-      "t": "McGregor announces the end of his MMA career",
-      "names": [],
-      "img": "wash"
-    },
     {
       "ts": "2026-11-02T12:05:26.132447+00:00",
       "t": "Jake Paul to fight MMA star Cédric Doumbé in Dubai on Christmas Eve",
@@ -6401,6 +6395,19 @@
       "t": "Kayla Harrison Headlines UFC's Top Fighters of 2026",
       "names": [
         "harrison"
+      ],
+      "img": "photo"
+    },
+    {
+      "ts": "2026-12-26T18:17:59.182900+00:00",
+      "t": "Conor McGregor Tops UFC’s 2026 Anti-Doping Testing List",
+      "names": [
+        "conor",
+        "tops",
+        "anti",
+        "doping",
+        "testing",
+        "list"
       ],
       "img": "photo"
     }
