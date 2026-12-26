@@ -1,14 +1,13 @@
 {
   "v": 2,
-  "cursor": 47,
+  "cursor": 48,
   "staged_at": [
-    "2026-12-23T16:43:43.494415+00:00",
     "2026-12-24T16:37:48.101167+00:00",
     "2026-12-25T16:41:25.116107+00:00",
-    "2026-12-26T15:45:33.455103+00:00"
+    "2026-12-26T15:45:33.455103+00:00",
+    "2026-12-26T20:12:01.214526+00:00"
   ],
   "asked": [
-    "UFC Qatar had no ring girls. What is the most overrated part of a UFC broadcast?",
     "What is the most brutal injury stoppage in UFC history?",
     "Makhachev says his team did nothing wrong in the Merab hotel brawl. Who is most in the wrong here?",
     "What is the most cursed fight the UFC could book right now?",
@@ -47,33 +46,34 @@
     "Whose fans are the most delusional?",
     "Joe Rogan says Paddy Pimblett should fight for the UFC title next. Who should get the next lightweight title shot?",
     "What is the greatest UFC fight of 2026 so far?",
-    "Which UFC exit hurt the most to watch?"
+    "Which UFC exit hurt the most to watch?",
+    "Which heavyweight era wins a grand prix?"
   ],
   "last_entry": {
-    "q": "Which UFC exit hurt the most to watch?",
+    "q": "Which heavyweight era wins a grand prix?",
     "type": "poll",
     "options": [
       {
-        "label": "Ngannou",
-        "emoji": "👑",
+        "label": "Pride era",
+        "emoji": "🟥",
         "art": ""
       },
       {
-        "label": "Rousey",
-        "emoji": "🥋",
+        "label": "Cain JDS era",
+        "emoji": "🌋",
         "art": ""
       },
       {
-        "label": "Aldo",
-        "emoji": "🦅",
+        "label": "Stipe DC era",
+        "emoji": "🚒",
         "art": ""
       },
       {
-        "label": "Other (comment below)",
-        "emoji": "🤔",
+        "label": "Aspinall era",
+        "emoji": "🦾",
         "art": ""
       }
     ],
-    "gag": "A fighter lugging a giant duffel bag out of an arena while a title belt waves goodbye from behind glass"
+    "gag": "a snail doing a slow dramatic entrance down the octagon walkway with pyrotechnics"
   }
 }
