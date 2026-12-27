@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6bf236cee39f217d": 1798404854.272062,
     "14bbad5dc8e8cf7f": 1798404783.7296512,
     "4655904a2d9cb8a1": 1798404595.5788763,
     "065162f747c3a36d": 1798404549.1437275,
@@ -2498,8 +2499,7 @@
     "bccd6c5c09fdecb6": 1797559459.973548,
     "59d0be2a3304417a": 1797559434.3807092,
     "1b7f5d8019601844": 1797559434.3735225,
-    "00b7c8d2e9de6c26": 1797559434.3535714,
-    "1da39204d6813d76": 1797559368.1336997
+    "00b7c8d2e9de6c26": 1797559434.3535714
   },
   "initialized": true,
   "v": 4,
@@ -3457,6 +3457,12 @@
       "source": "boxingnews.com",
       "ts": "2026-12-27T20:30:43+00:00",
       "cluster": "c6a249b0b86"
+    },
+    {
+      "t": "Paddy Pimblett announces third stripe BJJ black belt promotion from Paul Rimmer",
+      "source": "Sherdog",
+      "ts": "2026-12-27T19:24:06+00:00",
+      "cluster": "c822e51568b"
     }
   ],
   "digest_items": [],
