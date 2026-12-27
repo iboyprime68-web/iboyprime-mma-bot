@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e4bc288ec7220087": 1798334522.5097265,
     "a62accfa8b1d4244": 1798334477.47009,
     "7a98ac5e90d2ed73": 1798334477.45753,
     "0f9c6024c0a8e695": 1798334411.967091,
@@ -2498,8 +2499,7 @@
     "0ece82390f820bd0": 1797513601.697288,
     "e1fedc8b4d51535a": 1797513474.3536434,
     "f6396a3709f6c21f": 1797513095.4108028,
-    "50f0ab0073e33bcf": 1797513026.6663706,
-    "96a10d5733bce079": 1797512899.43386
+    "50f0ab0073e33bcf": 1797513026.6663706
   },
   "initialized": true,
   "v": 4,
@@ -3415,6 +3415,12 @@
       "source": "Cageside Press",
       "ts": "2026-12-27T01:03:02+00:00",
       "cluster": "c20a150e98f"
+    },
+    {
+      "t": "Patricio Pitbull calls on Japanese fans to help secure fight on UFC Japan card",
+      "source": "Sherdog",
+      "ts": "2026-12-17T03:40:13+00:00",
+      "cluster": "c5ac885bdcd"
     }
   ],
   "digest_items": [],
