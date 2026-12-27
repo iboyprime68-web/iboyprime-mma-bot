@@ -1,5 +1,6 @@
 {
   "seen": {
+    "aab28b1e9e6c0bcc": 1798403719.882336,
     "74b3cd509e783e7e": 1798403653.0005054,
     "11c7f451cbc8279c": 1798403652.9914174,
     "a454d1b60b4b9e6d": 1798403609.5976312,
@@ -2498,8 +2499,7 @@
     "3daf1bfa2ef3d5e9": 1797550128.2396648,
     "8c8bd9965248c967": 1797549855.3970351,
     "dfc427bc6a5ceb88": 1797549791.8283346,
-    "23b8694b93b05706": 1797549499.2923436,
-    "1f1e217ebbb447a2": 1797549415.3878639
+    "23b8694b93b05706": 1797549499.2923436
   },
   "initialized": true,
   "v": 4,
@@ -3397,6 +3397,12 @@
       "source": "Sports Illustrated",
       "ts": "2026-12-27T20:00:11+00:00",
       "cluster": "cfad860efa1"
+    },
+    {
+      "t": "Demetrious Johnson questions KSI’s Jake Paul callout after Doumbe’s KO",
+      "source": "Sherdog",
+      "ts": "2026-12-27T20:07:12+00:00",
+      "cluster": "c213753a3ae"
     }
   ],
   "digest_items": [],
