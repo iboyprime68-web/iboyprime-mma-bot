@@ -2,13 +2,12 @@
   "v": 2,
   "cursor": 48,
   "staged_at": [
-    "2026-12-25T16:41:25.116107+00:00",
     "2026-12-26T15:45:33.455103+00:00",
     "2026-12-26T20:12:01.214526+00:00",
-    "2026-12-27T16:21:13.709009+00:00"
+    "2026-12-27T16:21:13.709009+00:00",
+    "2026-12-27T20:48:24.243300+00:00"
   ],
   "asked": [
-    "Makhachev says his team did nothing wrong in the Merab hotel brawl. Who is most in the wrong here?",
     "What is the most cursed fight the UFC could book right now?",
     "What is the most overrated part of a UFC broadcast?",
     "Which team split hurts a fighter the most in UFC history?",
@@ -47,33 +46,34 @@
     "What is the greatest UFC fight of 2026 so far?",
     "Which UFC exit hurt the most to watch?",
     "Which heavyweight era wins a grand prix?",
-    "What is the biggest buzzkill in MMA right now?"
+    "What is the biggest buzzkill in MMA right now?",
+    "What is the most embarrassing thing to happen to a UFC fighter in training?"
   ],
   "last_entry": {
-    "q": "What is the biggest buzzkill in MMA right now?",
+    "q": "What is the most embarrassing thing to happen to a UFC fighter in training?",
     "type": "poll",
     "options": [
       {
-        "label": "Asakura pullout",
-        "emoji": "🚫",
-        "art": "Empty hotel hallway, a single packed fight bag abandoned by the door, harsh spotlight"
+        "label": "Pork takedown",
+        "emoji": "🐷",
+        "art": "A heavyset fan floored a champion during a training drill, gym lights blazing, crowd howling"
       },
       {
-        "label": "Pyfer's rant",
-        "emoji": "😤",
-        "art": "Crumpled fight poster on a gym floor, one overhead light, heavy shadow"
+        "label": "KO'd by fan",
+        "emoji": "🥴",
+        "art": "A fighter flat on the gym mat, a fan standing over him, phone lights flashing"
       },
       {
-        "label": "Donation drama",
-        "emoji": "💸",
-        "art": "Cracked phone screen glowing with a blank donation page, dark room, one lamp"
+        "label": "Tapped to intern",
+        "emoji": "😳",
+        "art": "A fighter tapping out to a skinny training partner in a packed gym, spotlight on the mat"
       },
       {
         "label": "Other (comment below)",
-        "emoji": "🥱",
-        "art": "A fan asleep in a cage-side seat while a giant yawn cloud floats over the octagon"
+        "emoji": "🤦",
+        "art": "A fighter running from a mob of fans waving protein shakers and selfie sticks"
       }
     ],
-    "gag": "A referee holding a giant snooze button instead of a fight clock in an empty arena"
+    "gag": "A fighter hiding inside a locker from a fan holding a takedown drill whistle"
   }
 }
