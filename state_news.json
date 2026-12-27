@@ -1,5 +1,6 @@
 {
   "seen": {
+    "93c08140c55db3ce": 1798405573.695202,
     "9606bb720d27d7cb": 1798405503.4830265,
     "d488ee7479066fd2": 1798405503.4723592,
     "49ab83eec4aebb1b": 1798405478.3748982,
@@ -2498,8 +2499,7 @@
     "37b5d95290ec7748": 1797560084.261943,
     "bea29b4854cf8abc": 1797560038.5808601,
     "330f5e1c881bf720": 1797559972.556756,
-    "0c1e327fa276ca51": 1797559972.5344384,
-    "fc740cdd72acc577": 1797559906.7141128
+    "0c1e327fa276ca51": 1797559972.5344384
   },
   "initialized": true,
   "v": 4,
@@ -3487,6 +3487,12 @@
       "source": "Sports Illustrated",
       "ts": "2026-12-27T21:00:00+00:00",
       "cluster": "c86db9e6dc4"
+    },
+    {
+      "t": "Legendary MMA promotion Pancrase announces U.S. tournament",
+      "source": "MMA Mania",
+      "ts": "2026-12-27T21:00:00+00:00",
+      "cluster": "c13a5a5c1ba"
     }
   ],
   "digest_items": [],
