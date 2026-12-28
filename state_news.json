@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1f4a28f1c7756835": 1798483840.677041,
     "e66a7e9a644aa0db": 1798483771.3845797,
     "c8acbe00c6f2dbc2": 1798483771.3743472,
     "ce4f8f64ce4082f4": 1798483706.0261798,
@@ -2498,8 +2499,7 @@
     "9ed3330b994285da": 1797606043.7561462,
     "f10bd7f21540c1c3": 1797606043.7548287,
     "eff23ef5f7039746": 1797606043.7537427,
-    "0fd16ecb7a2c2cce": 1797606043.7536068,
-    "727e49f79a24ed9a": 1797606043.7534585
+    "0fd16ecb7a2c2cce": 1797606043.7536068
   },
   "initialized": true,
   "v": 4,
@@ -3307,6 +3307,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-28T14:15:23+00:00",
       "cluster": "cb58e19c60c"
+    },
+    {
+      "t": "UFC Legend Backs Islam Makhachev in Potential 2027 Title Fight",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-28T14:15:46+00:00",
+      "cluster": "c709ca52c6a"
     }
   ],
   "digest_items": [],
