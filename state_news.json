@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9c466895554a9413": 1798483629.4613247,
     "d91d71c1d1d49b44": 1798483604.0706003,
     "77c27cf61280d050": 1798483580.0305479,
     "e4f9fe17f119ca09": 1798483556.0398698,
@@ -2498,8 +2499,7 @@
     "f3359d4a008e83f8": 1797606043.7523484,
     "cfcac9cec0869eba": 1797606043.7514212,
     "ce0ee35a91c7b27c": 1797606043.7503955,
-    "259d689b0b8bbcca": 1797606043.7492573,
-    "c24e6919c9980a28": 1797606043.7482915
+    "259d689b0b8bbcca": 1797606043.7492573
   },
   "initialized": true,
   "v": 4,
@@ -3277,6 +3277,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-28T13:18:32+00:00",
       "cluster": "c4ba7488381"
+    },
+    {
+      "t": "UFC Best Submissions Of 2026: Murtazali Magomedov's Rare Twister Beats Paddy Pimblett",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-28T12:23:34+00:00",
+      "cluster": "cabb860ef98"
     }
   ],
   "digest_items": [],
