@@ -1,5 +1,6 @@
 {
   "seen": {
+    "09de80c9ba910c8b": 1798486665.8498118,
     "70a68f5c223a9c11": 1798486623.482405,
     "afdfdfef87ad4a85": 1798486375.943146,
     "1c23c003317fb380": 1798486351.1037536,
@@ -2498,8 +2499,7 @@
     "870af5d40c8c2ba9": 1797622870.2151601,
     "4a9a2efa1b916836": 1797622870.2128983,
     "deea8230536f7186": 1797622870.2111816,
-    "6430dac31868c463": 1797622870.2104473,
-    "206a02b0cdb1e89f": 1797622824.449364
+    "6430dac31868c463": 1797622870.2104473
   },
   "initialized": true,
   "v": 4,
@@ -3457,6 +3457,12 @@
       "source": "Sherdog",
       "ts": "2026-12-28T19:23:43+00:00",
       "cluster": "c193c45c59a"
+    },
+    {
+      "t": "Floyd Mayweather PPV price revealed and it’s dirt cheap (but tickets are through the roof)",
+      "source": "MMA Mania",
+      "ts": "2026-12-28T19:29:17+00:00",
+      "cluster": "cc7e05bfd57"
     }
   ],
   "digest_items": [],
