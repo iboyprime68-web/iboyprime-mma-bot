@@ -1,5 +1,6 @@
 {
   "seen": {
+    "62f86008e8466c8b": 1798484910.1798177,
     "80f0eaea5b994bf9": 1798484844.461974,
     "5ea528e20a91b6ec": 1798484844.453544,
     "17f3b692ca865310": 1798484844.452155,
@@ -2498,8 +2499,7 @@
     "d93586a00cca51bd": 1797608384.0495625,
     "b91ada1a06110afb": 1797608258.6596897,
     "1e744e2a487b40a3": 1797608258.6592112,
-    "336ee35182fd21b8": 1797608133.765336,
-    "ad88f414af29dd6d": 1797608111.362782
+    "336ee35182fd21b8": 1797608133.765336
   },
   "initialized": true,
   "v": 4,
@@ -3409,6 +3409,12 @@
       "source": "Sherdog",
       "ts": "2026-12-28T18:59:19+00:00",
       "cluster": "cff06b69388"
+    },
+    {
+      "t": "UFC Hall of Famer Khabib Nurmagomedov Details Ruthless Coaching Philosophy",
+      "source": "Sports Illustrated",
+      "ts": "2026-12-28T19:00:00+00:00",
+      "cluster": "c2630e965bc"
     }
   ],
   "digest_items": [],
