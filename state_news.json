@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b7693a607cf9130e": 1798484370.080782,
     "672d2a83d16d5381": 1798484305.4292414,
     "bdce013345e9d9ff": 1798484305.4258652,
     "9e63cff9b6fdaf58": 1798484305.4245865,
@@ -2498,8 +2499,7 @@
     "a2d7a3fac5052f42": 1797606303.5935926,
     "38ef35840c3ecaa0": 1797606303.5925286,
     "c97f357de4987638": 1797606303.5794597,
-    "8727d12dc56c7f5b": 1797606303.578449,
-    "a5bb4d34956c5872": 1797606238.377258
+    "8727d12dc56c7f5b": 1797606303.578449
   },
   "initialized": true,
   "v": 4,
@@ -3355,6 +3355,12 @@
       "source": "Haberler.com",
       "ts": "2026-12-28T18:11:15+00:00",
       "cluster": "ce04d4f8a77"
+    },
+    {
+      "t": "Alistair Overeem reveals game plan for Brock Lesnar UFC fight, which worked with surgical precision",
+      "source": "MMA Sucka",
+      "ts": "2026-12-28T18:15:24+00:00",
+      "cluster": "c38042d404f"
     }
   ],
   "digest_items": [],
