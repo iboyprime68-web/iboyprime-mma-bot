@@ -3550,7 +3550,6 @@
     0
   ],
   "yt_eval": [
-    "e11c5db5-749e-3582-86a9-355d02efe37f",
     "b8e70717-b3d5-3be2-b549-6f8b40d5f4b8",
     "6ec51511-c9e6-325e-947f-53fb10aeeb17",
     "https://www.mmafighting.com/526443/morning-report-template-dnp",
@@ -5049,25 +5048,17 @@
     "CBMiUEFVX3lxTFA0cDRBWEFCUW9lY2ZOTXVnZFI5Y0lxQVVsTXpqd2l0TmphRmdJR09MaW1FQVhERHlVVjNmNDBpcS1Ea0g5d0R3QTdhdnhHcTZS",
     "CBMihAFBVV95cUxNc0ZVa29CeGU4YllrSE90T3BsQmpiOEVXYjFQU2txNm9zX3hiWXp0aEh4QjlDS1BHbEIyTEZMT3JKUWZMbGNXUXhRRHdla3ROU0taclJ1aFYtalRwbEJXUEs5UzhTTE9ZUFl6NF9qanpCTTcxQ1FJTktjZ1dlWXB6RkRPTVM",
     "CBMiXkFVX3lxTE9Wd1lCT21ydDRoNU5WdUFEY2FscDZUMHJQRUVuVWlyVUY0ZGlib0dPTzlhaDZwYVYyQWNkMmxqOWk5Vk41NXRPblU2MHpLYi1oYnNjZDRuSzRkYzNfbkE",
-    "https://www.mmamania.com/?p=494469"
+    "https://www.mmamania.com/?p=494469",
+    "CBMiigFBVV95cUxNUHlvUjZQTHk1elZEbVEzWmhQVzIxVl9ORThLdDEwenM0NGkwRGltU0tMSjhyYTMzc3plY205RDdhOXpiOGFhODNRYllMWWg2ekpKU25YZ1hFYUY5NFdhRWV6SERPOEMycnZWVm9JRXJMZVRNUWdiMW4tWFVvXzU5Zzg0VG1qb1hXZ2c"
   ],
   "daily": {
     "d": "2026-12-29",
-    "ai": 66,
+    "ai": 68,
     "staged": 1,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-11-03T01:01:40.150005+00:00",
-      "t": "4 Opponents for Sean Strickland’s Next Title Fight",
-      "names": [
-        "strickland",
-        "imavov"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-11-03T01:41:31.805179+00:00",
       "t": "Carlos Prates Says Islam Makhachev ‘Chickened Out’ of UFC Fight",
@@ -6388,6 +6379,14 @@
         "masvidal"
       ],
       "img": "wash"
+    },
+    {
+      "ts": "2026-12-29T10:49:05.036245+00:00",
+      "t": "Sean Strickland Rebukes Trump Campaign Following Cuba Post",
+      "names": [
+        "strickland"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6544,14 +6543,15 @@
     "3e6d6f569fba2d93": 1798057581.8608832,
     "f13d21909df8ea1a": 1798142384.9614086,
     "2c2b0233737a9ceb": 1798144515.0752406,
-    "39351c910077d1b8": 1798229437.5215871
+    "39351c910077d1b8": 1798229437.5215871,
+    "e5e31ee7bd026e86": 1798541350.756159
   },
   "pinged_titles": [
     [
-      "Khabib Nurmagomedov publicly denies his divorce rumours",
-      1798229437.5215871,
+      "Sean Strickland Rebukes Trump Campaign Following Cuba Post",
+      1798541350.756159,
       [
-        "nurmagomedov"
+        "strickland"
       ]
     ]
   ]
