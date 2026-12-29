@@ -3520,7 +3520,6 @@
     0
   ],
   "yt_eval": [
-    "https://www.mmafighting.com/?p=526604",
     "https://bloodyelbow.com/?p=346334",
     "e2425b59-4d4a-3117-95e9-f67c9f7aa38d",
     "https://bloodyelbow.com/?p=346368",
@@ -5019,25 +5018,17 @@
     "06ec8275-bd5e-4ff8-b6c5-7b868805bed2",
     "https://bloodyelbow.com/?p=347685",
     "https://www.mmafighting.com/?p=528398",
-    "57f74bc5-63af-3f27-8d02-c0b339376aef"
+    "57f74bc5-63af-3f27-8d02-c0b339376aef",
+    "https://bloodyelbow.com/?p=347691"
   ],
   "daily": {
     "d": "2026-12-29",
-    "ai": 90,
-    "staged": 1,
+    "ai": 92,
+    "staged": 2,
     "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-11-03T01:41:31.805179+00:00",
-      "t": "Carlos Prates Says Islam Makhachev ‘Chickened Out’ of UFC Fight",
-      "names": [
-        "prates",
-        "makhachev"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-11-03T16:03:44.345535+00:00",
       "t": "Artem Lobov accuses Conor McGregor of sending people to burn his car, threaten 60-year-old mother with hammer",
@@ -6355,6 +6346,16 @@
       "t": "Sean Strickland Rebukes Trump Campaign Following Cuba Post",
       "names": [
         "strickland"
+      ],
+      "img": "photo"
+    },
+    {
+      "ts": "2026-12-29T18:41:36.103141+00:00",
+      "t": "Paddy Pimblett admits doubts over Ilia Topuria fight being next after getting UFC return timeframe",
+      "names": [
+        "pimblett",
+        "topuria",
+        "march"
       ],
       "img": "photo"
     }
