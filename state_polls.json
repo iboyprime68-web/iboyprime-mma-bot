@@ -2,13 +2,12 @@
   "v": 2,
   "cursor": 48,
   "staged_at": [
-    "2026-12-26T20:12:01.214526+00:00",
     "2026-12-27T16:21:13.709009+00:00",
     "2026-12-27T20:48:24.243300+00:00",
-    "2026-12-28T20:10:44.796329+00:00"
+    "2026-12-28T20:10:44.796329+00:00",
+    "2026-12-29T17:24:20.505496+00:00"
   ],
   "asked": [
-    "What is the most overrated part of a UFC broadcast?",
     "Which team split hurts a fighter the most in UFC history?",
     "Whose fall from the top hurts the most to watch in the UFC right now?",
     "Which division is the most stacked right now?",
@@ -47,33 +46,34 @@
     "Which heavyweight era wins a grand prix?",
     "What is the biggest buzzkill in MMA right now?",
     "What is the most embarrassing thing to happen to a UFC fighter in training?",
-    "Who is the most cooked fighter in the UFC right now?"
+    "Who is the most cooked fighter in the UFC right now?",
+    "Jon Jones keeps teasing a comeback. Which fight would actually be the biggest for his return?"
   ],
   "last_entry": {
-    "q": "Who is the most cooked fighter in the UFC right now?",
+    "q": "Jon Jones keeps teasing a comeback. Which fight would actually be the biggest for his return?",
     "type": "poll",
     "options": [
       {
-        "label": "Paulo Costa",
-        "emoji": "🥵",
-        "art": ""
-      },
-      {
-        "label": "Conor McGregor",
-        "emoji": "🩼",
-        "art": ""
-      },
-      {
-        "label": "Jake Paul",
+        "label": "Ngannou",
         "emoji": "🥊",
-        "art": ""
+        "art": "Two heavyweight silhouettes squaring off in a floodlit octagon, one massive and one lean"
+      },
+      {
+        "label": "Aspinall",
+        "emoji": "🦁",
+        "art": "A heavyweight belt resting on an empty stool inside a dark arena cage"
+      },
+      {
+        "label": "Pereira",
+        "emoji": "🏆",
+        "art": "A title belt on a table beside a heavy bag under a single spotlight"
       },
       {
         "label": "Other (comment below)",
-        "emoji": "🍳",
+        "emoji": "🤔",
         "art": ""
       }
     ],
-    "gag": "A fighter in full gear charred black inside a smoking frying pan, spatula hovering above"
+    "gag": "A confused goat wearing a tiny championship belt, staring at a phone full of fight offers"
   }
 }
