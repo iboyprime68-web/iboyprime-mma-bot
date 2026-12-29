@@ -1,5 +1,7 @@
 {
   "seen": {
+    "e392066e4c784fc2": 1798571854.276956,
+    "7799bb364418289c": 1798571854.2621412,
     "b098f6ae11e17e75": 1798571724.9664986,
     "dd35e10a7939dbaf": 1798571470.0038493,
     "5c6919c82d993436": 1798571342.8411958,
@@ -2497,9 +2499,7 @@
     "64c367da2e1ebed1": 1797678043.5996747,
     "d2db092bd1984fe3": 1797677754.9375722,
     "d32d792420ddc999": 1797677560.0782979,
-    "3d972e4d0ed3b257": 1797677434.776012,
-    "15bd6821f5f127df": 1797677186.6742406,
-    "a2fc10ad749875fa": 1797676998.9008713
+    "3d972e4d0ed3b257": 1797677434.776012
   },
   "initialized": true,
   "v": 4,
@@ -2569,12 +2569,6 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-27T20:39:49+00:00",
       "cluster": "c97f2160c9b"
-    },
-    {
-      "t": "Jaden Ortega says he’ll face Jonny Parsons in UFC debut on March 6",
-      "source": "Sherdog",
-      "ts": "2026-12-27T19:15:48+00:00",
-      "cluster": "c0c8e7be1ef"
     },
     {
       "t": "Cris Cyborg Takes On Julianna Pena At RAF 18",
@@ -3685,6 +3679,12 @@
       "source": "MMANews.com",
       "ts": "2026-12-29T18:56:12+00:00",
       "cluster": "c3d81fee221"
+    },
+    {
+      "t": "Arman Tsarukyan Open to Fighting Diego Lopes Next",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-29T18:52:24+00:00",
+      "cluster": "cf46b8d354b"
     }
   ],
   "digest_items": [],
