@@ -1,5 +1,9 @@
 {
   "seen": {
+    "4b61b541dfc8069b": 1798571275.273485,
+    "8429c4834ee1152f": 1798571275.2603598,
+    "e5afd4edcb942f16": 1798571275.259777,
+    "c483fdb0139c3e3a": 1798571275.2588634,
     "d6a32076444cece5": 1798571209.1518157,
     "6c3eb8df36ea3347": 1798571209.1463075,
     "a79ae3f2d9862798": 1798571209.1418476,
@@ -2495,11 +2499,7 @@
     "8ba764cf45a1c0ed": 1797676932.392367,
     "1fd921717820f52a": 1797676866.4560056,
     "ce2cc8eec943f1cb": 1797676866.4342594,
-    "85d7a9695ec0e7ac": 1797676800.0267653,
-    "2f3d623ec3c24456": 1797676734.8529022,
-    "a5ce619ee408917c": 1797676734.8452387,
-    "d114b56ac5a50f94": 1797676734.8377774,
-    "3ed9c1a02b1bcf8f": 1797676670.2155619
+    "85d7a9695ec0e7ac": 1797676800.0267653
   },
   "initialized": true,
   "v": 4,
@@ -2563,12 +2563,6 @@
       "source": "Sherdog",
       "ts": "2026-12-27T20:32:07+00:00",
       "cluster": "c3f219c4ddf"
-    },
-    {
-      "t": "Khabib Nurmagomedov calls online marriage rumors an ‘absolute lie’",
-      "source": "Sherdog",
-      "ts": "2026-12-27T19:07:03+00:00",
-      "cluster": "cbf0336192c"
     },
     {
       "t": "Michael Morales wants two UFC title defenses before a middleweight move",
@@ -3673,6 +3667,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-29T18:42:34+00:00",
       "cluster": "cade09f5fbf"
+    },
+    {
+      "t": "UFC Fight Night: Brady vs. Bonfim",
+      "source": "Verdict MMA",
+      "ts": "2026-12-29T19:02:14+00:00",
+      "cluster": "c53aa235bc9"
     }
   ],
   "digest_items": [],
