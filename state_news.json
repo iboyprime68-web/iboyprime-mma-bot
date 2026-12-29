@@ -1,5 +1,6 @@
 {
   "seen": {
+    "90a78f5eab94968c": 1798569668.2257676,
     "cb15732b15bedf84": 1798569642.3393927,
     "dbc1f44c76bf120d": 1798569617.4356856,
     "27b25104c235de02": 1798569592.5319118,
@@ -2498,8 +2499,7 @@
     "4260f47f3e88bff0": 1797656430.5024157,
     "167e9a299f3e3841": 1797656430.501036,
     "63cda4b547dc96f4": 1797656430.5006933,
-    "3c5e97e1a6fd5fee": 1797656430.498537,
-    "ebb42e7b2cb5fe73": 1797656430.496796
+    "3c5e97e1a6fd5fee": 1797656430.498537
   },
   "initialized": true,
   "v": 4,
@@ -3499,6 +3499,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-29T13:45:56+00:00",
       "cluster": "ceb8b56604c"
+    },
+    {
+      "t": "Predicting 2027 UFC Champions: Justin Gaethje Loses Belt, Makhachev Stays Put & More",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-29T13:22:26+00:00",
+      "cluster": "cf95f0d4348"
     }
   ],
   "digest_items": [],
