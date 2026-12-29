@@ -3538,7 +3538,6 @@
     0
   ],
   "yt_eval": [
-    "4ec343fe-5447-32de-8d0e-6170443fd6cc",
     "a1fcd3e9-4a5b-33d3-896b-71e38fcefe15",
     "3cd99fd0-9e02-36d8-a55c-1e2a7224338f",
     "https://www.sherdog.com/news/news/Daniel-Cormier-says-Sergei-Pavlovich-stayed-down-for-minutes-after-UFC-335-KO-203996",
@@ -5037,27 +5036,17 @@
     "CBMitAFBVV95cUxQVFhoS21uZ1VKTGczWk5UVlJ0V25mV0lobnpTbnlqZGo1MGotaFVPTVAzR2RDZlZuWG1WTnR5VGpqRHoxSl9oR2g2VkJVTDlXSzhKQ1VHOV9YZUY2NHJtcDVFS0FnMzB6TkZ4V0x2YnZjQ0dlUEVWVzEtYVpXZDB1M2JQRWVpSUtQcnFuTTdOMkJhX1lsYXBxa0lqY3VQdE81bXNieG5WcDZTeUxZeGxBZ082Y1LSAboBQVVfeXFMTVFGVFhfYm53UnVjMXhQNXdIek9nQ0M1TF9xVXktUTlzQW9rZy1vU2gzVWJsWHJyZWVIZWVlWVRxMGR6UUdNc1E1SDJmRXN3dGQwVEdLd19LSVhVZC1TQndOYi10TU1weFFocWVYbmtVdkw5WkxGX3p6eF8yM3BadFEya1djdUFNVmwyNUM1dVVFNWNTVi1ROWpfVGxGeHYxbVBTTUd4bTYxczRaSDFZSmEzXzhiMGZBcmFB",
     "https://www.sherdog.com/news/news/Jake-Paul-weighs-retirement-names-KSI-as-likely-opponent-if-he-returns-204138",
     "CBMi2gFBVV95cUxOODd4Zl9oRWNKdWpMTE1VUmlOTHA5cnptYWFSNzcyV3pHanpId2tOTURmanR3SUZOVDJQcUEyNTc2TTctdTJDaFVXdVh6Y18xczBOeXFodFJyaElwZUFVcGxhQ2NMdnR6NGwwbzl6Zjl0STc4eE1IS0pNMUFTbFRjUEl1c2FYdUxDeTNGTG9MdExiRXFCemtSVWZMOXhmSDVVd01ndmJibkktYnNwc1EtUDAzUWxaNmlQNXlsYlBGbFk1ZC1YQVc3RDJXdkwxXzZwZTRlUGp2WTBGUQ",
-    "https://www.sherdog.com/news/news/Jon-Jones-tempted-by-UFC-return-with-Ciryl-Gane-as-heavyweight-champion-204144"
+    "https://www.sherdog.com/news/news/Jon-Jones-tempted-by-UFC-return-with-Ciryl-Gane-as-heavyweight-champion-204144",
+    "CBMinAFBVV95cUxObzBpR1VHWXZVUmVNbW5qeFVOMlNOOTdsbDUyNURJOC1HVmJ5ZE5HaUdDaXhyZXVKZm1oa2ppVG5McUdoM2xaM0NTU3YtTk5aVkpDSXZvOUFLQXB4Mmk0VF94eHVjY1Azc0o1LXR2anhQNmFRWFZpcEhKbGpHa3pUU3NLMXF5bkk1T010SUV4alRvTFo4dzZJamRlZUQ"
   ],
   "daily": {
     "d": "2026-12-29",
-    "ai": 48,
-    "staged": 0,
+    "ai": 50,
+    "staged": 1,
     "prio": 0,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-11-03T00:54:37.363435+00:00",
-      "t": "Deal reached for Deontay Wilder to compete on Fury vs. Joshua undercard against current world champion",
-      "names": [
-        "wilder",
-        "fury",
-        "joshua",
-        "opetaia"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-11-03T01:01:40.150005+00:00",
       "t": "4 Opponents for Sean Strickland’s Next Title Fight",
@@ -6379,6 +6368,14 @@
         "trump"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2026-12-29T03:01:54.625825+00:00",
+      "t": "Jorge Masvidal And Other Cuban UFC Fighters Thank Trump for U.S. Airstrikes: 'Cuba Is One Step Closer'",
+      "names": [
+        "masvidal"
+      ],
+      "img": "wash"
     }
   ],
   "seed_pending": [],
