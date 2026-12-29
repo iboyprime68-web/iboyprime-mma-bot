@@ -1,5 +1,6 @@
 {
   "seen": {
+    "27b25104c235de02": 1798569592.5319118,
     "fb3c382b656e8f13": 1798569567.1324217,
     "a1e58e8ada3a942c": 1798569542.2603815,
     "63f39db86edd37ba": 1798569516.998196,
@@ -2498,8 +2499,7 @@
     "3c5e97e1a6fd5fee": 1797656430.498537,
     "ebb42e7b2cb5fe73": 1797656430.496796,
     "616da6b4b39176a8": 1797656430.4951627,
-    "f420da47f4047c70": 1797656430.4933898,
-    "e35f9bd908505612": 1797656430.492345
+    "f420da47f4047c70": 1797656430.4933898
   },
   "initialized": true,
   "v": 4,
@@ -3481,6 +3481,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-29T13:23:30+00:00",
       "cluster": "c8baf5ab7dd"
+    },
+    {
+      "t": "The 2026 MITHY Awards: MMA's best (and most serious) sendoff for the year that was",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-29T12:00:00+00:00",
+      "cluster": "c27f1d94c8d"
     }
   ],
   "digest_items": [],
