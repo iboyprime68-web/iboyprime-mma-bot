@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b77c5ba00a02619d": 1798510651.0289931,
     "7009f2553254233d": 1798510626.1628518,
     "e71fe25f21ec51b5": 1798510600.7918265,
     "24c032c2ac526cac": 1798510576.6093946,
@@ -2498,8 +2499,7 @@
     "16bea35cfa41f2fb": 1797623202.6218495,
     "2240811de38be53a": 1797623135.871152,
     "cb58b3d6f1edbd66": 1797623067.8266892,
-    "ed14db12077007d2": 1797623067.80612,
-    "df93b11677296b4b": 1797623001.798872
+    "ed14db12077007d2": 1797623067.80612
   },
   "initialized": true,
   "v": 4,
@@ -3313,6 +3313,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-28T16:00:04+00:00",
       "cluster": "c5451246c07"
+    },
+    {
+      "t": "Khabib Nurmagomedov reveals his coaching philosophy that led to Islam Makhachev’s title success",
+      "source": "Bloody Elbow",
+      "ts": "2026-12-28T17:00:00+00:00",
+      "cluster": "c953eaa42b1"
     }
   ],
   "digest_items": [],
