@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7009f2553254233d": 1798510626.1628518,
     "e71fe25f21ec51b5": 1798510600.7918265,
     "24c032c2ac526cac": 1798510576.6093946,
     "e4833e51b480dedb": 1798510551.8539972,
@@ -2498,8 +2499,7 @@
     "2240811de38be53a": 1797623135.871152,
     "cb58b3d6f1edbd66": 1797623067.8266892,
     "ed14db12077007d2": 1797623067.80612,
-    "df93b11677296b4b": 1797623001.798872,
-    "2c8decad5a370db1": 1797623001.7775443
+    "df93b11677296b4b": 1797623001.798872
   },
   "initialized": true,
   "v": 4,
@@ -3307,6 +3307,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-28T15:30:00+00:00",
       "cluster": "c9ac88ae5ed"
+    },
+    {
+      "t": "UFC Presented With Possible Title Eliminator Fight Featuring Feuding UFC Stars",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-28T16:00:04+00:00",
+      "cluster": "c5451246c07"
     }
   ],
   "digest_items": [],
