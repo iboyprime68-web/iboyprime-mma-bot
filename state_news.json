@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7800a72d74cb7391": 1798511085.2950695,
     "32cfcc8b2e1645ab": 1798511019.405024,
     "b625a282571c524e": 1798511019.3915136,
     "2c1425b63b12ece6": 1798511019.3888137,
@@ -2498,8 +2499,7 @@
     "352e27249cdf04b8": 1797624078.538151,
     "97f3043a5dc0eb7a": 1797624078.5376964,
     "0a5d99876934a9d0": 1797624078.5373056,
-    "bd9eeacd45b7242d": 1797624078.5356967,
-    "824b8a73e0d4733d": 1797624078.5353603
+    "bd9eeacd45b7242d": 1797624078.5356967
   },
   "initialized": true,
   "v": 4,
@@ -3403,6 +3403,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-28T22:43:54+00:00",
       "cluster": "cddf7f4302f"
+    },
+    {
+      "t": "Bad Intentions: Rafael Fiziev vs. Esteban Ribovics headlines UFC Vegas 126 on Feb. 27",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-28T23:00:00+00:00",
+      "cluster": "cb81f4595c6"
     }
   ],
   "digest_items": [],
