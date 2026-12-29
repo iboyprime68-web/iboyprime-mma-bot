@@ -1,5 +1,6 @@
 {
   "seen": {
+    "48a4c9469e81d374": 1798510700.1292508,
     "e0fc54fb1a78a5e0": 1798510675.1398046,
     "b77c5ba00a02619d": 1798510651.0289931,
     "7009f2553254233d": 1798510626.1628518,
@@ -2498,8 +2499,7 @@
     "76d4e5ec8527f83f": 1797623327.493322,
     "701a616c5db2ddde": 1797623202.640584,
     "16bea35cfa41f2fb": 1797623202.6218495,
-    "2240811de38be53a": 1797623135.871152,
-    "cb58b3d6f1edbd66": 1797623067.8266892
+    "2240811de38be53a": 1797623135.871152
   },
   "initialized": true,
   "v": 4,
@@ -3325,6 +3325,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-28T18:00:23+00:00",
       "cluster": "c127ccffd78"
+    },
+    {
+      "t": "Ex-UFC Champion Khamzat Chimaev Brutally Honest When Asked to Rank MMA Stars",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-28T17:53:32+00:00",
+      "cluster": "cfcc1310a45"
     }
   ],
   "digest_items": [],
