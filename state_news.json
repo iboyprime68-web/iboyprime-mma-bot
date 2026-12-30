@@ -3664,7 +3664,6 @@
     0
   ],
   "yt_eval": [
-    "08f31319-c8a1-3c16-89e3-5e5433f641aa",
     "CBMie0FVX3lxTE94WkFmZnpSYkFCcVpPRm5OalQ5WDdnNHJjRDJzVjY4OXh6Y0x3S2NpaFR0ZllIQ29ZMU9WSGZmVVNfUi1yT0NHSWZRUERPSXoxa2lUSURicDRIcWlzaXVvV0xKTnlhUk1RV3Y3ZzFiWWJveU9kSExpVF9KNA",
     "https://www.sherdog.com/news/news/Jake-Paul-mocks-FuryJoshua-audience-after-his-Joshua-fight-drew-more-204018",
     "CBMirAFBVV95cUxPQnEyTmUySzhMMVpYUFJiU1ZiR0VtNS0zbEI0YVNOaGNRcWdsWWRHampqWS1CSDVUYjdFNEpMWFJOdGFUb3dfUWZqVzBucHp1ZVhTWlNJVXFJdnhFemVMYVVmcmQtcnU2T3lfT3JkQU1oaHVleTV4OE5vcGR4bHFYUjdvT1RlLXdJeGFEdDYzNlR2RlJ3TVJ5WG53VU5MS2ZySTdHSlRrNDhZVnRl",
@@ -5163,26 +5162,17 @@
     "b62f723a-79bb-35f5-9cd6-f6b9ec8d3f53",
     "CBMipwFBVV95cUxNbzBmdnI0UmRGX3RISXYwa1c5NjhFNDZpdmk0YW42Zlpoc3RydTR0RkJUR3VtRDZPblBNM0JMSXJjV2hPaXJtRFNOZnNIUElhbzVmYzFISE5SOEVFbU5Ubkg0UmlLYjdRU002MEJDRzA5Vy05X3AzbVdRRVVBSmRKMDZBZzh3RlVkTDRmQ0dfYVF1UVZpTXo4VWhVQjVJeDFaLWppUV9yVQ",
     "CBMibEFVX3lxTFA3SVB5dEJEUDh5VTROc1dWVlRMR1FoTWg0SHBjaUs5cVhkbVNZZjBpZjVNWmlmVUZveVdCZVpTYjE4T2hLNGdPVmpxMzFNRW92T01wYWVrdFJlc1oxMUNoYlBRVFpac2RKdzNrNQ",
-    "CBMie0FVX3lxTE55UnVqZVVrbUhyYVl5dWU1ZUhhdkd0dm9YemFFcXNTZF90aW1aRlRVRVNhSW1GaWpXYlE0SGxRTGdRSTZzZkMtTFVqZ3BST2Nab0wzbGx1SENuLUozbjRkVXNqT2g0SEZyMUhOME45ODZCWXg4elR4U1lvOA"
+    "CBMie0FVX3lxTE55UnVqZVVrbUhyYVl5dWU1ZUhhdkd0dm9YemFFcXNTZF90aW1aRlRVRVNhSW1GaWpXYlE0SGxRTGdRSTZzZkMtTFVqZ3BST2Nab0wzbGx1SENuLUozbjRkVXNqT2g0SEZyMUhOME45ODZCWXg4elR4U1lvOA",
+    "https://www.sherdog.com/news/news/Islam-Makhachev-accuses-Ilia-Topuria-of-ducking-Arman-Tsarukyan-204151"
   ],
   "daily": {
     "d": "2026-12-30",
-    "ai": 15,
+    "ai": 17,
     "staged": 0,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-11-04T17:30:42.790221+00:00",
-      "t": "Joaquin Buckley calls out Dustin Poirier, Sean Strickland for use of racial slur, Poirier and Strickland respond",
-      "names": [
-        "buckley",
-        "poirier",
-        "strickland"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-11-04T22:30:13.322584+00:00",
       "t": "Terence Crawford attempts to hijack Floyd Mayweather’s comeback fight with 160lb offer",
@@ -6502,6 +6492,17 @@
         "streaming",
         "mayweather",
         "jan"
+      ],
+      "img": "photo"
+    },
+    {
+      "ts": "2026-12-30T00:25:46.661540+00:00",
+      "t": "Islam Makhachev accuses Ilia Topuria of ducking Arman Tsarukyan",
+      "names": [
+        "makhachev",
+        "topuria",
+        "arman",
+        "tsarukyan"
       ],
       "img": "photo"
     }
