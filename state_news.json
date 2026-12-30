@@ -1,5 +1,6 @@
 {
   "seen": {
+    "dc2fa469b14b8793": 1798668147.942113,
     "be8879a5316dd5d7": 1798668122.8655927,
     "4d53caef8cab5f3b": 1798668097.6539376,
     "623a15723ffdc082": 1798668071.5439615,
@@ -2498,8 +2499,7 @@
     "6272af02a6fb6601": 1797732167.21618,
     "49901446f0e41e30": 1797732167.2158585,
     "b6ecb9811ca95c56": 1797732167.2144492,
-    "d7b3be9c3ad79f05": 1797732167.2142055,
-    "6d1228f08cf98b03": 1797732100.3295503
+    "d7b3be9c3ad79f05": 1797732167.2142055
   },
   "initialized": true,
   "v": 4,
@@ -3757,6 +3757,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-30T19:41:03+00:00",
       "cluster": "ce730dbec87"
+    },
+    {
+      "t": "Video: Shara Bullet chokes Gegard Mousasi unconscious in Hype Armenia main event",
+      "source": "MMA Fighting",
+      "ts": "2026-12-30T20:36:31+00:00",
+      "cluster": "ca0919c7bf3"
     }
   ],
   "digest_items": [],
