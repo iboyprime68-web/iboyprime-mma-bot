@@ -1,5 +1,6 @@
 {
   "seen": {
+    "433b778df2487a89": 1798646063.9899576,
     "ffd8f19c655cb901": 1798646039.0242727,
     "53b3552c198defd5": 1798646039.008115,
     "bdef9375ffc9783f": 1798619441.4003463,
@@ -2498,8 +2499,7 @@
     "841ab1b74fec0fb7": 1797711084.8396068,
     "3ba1b806dd987052": 1797710770.2450929,
     "8d93e6340a68d787": 1797710770.2445831,
-    "8f684a3562e969e6": 1797710770.2434635,
-    "fa95fc338eda2d0a": 1797710643.2583094
+    "8f684a3562e969e6": 1797710770.2434635
   },
   "initialized": true,
   "v": 4,
@@ -3691,6 +3691,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-30T12:00:00+00:00",
       "cluster": "c72baa521b0"
+    },
+    {
+      "t": "Morning Report &#124; Logan Paul reacts to Jake Paul’s brutal knockout loss: ‘Turns out, the guy could swing’",
+      "source": "MMA Fighting",
+      "ts": "2026-12-30T13:27:15+00:00",
+      "cluster": "c184862d6fe"
     }
   ],
   "digest_items": [],
