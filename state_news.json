@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e7325f2cf67bd860": 1798589834.1830401,
     "c25fa4b18b14a5c6": 1798589808.5570793,
     "636fbe20d75967d2": 1798589781.8216834,
     "9df8e39da730e1c1": 1798589757.0772889,
@@ -2498,8 +2499,7 @@
     "a87ae0f6ea5ffe40": 1797695304.1647751,
     "20a34ef3efcab9cf": 1797695238.953046,
     "5ae3adf7a77d68d6": 1797695173.120304,
-    "7892bf0951ce18b2": 1797695107.8876169,
-    "88bbbeb3173d88c9": 1797695043.1474848
+    "7892bf0951ce18b2": 1797695107.8876169
   },
   "initialized": true,
   "v": 4,
@@ -3583,6 +3583,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-29T19:53:42+00:00",
       "cluster": "c7c079faff1"
+    },
+    {
+      "t": "Josh Hokit calls out podcaster, ex-NFL player Will Compton for wrestling match at RAF",
+      "source": "MMA Fighting",
+      "ts": "2026-12-29T21:16:52+00:00",
+      "cluster": "cf330fec80d"
     }
   ],
   "digest_items": [],
