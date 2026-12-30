@@ -1,5 +1,6 @@
 {
   "seen": {
+    "386de419b5fb30d5": 1798669236.0829813,
     "36cf80140bfacd71": 1798669151.3402839,
     "0a1663b83608a34d": 1798669151.3380885,
     "b7f9e1c5edf098fb": 1798669085.0889938,
@@ -2498,8 +2499,7 @@
     "2d0337bd4a96c71e": 1797753188.740212,
     "bb4a943b45bd1450": 1797753188.7346203,
     "9f7ea4a83f814aa5": 1797753123.8056645,
-    "6db3a2f68bbbc8df": 1797753123.7899764,
-    "4fc6b6da94b8db8c": 1797753079.2265747
+    "6db3a2f68bbbc8df": 1797753123.7899764
   },
   "initialized": true,
   "v": 4,
@@ -3865,6 +3865,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-30T22:12:47+00:00",
       "cluster": "c408e1bd1ab"
+    },
+    {
+      "t": "Latest UFC Vegas 125 fight card, start time, date and location &#124; Brady vs. Bonfim",
+      "source": "MMA Mania",
+      "ts": "2026-12-30T20:45:51+00:00",
+      "cluster": "cac76a46bc5"
     }
   ],
   "digest_items": [],
