@@ -1,5 +1,6 @@
 {
   "seen": {
+    "457c186ddc5c8ea7": 1798647508.451841,
     "6c149c706404fff3": 1798647442.718835,
     "76ee0b8df34200e2": 1798647375.919067,
     "c241bd2026b73da1": 1798647305.546577,
@@ -2498,8 +2499,7 @@
     "466a74974a6cdb2e": 1797722216.1399522,
     "f5d625bb60f8a8cb": 1797722151.2376564,
     "55ea07c91ac0d4b1": 1797722085.611258,
-    "a6b38c517ef88266": 1797722020.392693,
-    "a106d9c62415b950": 1797721954.8639445
+    "a6b38c517ef88266": 1797722020.392693
   },
   "initialized": true,
   "v": 4,
@@ -3829,6 +3829,12 @@
       "source": "MMANews.com",
       "ts": "2026-12-30T16:03:23+00:00",
       "cluster": "cfa150c3583"
+    },
+    {
+      "t": "MMA News Today: Ronda Rousey Pregnant, Dana White Sets TNT Plan, Pimblett Targets March",
+      "source": "MMANews.com",
+      "ts": "2026-12-30T16:03:24+00:00",
+      "cluster": "c9ce8e3a05c"
     }
   ],
   "digest_items": [],
