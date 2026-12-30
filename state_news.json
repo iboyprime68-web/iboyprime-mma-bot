@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1eb03465fad574e7": 1798618174.6235778,
     "9f59f123a5c6e517": 1798617920.0153236,
     "eb662bdb2d30fa06": 1798617920.0024579,
     "e5c126696ad5f99e": 1798617920.0014398,
@@ -2498,8 +2499,7 @@
     "c76279e2ccbcc590": 1797710578.9924445,
     "cda6fcc9ab9f4ead": 1797710578.9920514,
     "a7715db5a2e8e72c": 1797710578.9907336,
-    "a7d1db661050e6cc": 1797710578.9897609,
-    "e1f30d834eb9e02f": 1797710578.988936
+    "a7d1db661050e6cc": 1797710578.9897609
   },
   "initialized": true,
   "v": 4,
@@ -3787,6 +3787,12 @@
       "source": "PinkNews",
       "ts": "2026-12-30T08:00:49+00:00",
       "cluster": "c001b34e61f"
+    },
+    {
+      "t": "Super RIZIN 6 NYE: Live stream, results, video highlights &#124; Aoki vs. Sakuraba, 3 title bouts",
+      "source": "MMA Mania",
+      "ts": "2026-12-30T02:58:39+00:00",
+      "cluster": "caac891c339"
     }
   ],
   "digest_items": [],
