@@ -1,5 +1,7 @@
 {
   "seen": {
+    "0aede5353842bc13": 1798667982.99227,
+    "315ba6b69f86ae61": 1798667982.967832,
     "093ffbd4a294a6e5": 1798667957.359559,
     "3d406a4aaa99e639": 1798667957.337265,
     "eb09317974c69d42": 1798667957.3329182,
@@ -2497,9 +2499,7 @@
     "a11fe986c96ebcf6": 1797732100.31058,
     "5b6f2c4b498e2395": 1797732100.3092554,
     "58508fe98d5908bc": 1797732100.3079877,
-    "7a2ddf41dd10b6e4": 1797732100.3067148,
-    "1431cd62198e6be3": 1797732100.3052561,
-    "c493feff1c564eb5": 1797731474.611843
+    "7a2ddf41dd10b6e4": 1797732100.3067148
   },
   "initialized": true,
   "v": 4,
@@ -3727,6 +3727,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-30T19:38:14+00:00",
       "cluster": "c97b213aead"
+    },
+    {
+      "t": "Arman vs. Cejudo postponed, Islam Makhachev vs. Jason Jackson now headlines RAF 17 in Charlotte",
+      "source": "MMA Mania",
+      "ts": "2026-12-30T18:47:49+00:00",
+      "cluster": "c77cea9bd79"
     }
   ],
   "digest_items": [],
