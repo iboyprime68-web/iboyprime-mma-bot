@@ -1,5 +1,6 @@
 {
   "seen": {
+    "599f6f8153000cfb": 1798617589.126867,
     "41e475f55194dded": 1798617542.1807098,
     "6b3be4884d83efdf": 1798617515.9619834,
     "35c730e4db5363d5": 1798617441.2388837,
@@ -2498,8 +2499,7 @@
     "ac49fc3f76fcc2e4": 1797709612.770367,
     "3d63e3dee53875d8": 1797709546.2946677,
     "c004aa60b361edc4": 1797709546.2828374,
-    "4d7af9abbf62df91": 1797709546.281649,
-    "9399cf11d38914e7": 1797709479.9487777
+    "4d7af9abbf62df91": 1797709546.281649
   },
   "initialized": true,
   "v": 4,
@@ -3763,6 +3763,12 @@
       "source": "Sherdog",
       "ts": "2026-12-30T01:38:41+00:00",
       "cluster": "ca97b0b00a4"
+    },
+    {
+      "t": "UFC Vet Luke Barnatt Loses Return Fight He Cut 50 Pounds in 10 Weeks For",
+      "source": "EssentiallySports",
+      "ts": "2026-12-30T07:38:00+00:00",
+      "cluster": "c11b4cf170f"
     }
   ],
   "digest_items": [],
