@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5c547de23a44eacd": 1798589885.004344,
     "5d66b13a5270a2a8": 1798589858.7674026,
     "8cba8e161e7d5720": 1798589858.7549462,
     "e7325f2cf67bd860": 1798589834.1830401,
@@ -2498,8 +2499,7 @@
     "e6de93bc7419da8f": 1797695373.0451446,
     "25cd412642b39871": 1797695373.042915,
     "6686ad504a740bfc": 1797695348.1588418,
-    "a87ae0f6ea5ffe40": 1797695304.1647751,
-    "20a34ef3efcab9cf": 1797695238.953046
+    "a87ae0f6ea5ffe40": 1797695304.1647751
   },
   "initialized": true,
   "v": 4,
@@ -3595,6 +3595,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-29T22:22:13+00:00",
       "cluster": "c4a1d6d1c7a"
+    },
+    {
+      "t": "MMA Junkie's 2026 Comeback of the Year: Carlos Ulberg def. Jiri Prochazka",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-29T20:30:18+00:00",
+      "cluster": "c3fb6345d5e"
     }
   ],
   "digest_items": [],
