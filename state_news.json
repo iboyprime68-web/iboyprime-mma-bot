@@ -1,5 +1,8 @@
 {
   "seen": {
+    "b7f9e1c5edf098fb": 1798669085.0889938,
+    "9e261b9bb11a86a6": 1798669085.0815763,
+    "e6ad6155c0b8996e": 1798669085.0627463,
     "640133989dbf5117": 1798669018.1376176,
     "ab054c0f39e431b4": 1798669018.1158621,
     "fb24bcd1218ac7c8": 1798669018.114341,
@@ -2496,10 +2499,7 @@
     "6db3a2f68bbbc8df": 1797753123.7899764,
     "4fc6b6da94b8db8c": 1797753079.2265747,
     "b2158a7a8356d23d": 1797753079.2095659,
-    "15444ed1ba134ad2": 1797753054.8594778,
-    "69e2af718300076b": 1797753054.8441262,
-    "97bebcb36bb9a693": 1797752990.096348,
-    "55c25460969eeb0c": 1797752990.08161
+    "15444ed1ba134ad2": 1797753054.8594778
   },
   "initialized": true,
   "v": 4,
@@ -2539,12 +2539,6 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-29T01:00:00+00:00",
       "cluster": "c1a7b28d473"
-    },
-    {
-      "t": "UFC's Joe Rogan Offers Passionate Pick for Carlos Prates-Michael Morales",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-28T22:17:57+00:00",
-      "cluster": "c653653df7e"
     },
     {
       "t": "Jon Jones Comments on State of UFC Heavyweight Division",
@@ -3865,6 +3859,12 @@
       "source": "MMA Sucka",
       "ts": "2026-12-30T22:07:52+00:00",
       "cluster": "cf9171e448e"
+    },
+    {
+      "t": "UFC icon questions Cedric Doumbe being ignored after KO win",
+      "source": "MMA Sucka",
+      "ts": "2026-12-30T22:12:47+00:00",
+      "cluster": "c408e1bd1ab"
     }
   ],
   "digest_items": [],
