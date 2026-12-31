@@ -1,5 +1,6 @@
 {
   "seen": {
+    "980df0917f58b94c": 1798742739.873476,
     "a28e01323ca849e7": 1798742673.09548,
     "f1762a1a78504cd0": 1798742606.2868204,
     "522d2b685005189e": 1798742539.2481534,
@@ -2498,8 +2499,7 @@
     "ccb28b117df473fc": 1797808606.1129203,
     "de6f091f58d24643": 1797808540.6352258,
     "5d320938832cb5c6": 1797808540.6208913,
-    "d3b649d6fc20c96d": 1797808475.6422193,
-    "a80c3281c14f44aa": 1797808475.6282218
+    "d3b649d6fc20c96d": 1797808475.6422193
   },
   "initialized": true,
   "v": 4,
@@ -2551,12 +2551,6 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-29T19:25:20+00:00",
       "cluster": "c9034981ca4"
-    },
-    {
-      "t": "UFC schedule: Every fight announced for 2027",
-      "source": "The Independent",
-      "ts": "2026-12-29T18:44:49+00:00",
-      "cluster": "caa44c82368"
     },
     {
       "t": "Hype Armenia weigh ins: Shara Bullet stares down Gegard Mousasi, Arman faces off with Giga Chikadze (Video)",
@@ -3823,6 +3817,12 @@
       "source": "MMANews.com",
       "ts": "2026-12-31T17:51:11+00:00",
       "cluster": "c69f3ccd69d"
+    },
+    {
+      "t": "RIZIN Takes On UFC's Japan Return With First U.S. Event And Ren Hiramoto In Hawaii",
+      "source": "MMANews.com",
+      "ts": "2026-12-31T17:53:12+00:00",
+      "cluster": "c702dbcb987"
     }
   ],
   "digest_items": [],
