@@ -1,5 +1,6 @@
 {
   "seen": {
+    "f0a33940ce34dc0b": 1798742134.1473188,
     "d1898d7eebfe9658": 1798742107.980007,
     "921773caef1c98c2": 1798742082.508777,
     "784941d03f5775a9": 1798742057.554299,
@@ -2498,8 +2499,7 @@
     "417dca0db9873baf": 1797797016.80293,
     "a805341682aceb88": 1797796951.1882145,
     "949c0bd8c8e11eee": 1797796951.1715326,
-    "ac6f0159abb3b9af": 1797796951.1708992,
-    "a058b480a9e780ce": 1797796885.740269
+    "ac6f0159abb3b9af": 1797796951.1708992
   },
   "initialized": true,
   "v": 4,
@@ -3775,6 +3775,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-31T18:17:11+00:00",
       "cluster": "cdf6f2deff7"
+    },
+    {
+      "t": "RIZIN confirms Hawaii event on same day as UFC Japan: 'See which one captures your hearts'",
+      "source": "MMA Mania",
+      "ts": "2026-12-31T13:15:30+00:00",
+      "cluster": "cde6822bd0d"
     }
   ],
   "digest_items": [],
