@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6f447cdad8638613": 1798742267.4916134,
     "4ef7269f4a09dfe9": 1798742200.779772,
     "f0a33940ce34dc0b": 1798742134.1473188,
     "d1898d7eebfe9658": 1798742107.980007,
@@ -2498,8 +2499,7 @@
     "4069564048c7d805": 1797808338.589082,
     "021a3aba56aa3f7d": 1797797016.8040566,
     "417dca0db9873baf": 1797797016.80293,
-    "a805341682aceb88": 1797796951.1882145,
-    "949c0bd8c8e11eee": 1797796951.1715326
+    "a805341682aceb88": 1797796951.1882145
   },
   "initialized": true,
   "v": 4,
@@ -2509,12 +2509,6 @@
       "source": "Sherdog",
       "ts": "2026-12-29T18:59:36+00:00",
       "cluster": "cd9ea89d95a"
-    },
-    {
-      "t": "Jake Paul Wants Jon Jones vs. Francis Ngannou in Blockbuster Heavyweight Fight, but There’s a Major Problem",
-      "source": "MyMMANews",
-      "ts": "2026-12-29T18:37:18+00:00",
-      "cluster": "c1bc7c6a8f1"
     },
     {
       "t": "MMA vet names the biggest threat to UFC champion Carlos Ulberg other than Navajo Stirling",
@@ -3787,6 +3781,12 @@
       "source": "Yahoo Sports",
       "ts": "2026-12-31T17:28:58+00:00",
       "cluster": "c12b21ba0c8"
+    },
+    {
+      "t": "Joe Rogan Credits Max Holloway’s Elite Cardio for His Ability to Melt Opponents",
+      "source": "MMA Sucka",
+      "ts": "2026-12-31T17:38:03+00:00",
+      "cluster": "c63e3f66e05"
     }
   ],
   "digest_items": [],
