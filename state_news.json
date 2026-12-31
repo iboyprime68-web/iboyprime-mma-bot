@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d1898d7eebfe9658": 1798742107.980007,
     "921773caef1c98c2": 1798742082.508777,
     "784941d03f5775a9": 1798742057.554299,
     "3fb8fd744d30e7a4": 1798742057.5362706,
@@ -2498,8 +2499,7 @@
     "a805341682aceb88": 1797796951.1882145,
     "949c0bd8c8e11eee": 1797796951.1715326,
     "ac6f0159abb3b9af": 1797796951.1708992,
-    "a058b480a9e780ce": 1797796885.740269,
-    "afdad6da81a63826": 1797796885.7244236
+    "a058b480a9e780ce": 1797796885.740269
   },
   "initialized": true,
   "v": 4,
@@ -3769,6 +3769,12 @@
       "source": "Bloody Elbow",
       "ts": "2026-12-31T18:00:00+00:00",
       "cluster": "c375de3948e"
+    },
+    {
+      "t": "Anything but fighting: Drew Dober loves Mass Effect, Batman, shares video game picks",
+      "source": "MMA Fighting",
+      "ts": "2026-12-31T18:17:11+00:00",
+      "cluster": "cdf6f2deff7"
     }
   ],
   "digest_items": [],
