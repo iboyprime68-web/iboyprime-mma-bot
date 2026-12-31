@@ -3862,7 +3862,6 @@
     0
   ],
   "yt_eval": [
-    "CBMi-wFBVV95cUxPT1pDbHpwd0MtaXRuMHJvbFFpb1l0UXBkQkpEdGdBSXRCNUtraDcyTGQtWnhldXhOUWRIQ19XZVlhVkpaQk4wZ3FCS1U1Z1RpS2dLc1lQd0dZTnhmY2ZyN1dlQ2ttQW1ycWtva1FFVGZjQ0UtdE5lWlRFRnVNNFVZSFNHUW9OSmNiSHhtZ2wzenRzblU3aWVXVTZMY0pKUlllX2QxWVFjREF4LUQtdUp2NnRJQ0c3a3J2VlZiUEQzMXUyempESDlNZEh4R2h1YWlpXzFPcGpQWE1vTFhmUEtPcElVeFlJLWlOTTcwZVVEaXloMU9HWWVLWTBwbw",
     "CBMijAFBVV95cUxPcEY1NjVrVkMzQWNlZ0VSYlNHYUVaZ1NIN1JQRzNabDFQX1IwVE9uYlRnVUJyMjJEbDhUVHBrRzJya3NUZWg2YkZwc2VVV0Q3RFhldGREUDctdnZsZ1hyWEtQMFBWU3FLZ2ZuaFBaT0R0bHBQbVdVbzRNOGZ3dzdSaGJ6eEQ3Qi03VVpySQ",
     "CBMijAFBVV95cUxNVGdqcWYtLUM4VXJtSnNCYk5ES3l0MEwwM2VaWTFnMjI0OTJacDRBU0o2dWdORi1TVU9ydnFFa21DUGRzZ0gxOUVDTUFRcjd1OEtJOW1EZWloNXlfV1Qyc2lsM3RPZ3JkUmY2RmpZeUFzcXFIckNLZmYyTHRIVzMxMVlFZmc0WFBfRXpXNw",
     "CBMiekFVX3lxTE1zSzdrbFMxdFprWl9WdU40MXdZUjN0SWRSSW5ZQ3pUeDE0WW90T2R3emFFWmxOYjBidVZtNFlCNnRvb3dPY0xrLTNFeC1QX2pkOGZLdDRPNUgwME1aUHNud0pkTFlpM3VzQ0JPSTBrbS1EZmxzRzlLU1JB",
@@ -5361,27 +5360,17 @@
     "https://bloodyelbow.com/?p=347752",
     "0b57445b-fe1f-3abb-b012-e1be134b2402",
     "d626c889-8cb9-46a8-9fbf-2fdff9ad73ab",
-    "d46bf6da-c9c1-3a7c-bfc1-7a4ce72e0a6b"
+    "d46bf6da-c9c1-3a7c-bfc1-7a4ce72e0a6b",
+    "CBMiYkFVX3lxTE9uU2t6NzNBV0VwajlDM0Z0ZXhmelVjUTJpNlZ1OUpMaXdaSDI2bFVBMkUzQ0NMZVhKNWZJRllIVUxFTG9hMEJOc2lZOEpUWUtTTVppZ1owVXc1RlZSRmZ2UW93"
   ],
   "daily": {
     "d": "2026-12-31",
-    "ai": 6,
+    "ai": 8,
     "staged": 0,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-11-05T12:14:26.918568+00:00",
-      "t": "Dana White Hints at Alexander Volkanovski vs Justin Gaethje Title Fight and Ilia Topuria's Return",
-      "names": [
-        "white",
-        "volkanovski",
-        "gaethje",
-        "topuria"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-11-06T00:58:10.665319+00:00",
       "t": "Stephen Thompson Confirms Retirement Following UFC 334",
@@ -6700,6 +6689,16 @@
         "topuria",
         "khabib",
         "ilia"
+      ],
+      "img": "photo"
+    },
+    {
+      "ts": "2026-12-31T02:23:19.347367+00:00",
+      "t": "Strickland defeats Chimaev by decision at outdoor White House event",
+      "names": [
+        "strickland",
+        "chimaev",
+        "house"
       ],
       "img": "photo"
     }
