@@ -2,13 +2,12 @@
   "v": 2,
   "cursor": 48,
   "staged_at": [
-    "2026-12-27T20:48:24.243300+00:00",
     "2026-12-28T20:10:44.796329+00:00",
     "2026-12-29T17:24:20.505496+00:00",
-    "2026-12-30T17:08:42.680217+00:00"
+    "2026-12-30T17:08:42.680217+00:00",
+    "2026-12-31T17:21:20.721859+00:00"
   ],
   "asked": [
-    "Whose fall from the top hurts the most to watch in the UFC right now?",
     "Which division is the most stacked right now?",
     "Who is the most overrated wrestler in the UFC right now?",
     "What is the most stacked division in the UFC right now?",
@@ -47,33 +46,34 @@
     "What is the most embarrassing thing to happen to a UFC fighter in training?",
     "Who is the most cooked fighter in the UFC right now?",
     "Jon Jones keeps teasing a comeback. Which fight would actually be the biggest for his return?",
-    "Jon Jones says a UFC return is unlikely going into 2027. What is the greatest fight to end his career on?"
+    "Jon Jones says a UFC return is unlikely going into 2027. What is the greatest fight to end his career on?",
+    "RIZIN is running a Hawaii card the same weekend as UFC Japan. Which promotion puts on the better show right now?"
   ],
   "last_entry": {
-    "q": "Jon Jones says a UFC return is unlikely going into 2027. What is the greatest fight to end his career on?",
+    "q": "RIZIN is running a Hawaii card the same weekend as UFC Japan. Which promotion puts on the better show right now?",
     "type": "poll",
     "options": [
       {
-        "label": "Aspinall",
-        "emoji": "🦁",
-        "art": ""
+        "label": "RIZIN",
+        "emoji": "🇯🇵",
+        "art": "A packed Japanese arena, spotlights on a ring, a giant banner hanging over the entrance"
       },
       {
-        "label": "Ngannou",
-        "emoji": "💥",
-        "art": ""
+        "label": "UFC",
+        "emoji": "🦅",
+        "art": "A giant octagon cage glowing under arena lights with a roaring crowd behind it"
       },
       {
-        "label": "Pereira",
-        "emoji": "🗿",
-        "art": ""
+        "label": "One Championship",
+        "emoji": "🥋",
+        "art": "A fighter mid flying knee in a brightly lit ring, crowd blurred behind"
       },
       {
         "label": "Other (comment below)",
-        "emoji": "🤷",
-        "art": ""
+        "emoji": "🍍",
+        "art": "A pineapple wearing a tiny championship belt, grinning on a beach at sunset"
       }
     ],
-    "gag": "A dusty championship belt sitting on a rocking chair, retirement hat hanging off the horn"
+    "gag": "A pineapple wearing a tiny championship belt, grinning on a beach at sunset"
   }
 }
