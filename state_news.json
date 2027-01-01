@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9061c5b97bf73e6e": 1798843516.8156364,
     "d9b13507a8e46e61": 1798843449.8432071,
     "37afce33e0fd2d10": 1798843449.8334126,
     "f1f833af4d7eb294": 1798843383.604443,
@@ -2498,8 +2499,7 @@
     "2f50e05416664752": 1797890914.7903006,
     "11bb491f8243f241": 1797890914.790158,
     "0e0c123a67a769d4": 1797890863.8259077,
-    "da283a9248dfbace": 1797890723.6235175,
-    "9bf7284209dc3a54": 1797890723.611328
+    "da283a9248dfbace": 1797890723.6235175
   },
   "initialized": true,
   "v": 4,
@@ -3607,6 +3607,12 @@
       "source": "Yahoo Sports",
       "ts": "2027-01-01T18:50:49+00:00",
       "cluster": "c5cfadcc0af"
+    },
+    {
+      "t": "Which current UFC champion is losing their belt in 2027? Ranking the most likely culprits",
+      "source": "Yahoo Sports",
+      "ts": "2027-01-01T19:03:05+00:00",
+      "cluster": "c4c8a31ed41"
     }
   ],
   "digest_items": [],
