@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3092e80aa09f09ff": 1798821041.4369307,
     "e0f0747d8c6e6b19": 1798821016.7086825,
     "a347c9a1dfc6e520": 1798820991.8627489,
     "fee1976ceb54e929": 1798820961.6122844,
@@ -2498,8 +2499,7 @@
     "cdf91767045f6c80": 1797888761.4061043,
     "aa91030435a88f41": 1797860222.9712672,
     "8885c62569761e7b": 1797859973.5118968,
-    "8955d9c6edafa669": 1797859909.5817833,
-    "15c612d695e52f85": 1797859535.6123583
+    "8955d9c6edafa669": 1797859909.5817833
   },
   "initialized": true,
   "v": 4,
@@ -3649,6 +3649,12 @@
       "source": "Yahoo Sports",
       "ts": "2027-01-01T12:09:00+00:00",
       "cluster": "c0bfd17ac7b"
+    },
+    {
+      "t": "Video: A.J. McKee finds out from Kick stream he’s been cut from PFL after MVP transition, teases move to UFC",
+      "source": "MMA Fighting",
+      "ts": "2027-01-01T14:31:30+00:00",
+      "cluster": "cb29c6917b2"
     }
   ],
   "digest_items": [],
