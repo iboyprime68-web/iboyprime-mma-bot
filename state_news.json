@@ -1,5 +1,8 @@
 {
   "seen": {
+    "7c2381fbbcf6a8e9": 1798821967.1600604,
+    "c31703744707f32f": 1798821967.1510096,
+    "61d76696f9179c1c": 1798821967.1488113,
     "de1d4f9906bd4586": 1798821898.9722207,
     "5fa6c68ed57cb0cc": 1798821854.5844638,
     "991a8498983263ac": 1798821830.006624,
@@ -2496,10 +2499,7 @@
     "bf64ee89196cb284": 1797889489.4671264,
     "59a123f5ac53aa03": 1797889422.1135843,
     "5ea44740a25b84bc": 1797889381.1521947,
-    "e8fcd68c99905e58": 1797889355.341136,
-    "a65ee389e5591393": 1797889288.2547774,
-    "f92c7513df762e71": 1797889210.9068718,
-    "7fba2dad9d871f49": 1797889142.9735343
+    "e8fcd68c99905e58": 1797889355.341136
   },
   "initialized": true,
   "v": 4,
@@ -2509,12 +2509,6 @@
       "source": "MMA Fighting",
       "ts": "2026-12-30T17:35:16+00:00",
       "cluster": "c701f99f4bb"
-    },
-    {
-      "t": "UFC Hall of Famer Ronda Rousey announces she's pregnant with 3rd baby",
-      "source": "Yahoo Sports",
-      "ts": "2026-12-30T16:45:15+00:00",
-      "cluster": "c94a9b75cb0"
     },
     {
       "t": "Islam Makhachev debut headlines RAF 17, opponent revealed",
@@ -3715,6 +3709,12 @@
       "source": "MMA Sucka",
       "ts": "2027-01-01T16:23:45+00:00",
       "cluster": "c8da1561f1e"
+    },
+    {
+      "t": "Leon Edwards’ brother Fabian Edwards among PFL fighters released as sweeping cuts made at MVP MMA",
+      "source": "Bloody Elbow",
+      "ts": "2027-01-01T16:38:43+00:00",
+      "cluster": "c23f01a67d8"
     }
   ],
   "digest_items": [],
