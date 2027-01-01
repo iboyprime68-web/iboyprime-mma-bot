@@ -1,5 +1,6 @@
 {
   "seen": {
+    "788e9c0a762dcd16": 1798762061.8754876,
     "2a11d027d3fc1c1e": 1798762037.9879477,
     "4b3e4c0942de86ef": 1798762013.1281776,
     "f0936b12bcc44a87": 1798762013.0781307,
@@ -2498,8 +2499,7 @@
     "d96de47a21cbc0a9": 1797828695.2937202,
     "ff2ab2c7f0ef1237": 1797828695.2743084,
     "f1a4b5a31d9c9890": 1797828695.2727575,
-    "151dc4fb2c47a8ed": 1797828626.5772197,
-    "5c2195458b9cf18d": 1797828626.5588932
+    "151dc4fb2c47a8ed": 1797828626.5772197
   },
   "initialized": true,
   "v": 4,
@@ -2521,12 +2521,6 @@
       "source": "Sherdog",
       "ts": "2026-12-30T00:46:12+00:00",
       "cluster": "c102268a596"
-    },
-    {
-      "t": "Dan Hardy explains why Jake Paul underestimated Cedric Doumbe’s power",
-      "source": "Sherdog",
-      "ts": "2026-12-30T00:07:39+00:00",
-      "cluster": "c853876f26a"
     },
     {
       "t": "UFC 335 Fallout: Lopes KOs Oliveira in 58 Seconds",
@@ -3841,6 +3835,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-31T19:13:35+00:00",
       "cluster": "c07f49597aa"
+    },
+    {
+      "t": "MVP announces cuts as it is ‘reshaping the PFL roster’; heavyweight champion Sergei Bilostenniy let go",
+      "source": "MMA Fighting",
+      "ts": "2026-12-31T19:42:19+00:00",
+      "cluster": "c60933edfd5"
     }
   ],
   "digest_items": [],
