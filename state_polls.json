@@ -1,14 +1,13 @@
 {
   "v": 2,
-  "cursor": 48,
+  "cursor": 49,
   "staged_at": [
-    "2026-12-28T20:10:44.796329+00:00",
     "2026-12-29T17:24:20.505496+00:00",
     "2026-12-30T17:08:42.680217+00:00",
-    "2026-12-31T17:21:20.721859+00:00"
+    "2026-12-31T17:21:20.721859+00:00",
+    "2027-01-01T17:36:05.069785+00:00"
   ],
   "asked": [
-    "Which division is the most stacked right now?",
     "Who is the most overrated wrestler in the UFC right now?",
     "What is the most stacked division in the UFC right now?",
     "Which redemption arc are you most invested in right now?",
@@ -47,33 +46,34 @@
     "Who is the most cooked fighter in the UFC right now?",
     "Jon Jones keeps teasing a comeback. Which fight would actually be the biggest for his return?",
     "Jon Jones says a UFC return is unlikely going into 2027. What is the greatest fight to end his career on?",
-    "RIZIN is running a Hawaii card the same weekend as UFC Japan. Which promotion puts on the better show right now?"
+    "RIZIN is running a Hawaii card the same weekend as UFC Japan. Which promotion puts on the better show right now?",
+    "Who is the best pure wrestler to enter MMA?"
   ],
   "last_entry": {
-    "q": "RIZIN is running a Hawaii card the same weekend as UFC Japan. Which promotion puts on the better show right now?",
+    "q": "Who is the best pure wrestler to enter MMA?",
     "type": "poll",
     "options": [
       {
-        "label": "RIZIN",
-        "emoji": "🇯🇵",
-        "art": "A packed Japanese arena, spotlights on a ring, a giant banner hanging over the entrance"
+        "label": "Merab Dvalishvili",
+        "emoji": "🚜",
+        "art": ""
       },
       {
-        "label": "UFC",
-        "emoji": "🦅",
-        "art": "A giant octagon cage glowing under arena lights with a roaring crowd behind it"
+        "label": "Yoel Romero",
+        "emoji": "💪",
+        "art": ""
       },
       {
-        "label": "One Championship",
-        "emoji": "🥋",
-        "art": "A fighter mid flying knee in a brightly lit ring, crowd blurred behind"
+        "label": "Daniel Cormier",
+        "emoji": "🥇",
+        "art": ""
       },
       {
-        "label": "Other (comment below)",
-        "emoji": "🍍",
-        "art": "A pineapple wearing a tiny championship belt, grinning on a beach at sunset"
+        "label": "Bo Nickal",
+        "emoji": "🤼",
+        "art": ""
       }
     ],
-    "gag": "A pineapple wearing a tiny championship belt, grinning on a beach at sunset"
+    "gag": "a llama with a shocked face holding a microphone at ringside"
   }
 }
