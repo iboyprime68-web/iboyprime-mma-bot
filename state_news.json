@@ -1,5 +1,6 @@
 {
   "seen": {
+    "56f9c2d97ece072d": 1798822847.736133,
     "058b12aaa8119d11": 1798822805.346532,
     "a240fbe00dc3ada3": 1798822805.3459516,
     "292883cfba1dc2bd": 1798822805.3457341,
@@ -2498,8 +2499,7 @@
     "d4df56414428f9b0": 1797890044.479245,
     "7aa8400265baf72c": 1797890011.7570076,
     "6c43a91009c02af1": 1797889965.6257706,
-    "1f5352baabea3ecb": 1797889896.9401457,
-    "cc85f79814bcbbe2": 1797889829.5421443
+    "1f5352baabea3ecb": 1797889896.9401457
   },
   "initialized": true,
   "v": 4,
@@ -3745,6 +3745,12 @@
       "source": "La Sueur",
       "ts": "2027-01-01T16:52:13+00:00",
       "cluster": "c8a500ac9c8"
+    },
+    {
+      "t": "Max Holloway targets Diego Lopes and BMF title in early 2027",
+      "source": "MMA Fighting",
+      "ts": "2027-01-01T16:45:59+00:00",
+      "cluster": "cbe7f7b329f"
     }
   ],
   "digest_items": [],
