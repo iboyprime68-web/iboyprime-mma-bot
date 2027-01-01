@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6323020e2b7f0e93": 1798790654.7372184,
     "23fcaf9be7468dfe": 1798790589.432006,
     "8ea65a5d48e145a9": 1798790589.4192681,
     "7381eb79c9625c6a": 1798790589.4078152,
@@ -2498,8 +2499,7 @@
     "0fa5da0e9bbf6b14": 1797858199.5630782,
     "faeab510348a775b": 1797858074.6352394,
     "f07873082c3526dd": 1797858074.6348517,
-    "19d811eca0e9cb23": 1797858074.6333246,
-    "af21f5b6ad8f0584": 1797858074.6323686
+    "19d811eca0e9cb23": 1797858074.6333246
   },
   "initialized": true,
   "v": 4,
@@ -3829,6 +3829,12 @@
       "source": "Yahoo Sports",
       "ts": "2027-01-01T06:52:04+00:00",
       "cluster": "c7189cdfc85"
+    },
+    {
+      "t": "Alex Pereira’s Training Partner Handed Defeat After Intense Fight",
+      "source": "EssentiallySports",
+      "ts": "2027-01-01T07:07:00+00:00",
+      "cluster": "c2e338b4ca0"
     }
   ],
   "digest_items": [],
