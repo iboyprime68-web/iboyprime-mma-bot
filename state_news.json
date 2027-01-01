@@ -1,5 +1,6 @@
 {
   "seen": {
+    "837f01d6bad4b352": 1798762087.1203933,
     "788e9c0a762dcd16": 1798762061.8754876,
     "2a11d027d3fc1c1e": 1798762037.9879477,
     "4b3e4c0942de86ef": 1798762013.1281776,
@@ -2498,8 +2499,7 @@
     "d96ee654fdf338b3": 1797828719.7318423,
     "d96de47a21cbc0a9": 1797828695.2937202,
     "ff2ab2c7f0ef1237": 1797828695.2743084,
-    "f1a4b5a31d9c9890": 1797828695.2727575,
-    "151dc4fb2c47a8ed": 1797828626.5772197
+    "f1a4b5a31d9c9890": 1797828695.2727575
   },
   "initialized": true,
   "v": 4,
@@ -3841,6 +3841,12 @@
       "source": "MMA Fighting",
       "ts": "2026-12-31T19:42:19+00:00",
       "cluster": "c60933edfd5"
+    },
+    {
+      "t": "UFC Dallas Adds Short-Notice Fight Just Weeks Before First UFC Event of 2027",
+      "source": "Yahoo Sports",
+      "ts": "2026-12-31T16:30:01+00:00",
+      "cluster": "c8ae5e38768"
     }
   ],
   "digest_items": [],
