@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e612c637b22521c1": 1798843291.6949499,
     "f18415448435cba6": 1798843266.3120503,
     "29029a7b0570c77c": 1798843238.0674744,
     "b529659c51950667": 1798843212.938632,
@@ -2498,8 +2499,7 @@
     "68fc0824d5e8058f": 1797890614.558041,
     "7d234e085d7a931e": 1797890588.7695012,
     "b4a3f93dd9434bf6": 1797890588.758753,
-    "6e1e412f217e52d9": 1797890588.7579243,
-    "0b9dfda90a1d9f63": 1797890588.7577622
+    "6e1e412f217e52d9": 1797890588.7579243
   },
   "initialized": true,
   "v": 4,
@@ -3583,6 +3583,12 @@
       "source": "MMA Fighting",
       "ts": "2027-01-01T18:19:10+00:00",
       "cluster": "c404c1aefea"
+    },
+    {
+      "t": "Gegard Mousasi provides health update after being choked unconscious by Shara Magomedov",
+      "source": "Bloody Elbow",
+      "ts": "2027-01-01T20:00:00+00:00",
+      "cluster": "c20e6e6fe53"
     }
   ],
   "digest_items": [],
