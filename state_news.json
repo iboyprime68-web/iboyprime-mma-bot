@@ -3604,7 +3604,6 @@
     0
   ],
   "yt_eval": [
-    "CBMiuwFBVV95cUxQZXpLcDVmaFMtN1hmeGdNOFlUVkNsWUgtbHAteE1mUHNlMW5sTzBCbE15VVptVnNRbDhGdlZfTGpOTGxSYmd6ZXJLY2prSlBzWUlKT2ZsdHpiZi1UVkdkMU0zSko4TlFNeC1rYTBiNWZ2SmFXTzVfYXF6aXhfMWI0YTBuZGVNUFJULUpUbV8zMHFjYW9fUWVCT09ITGFkVEJYU09sOXNJNjRTQ3N0U1VQSGlVUGlkRG5pSFRF",
     "CBMi9gFBVV95cUxQQ25hTW82NU9JaXk3VWhpSzhFdUVLMVRmN3RQNm5GczVwOWJnMXlTVkFBODVlaGFUNEpuY1V3bUdKSzI3UldGYl9JTWVMTGZpeUVkdW5rODJfSGl0YWUyWmQ0NHRNbGQ3dXgyUzdYSkNyVVlrb19xVzlYSnhsVUdNdEZtemZkZkhreFNtYkhoUFZnb29zU1kwbWo4Snk4NnJkQXE1YzhNeVRnRjNxbW1ZelQ4UE5HUG1TTkItSW1yYlFBNmY5dHhiSmFRUzRhVWhxdHlQTnpOWUZyMFY2ZnY0QWU0RGFpRjRCNG5BWXZDbk54RDZ2bmfSAfYBQVVfeXFMTzZRTmMxV1RLN2piS0ZWNktpS3JOOUFLOGZucnQxdGxxUUh0dkNNUjdsOEJjSUNRNkZ6RVl0Q3U5Y0Zua0VYV1U0djlVanRKSGVfVjctSzcxbFNPNWhFdVJCV1N3akJqUFR3eV81TmY0MC1EdmJJUS03YWVlMGhGeE1VRktCc1hpMWIxOU5TVnFSNmY5c1dONzMzRkJPbG1RZzV5ak1pMlRXSEYzOXg3STBIaFlKVmhKb1ZQazN6QUhwcEl4WVBfU1JtZHc3Y1lOMm81eFVaWkRLMFJoV0VjdzVnNUtwaWJSQjQzaXlpVHlseXhXNDB3",
     "CBMijgFBVV95cUxPa3pvNnc3cGFYOVF0YmZHMjRDNkN4VVFyeHVsSVdhem41bFdoc1lRZFAtQ2hCOWJ0YmNsSG5YcU1TdmRvRVFBeERfZDB0TkRyMFBORW1vZVlOenUtRU1saXVzcmFQdWJHTW9KQmNCMENvZVF3NU9ESl8yUmVFMUIzYmpnTmJpb2ZTSVNSUXR3",
     "CBMijwFBVV95cUxQdWxsNFJpaUdEU01HTHpxdWZjQ1ZvclVXbV9kQV9TWThibWpsNzA2TUlobi0xdHBzWUZpSlZJQ05VcXpobkpmal9DTVQ0QVh2UkRjdUI3QzN0LUdVR1hXZU5UbFhaYi1RRDZRVG9Kd2gtRWRUcWU3T2VjdWxzaWFnZkhBRndBLUlyb2hKcXFTcw",
@@ -5103,25 +5102,17 @@
     "https://bloodyelbow.com/?p=347982",
     "fc7f531a-6484-3da4-bbdb-2cecd5cb5cbf",
     "9df2b519-ef72-3301-9e28-ba60c56d780f",
-    "abf4a4c1-f477-330b-8b47-553cb5beda29"
+    "abf4a4c1-f477-330b-8b47-553cb5beda29",
+    "f82a5427-0312-3a54-b333-ea0e1d9ca0ce"
   ],
   "daily": {
     "d": "2027-01-02",
-    "ai": 5,
+    "ai": 7,
     "staged": 0,
-    "prio": 0,
+    "prio": 1,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-11-06T15:50:47.419301+00:00",
-      "t": "Tye Ruotolo drops, submits Christian Lee to win ONE MMA title",
-      "names": [
-        "ruotolo",
-        "lee"
-      ],
-      "img": "photo"
-    },
     {
       "ts": "2026-11-06T15:52:54.682117+00:00",
       "t": "Carlos Prates: Makhachev and Khabib booking fights when they want is not the right way",
@@ -6444,6 +6435,15 @@
         "freestyle"
       ],
       "img": "wash"
+    },
+    {
+      "ts": "2027-01-02T03:16:25.443225+00:00",
+      "t": "Josh Hokit Calls Out Carlos Ulberg",
+      "names": [
+        "hokit",
+        "ulberg"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
