@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1c9930b4fc9c44b8": 1798862230.9268236,
     "203b64b9f09c9170": 1798861601.7741964,
     "504845405a03e22e": 1798861223.270778,
     "111cdb27244bca26": 1798861156.291117,
@@ -2498,8 +2499,7 @@
     "8cc05bad67543e09": 1797912063.1750965,
     "0ebf37e33cf81f14": 1797912063.174159,
     "3e9a8b254ef1a2bf": 1797912063.173165,
-    "c796be9ced78a30a": 1797912063.1723185,
-    "c6820a0d50b0dd21": 1797912063.1714642
+    "c796be9ced78a30a": 1797912063.1723185
   },
   "initialized": true,
   "v": 4,
@@ -3661,6 +3661,12 @@
       "source": "UFC.com",
       "ts": "2027-01-02T02:41:26+00:00",
       "cluster": "c113ea0064f"
+    },
+    {
+      "t": "Thug used violence 'more akin to UFC' against older man who was kicked in head",
+      "source": "Wales Online",
+      "ts": "2027-01-02T03:53:00+00:00",
+      "cluster": "cc17ccc66dd"
     }
   ],
   "digest_items": [],
