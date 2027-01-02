@@ -3580,7 +3580,6 @@
     0
   ],
   "yt_eval": [
-    "CBMihwFBVV95cUxPbE1PbXhiYVhlcGQwdmpZSldYNUpTaEhRbHF4Vnp6eG9TRGdwMDRJTGloUzFvVm9SZDk4WnZxc2Ezd3pLcFd4aFZhYm1nLWtqRFZWd24xdXhHM3lCbzlHVC1wd0gxalFyN0lMUjlYRi1DbTVfQmRGQkl6Y2JiTkYtOXNKQTZHV1k",
     "CBMihAFBVV95cUxQUlRVaDFjX2V0aFN6VEVCNnpXWFdvdWxJdUVteHdQTVVWU3NHczZJYVNDampOY2swWjVMOGFLWVVjREV1dTc3aHBJdWFUZVg5VmY3ZVdoZ2hmQ3pIYlczS2x1Qmk1RjFURkZjc01aM3l1ZndxYkE0ZHB2RFNTVnpjSGNLaHk",
     "CBMidkFVX3lxTFB0bUZ2dGVRQnlfa3hwb0VZekx1cWR6NV9hT0J5VFBiZFd5cVRCZXlwLUc1ZzlHRnVuQVNRZk5uX1ZtQndUWWZOSXZSQURyMlhnZDNLSnlHNVJOTVctMDVFSHF3VUtGcWJJZnlBWU9DdEk5UWpELVE",
     "CBMirgFBVV95cUxNWmZ0NGdzYXY1MTNYaGhwUTB5c0xSVWl5RG9aaVA3UUFRamJRenEyZWZGMmtlV2RoaTJLNFExXzBpQVpiNkRhZG95WTlUbEdSTnFGRzFVZVhoSjE0YXNlOUNfTUxJLVp1LTlxR21HaExiZDM3R3FmYUczTjQtcWZuVXdZWGdiVE5rSFpfcVcwZWxSbHFTeS04RklCdmR1S2tPTEVVTEZabzBzaWVqMWc",
@@ -5079,26 +5078,17 @@
     "9472e231-3fcc-3da9-ab75-291df556d14f",
     "CBMiYEFVX3lxTFA1ZDFuckp1SHpmVzc1dkFDRUVOZEstUmFURTVIMDhxQ1JiUVdKc0VuR2c4aE9aMUl2WFVTb0MzTHFuRG11amhnUXpCb2hiMkdsc3ZYZWFsUzdkakNfN3RLMA",
     "CBMirgFBVV95cUxOQThhcFNrT3Z3TldmMkNOdVFkUThjd2hINTdoSVV4WHZKUHdCQnRqSmNBNGEwdWdoV0xMM2Eyb1dfdjlTZHdxOUw3Y1VGUXRucVc0NHlWZ2hVTmtjdEJON3FxZEZ4VDAtMEd0T05seVBGZmduUl80LXpUNURtbGFEZGR3bkFXc1ZuTDVZRmdBMHAxM1N3UHZ1RG9tcUtkYnhfSW1VOTRyTFhIMnVLQ0E",
-    "https://www.mmamania.com/?p=494942"
+    "https://www.mmamania.com/?p=494942",
+    "CBMihwFBVV95cUxOLWV4VE1lVEc4YUV1VzJnc3UtS3k1bXItRDc3QjJpU1dHZzBtbFdSU0pNN3FDSEF3WFZVaWpod08tRDNySnZPNUJtb1pnVFlPbzZJWXE0OTB2dGExVVctU2R2NExSMmxXV3BJTVlUeDNvSXN2bEFtTEdVa19Kc29JLU84bl81Vmc"
   ],
   "daily": {
     "d": "2027-01-02",
-    "ai": 32,
+    "ai": 34,
     "staged": 0,
-    "prio": 1,
+    "prio": 2,
     "lost": 0
   },
   "staged_hist": [
-    {
-      "ts": "2026-11-06T15:52:54.682117+00:00",
-      "t": "Carlos Prates: Makhachev and Khabib booking fights when they want is not the right way",
-      "names": [
-        "prates",
-        "makhachev",
-        "khabib"
-      ],
-      "img": "cutout:carlos-prates"
-    },
     {
       "ts": "2026-11-07T01:43:58.197554+00:00",
       "t": "Khamzat Chimaev says he’s going to sit out and wait to fight the winner of Sean Strickland vs Nassourdine Imavov",
@@ -6420,6 +6410,16 @@
         "ulberg"
       ],
       "img": "photo"
+    },
+    {
+      "ts": "2027-01-02T11:18:17.889785+00:00",
+      "t": "Kayla Harrison Beats Amanda Nunes, Calls Out Ronda Rousey",
+      "names": [
+        "harrison",
+        "nunes",
+        "rousey"
+      ],
+      "img": "photo"
     }
   ],
   "seed_pending": [],
@@ -6561,7 +6561,7 @@
     "67129a83c9e5636b": 1794751240.2752066,
     "f67117ae02aaaeed": 1794752979.0512264,
     "fae7d6123ce719b7": 1794773892.7058773,
-    "af77459792fda184": 1795165269.1791365,
+    "af77459792fda184": 1798888704.392804,
     "c948d75bf279847f": 1795874471.5468252,
     "199ab5884175c4e9": 1795953374.4754653,
     "98738413e93ecaaf": 1795983220.5253482,
@@ -6581,10 +6581,12 @@
   },
   "pinged_titles": [
     [
-      "Sean Strickland Rebukes Trump Campaign Following Cuba Post",
-      1798541350.756159,
+      "Kayla Harrison Beats Amanda Nunes, Calls Out Ronda Rousey",
+      1798888704.392804,
       [
-        "strickland"
+        "harrison",
+        "nunes",
+        "rousey"
       ]
     ]
   ]
