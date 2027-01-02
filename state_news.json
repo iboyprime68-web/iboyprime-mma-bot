@@ -1,5 +1,6 @@
 {
   "seen": {
+    "687a1c22f552c9ab": 1798888913.2384446,
     "a4834bca9bf1229c": 1798888847.3018289,
     "5bf870ed1264d23c": 1798888847.2892492,
     "960e1fbe5609bc5a": 1798888772.187686,
@@ -2498,8 +2499,7 @@
     "5a8abe42c5ec0c86": 1797939746.0503762,
     "b0ed29b34fbbf761": 1797939615.6273816,
     "dd0b2d3fda712be4": 1797939615.6106107,
-    "6ca016a5e44e5fe0": 1797939365.0945427,
-    "730b6f281088a53c": 1797939255.337592
+    "6ca016a5e44e5fe0": 1797939365.0945427
   },
   "initialized": true,
   "v": 4,
@@ -3583,6 +3583,12 @@
       "source": "talkSPORT",
       "ts": "2027-01-02T10:45:29+00:00",
       "cluster": "c00d23a786f"
+    },
+    {
+      "t": "Veteran MMA Referee Larry Landless Passes Away at 62 After Long Battle With Cancer",
+      "source": "EssentiallySports",
+      "ts": "2027-01-02T10:46:00+00:00",
+      "cluster": "c51a07a2c0a"
     }
   ],
   "digest_items": [],
